@@ -213,6 +213,23 @@
                 "D": "foi conduzida por pessoas escravizadas e aboliu a escravidão no novo país.",
                 "E": "foi um movimento exclusivamente indígena, sem relação com a França."
               }
+            },
+            {
+              "codigo": "q-hst-11",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A Declaração dos Direitos do Homem e do Cidadão, aprovada na França em 1789, afirmou que os homens nascem livres e iguais em direitos. No contexto revolucionário, porém, essa igualdade",
+              "gabarito": "A",
+              "comentario": "A igualdade proclamada era formal e jurídica: não se estendeu às mulheres, excluídas do direito ao voto e da cidadania política, e não questionou a escravidão nas colônias francesas, sobretudo no Caribe. A alternativa C inverte o papel da burguesia, que foi a principal beneficiária das reformas; a D é falsa, pois a Declaração foi um marco do novo regime; a B e a E contradizem o texto e o contexto histórico.",
+              "alternativas": {
+                "A": "era formal e conviveu com a exclusão política das mulheres e com a manutenção da escravidão nas colônias.",
+                "B": "foi imediatamente estendida às mulheres, que conquistaram o direito ao voto já em 1789.",
+                "C": "foi rejeitada pela burguesia, que defendeu a volta do Antigo Regime.",
+                "D": "serviu apenas para justificar os privilégios do clero e da nobreza.",
+                "E": "eliminou a propriedade privada e criou a igualdade econômica entre todos."
+              }
             }
           ]
         },
@@ -260,6 +277,40 @@
                 "D": "convocação de uma Assembleia Constituinte para redigir a Constituição de 1988.",
                 "E": "extensão dos direitos trabalhistas a todos os trabalhadores rurais."
               }
+            },
+            {
+              "codigo": "q-hst-12",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A Consolidação das Leis do Trabalho (CLT), de 1943, reuniu direitos trabalhistas em plena vigência do Estado Novo. Essa combinação de direitos e autoritarismo é explicada pelo fato de que",
+              "gabarito": "B",
+              "comentario": "Vargas concedeu direitos ao mesmo tempo em que mantinha os sindicatos sob tutela do Estado: a estrutura sindical corporativa, com imposto sindical e intervenção ministerial, trocava benefícios por controle e apoio político. A alternativa A ignora a repressão às greves livres; a C erra o período, pois a Constituição de 1946 é posterior; a D contradiz a CLT, que amplia a presença do Estado; e a E desconsidera a contrapartida política.",
+              "alternativas": {
+                "A": "os trabalhadores conquistaram esses direitos por meio de greves livres e autônomas.",
+                "B": "o Estado buscava controlar os sindicatos e vincular os direitos à tutela estatal, trocando benefícios por apoio político.",
+                "C": "a CLT foi uma exigência da Constituição de 1946, que a tornou obrigatória.",
+                "D": "o governo eliminou a intervenção do Estado nas relações de trabalho.",
+                "E": "os direitos foram concedidos sem qualquer contrapartida política por parte dos sindicatos."
+              }
+            },
+            {
+              "codigo": "q-hst-13",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Durante o Estado Novo, o Departamento de Imprensa e Propaganda (DIP) censurava jornais e produzia programas de rádio que exaltavam o governo. Esse investimento indica que o regime",
+              "gabarito": "C",
+              "comentario": "O DIP articulava censura e propaganda: ao mesmo tempo que impedia a circulação de críticas, construía uma imagem positiva do líder e de suas obras, prática comum nos regimes autoritários dos anos 1930 e 1940. A alternativa A nega a censura; a B ignora o caráter não competitivo do período; a D erra o regime, que era presidencialista e centralizador; e a E contradiz o uso intensivo do rádio.",
+              "alternativas": {
+                "A": "garantia ampla liberdade de imprensa como parte de seu projeto modernizador.",
+                "B": "organizava propaganda eleitoral pluripartidária para disputar o voto popular.",
+                "C": "combinava repressão e construção de uma imagem pública positiva do líder.",
+                "D": "funcionava como um regime parlamentarista, subordinado ao Congresso.",
+                "E": "abandonou o rádio como meio de comunicação por considerá-lo obsoleto."
+              }
             }
           ]
         },
@@ -306,6 +357,40 @@
                 "C": "eliminou a inflação e universalizou o acesso à terra.",
                 "D": "ocorreu sem qualquer participação do Estado na economia.",
                 "E": "foi resultado exclusivo da reforma agrária realizada em 1964."
+              }
+            },
+            {
+              "codigo": "q-hst-14",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "A corrida espacial entre Estados Unidos e União Soviética foi um dos símbolos da Guerra Fria porque",
+              "gabarito": "B",
+              "comentario": "A disputa por satélites, missões tripuladas e tecnologia demonstrava superioridade científica e militar sem confronto direto entre as superpotências, mantendo a rivalidade dentro dos limites da dissuasão nuclear. A alternativa A é falsa, já que não houve guerra direta; a C confunde corrida espacial com acordos de desarmamento; a D restringe indevidamente o cenário; e a E ignora que a corrida armamentista continuou em paralelo.",
+              "alternativas": {
+                "A": "resultou em um confronto militar direto entre as duas superpotências.",
+                "B": "demonstrava superioridade tecnológica e militar sem confronto direto entre elas.",
+                "C": "foi um acordo de desarmamento firmado no âmbito da ONU.",
+                "D": "envolveu apenas países da América Latina, aliados dos dois blocos.",
+                "E": "substituiu a corrida armamentista, encerrando a produção de armas nucleares."
+              }
+            },
+            {
+              "codigo": "q-hst-15",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O Ato Institucional nº 5, de 1968, fechou o Congresso Nacional e suspendeu o habeas corpus para crimes políticos. Uma consequência direta desse ato foi",
+              "gabarito": "D",
+              "comentario": "O AI-5 inaugurou os chamados anos de chumbo: ampliou cassações de mandatos, demissões, tortura, censura prévia e julgamentos por tribunais militares, aprofundando o autoritarismo do regime. A alternativa A antecipa um processo que só começou na segunda metade dos anos 1970; a B é falsa, pois as eleições diretas para presidente só voltaram em 1989; a C e a E contradizem o caráter repressivo do período.",
+              "alternativas": {
+                "A": "a redemocratização imediata do país, com eleições diretas em 1970.",
+                "B": "a volta das eleições diretas para presidente da República.",
+                "C": "o fim da censura prévia aos meios de comunicação.",
+                "D": "o endurecimento da repressão, com cassações, tortura e censura.",
+                "E": "a legalização dos partidos comunistas, antes proibidos."
               }
             }
           ]
@@ -382,6 +467,23 @@
                 "D": "especulação imobiliária e valorização das áreas centrais.",
                 "E": "política de transporte que priorizou a bicicleta nas periferias."
               }
+            },
+            {
+              "codigo": "q-geo-09",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Em uma mesma metrópole, condomínios fechados com segurança privada se expandem em áreas valorizadas enquanto favelas crescem em encostas e beiras de córrego. Essa configuração expressa",
+              "gabarito": "B",
+              "comentario": "A segregação socioespacial ocorre quando grupos sociais diferentes ocupam áreas desiguais da cidade, com acesso desigual a infraestrutura, serviços e mobilidade — e a proximidade física não elimina a distância social. A alternativa A ignora a desigualdade; a C descreve o oposto; a D trata mal o conceito, pois a segregação é justamente resultado de processos sociais; e a E reduz o fenômeno à escala regional.",
+              "alternativas": {
+                "A": "distribuição equitativa dos serviços urbanos entre todos os bairros.",
+                "B": "segregação socioespacial, com acesso desigual à infraestrutura e aos serviços.",
+                "C": "total ausência de planejamento urbano nas áreas centrais, sem relação com renda.",
+                "D": "fenômeno exclusivamente natural, ligado apenas ao relevo e ao clima.",
+                "E": "processo que só ocorre em cidades pequenas do interior."
+              }
             }
           ]
         },
@@ -445,6 +547,23 @@
                 "C": "pressão sobre o bioma, os recursos hídricos e territórios tradicionais.",
                 "D": "abandono das técnicas de irrigação e da mecanização.",
                 "E": "diminuição da produção de soja e milho no Centro-Oeste."
+              }
+            },
+            {
+              "codigo": "q-geo-10",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O agronegócio responde por parcela expressiva das exportações brasileiras e convive, no campo, com a agricultura familiar. Uma característica marcante dessa convivência é",
+              "gabarito": "C",
+              "comentario": "O agronegócio concentra terra, crédito e tecnologia e se volta sobretudo à exportação de commodities, enquanto a agricultura familiar, mesmo com menos recursos, responde por parte relevante dos alimentos consumidos no país. A alternativa A inverte os papéis; a B ignora a diferença de acesso ao crédito; a D nega o perfil exportador do agronegócio; e a E é factualmente falsa.",
+              "alternativas": {
+                "A": "a agricultura familiar domina as exportações de soja e carne.",
+                "B": "os dois setores têm acesso equivalente ao crédito e à assistência técnica.",
+                "C": "o agronegócio concentra terra e crédito e exporta commodities, enquanto a agricultura familiar abastece parte importante do mercado interno.",
+                "D": "o agronegócio produz apenas para o consumo interno de alimentos básicos.",
+                "E": "a reforma agrária foi concluída nos anos 1990, eliminando conflitos por terra."
               }
             }
           ]
@@ -510,6 +629,23 @@
                 "D": "impermeabilização do solo e concentração de fontes de calor.",
                 "E": "diminuição da circulação de veículos nas vias."
               }
+            },
+            {
+              "codigo": "q-geo-11",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O El Niño corresponde ao aquecimento anormal das águas superficiais do Pacífico equatorial. No Brasil, um efeito frequentemente associado a esse fenômeno é",
+              "gabarito": "B",
+              "comentario": "Com o Pacífico mais quente, alteram-se os padrões de circulação atmosférica: no Brasil, isso tende a provocar secas no Nordeste e aumento das chuvas no Sul, além de invernos menos rigorosos em parte do Sudeste. A alternativa A inverte o padrão; a C e a D contradizem os efeitos conhecidos; e a E trata de outro processo, o aumento do nível médio do mar.",
+              "alternativas": {
+                "A": "aumento das chuvas no Nordeste e secas prolongadas no Sul.",
+                "B": "secas no Nordeste e chuvas acima da média no Sul.",
+                "C": "desaparecimento das massas de ar atlânticas sobre o litoral.",
+                "D": "queda generalizada da temperatura em todo o território nacional.",
+                "E": "elevação imediata do nível do mar em todo o litoral brasileiro."
+              }
             }
           ]
         },
@@ -573,6 +709,23 @@
                 "C": "união aduaneira com tarifa externa comum, mas com exceções e assimetrias.",
                 "D": "restrição à participação de países produtores de commodities.",
                 "E": "proibição de acordos comerciais com países fora do bloco."
+              }
+            },
+            {
+              "codigo": "q-geo-12",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Nas cadeias globais de valor, um mesmo produto tem etapas realizadas em vários países. Para os países periféricos, uma consequência frequente dessa organização é",
+              "gabarito": "A",
+              "comentario": "As etapas de maior valor agregado (pesquisa, design, marca, finanças) ficam nos países centrais, enquanto a periferia recebe montagem e produção intensiva em mão de obra, com empregos instáveis e dependência tecnológica. A alternativa B ignora essa hierarquia; a C descreve um cenário que a fragmentação produtiva não garante; a D é falsa, pois a produção se dispersa; e a E trata de um efeito restrito e não geral.",
+              "alternativas": {
+                "A": "a especialização em etapas de menor valor agregado, com empregos instáveis e dependência tecnológica.",
+                "B": "a distribuição igualitária das etapas mais lucrativas entre todos os países.",
+                "C": "o fim da dependência tecnológica, graças à transferência automática de conhecimento.",
+                "D": "a concentração de toda a produção em um único território nacional.",
+                "E": "a redução do comércio internacional a produtos agrícolas."
               }
             }
           ]

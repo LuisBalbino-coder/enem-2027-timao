@@ -70,6 +70,23 @@
                 "D": "agente, ação, meio/modo, finalidade e detalhamento, respeitando os direitos humanos.",
                 "E": "uma citação filosófica que substitua a proposta."
               }
+            },
+            {
+              "codigo": "q-red-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Na Competência 2, o repertório sociocultural usado pelo candidato deve ser",
+              "gabarito": "B",
+              "comentario": "A Competência 2 avalia a compreensão do tema e o uso de repertório legitimado e produtivo: a referência precisa ter origem reconhecível e ser efetivamente articulada à argumentação. A alternativa A descreve repertório decorativo, que não pontua; a C exige uma forma única de repertório, o que não existe; a D e a E ignoram que o repertório deve percorrer o texto, sobretudo os parágrafos de desenvolvimento.",
+              "alternativas": {
+                "A": "apenas citado, mesmo que desconectado do tema, para demonstrar leitura.",
+                "B": "legitimado e produtivo, isto é, de origem reconhecível e articulado ao tema e à argumentação.",
+                "C": "obrigatoriamente uma citação de filósofo, sob pena de perder pontos.",
+                "D": "dispensável sempre que a argumentação for convincente.",
+                "E": "usado somente na conclusão, junto com a proposta de intervenção."
+              }
             }
           ]
         },
@@ -100,7 +117,59 @@
               "dica": "É a resposta que o texto vai provar."
             }
           ],
-          "questoes": []
+          "questoes": [
+            {
+              "codigo": "q-red-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "A introdução de uma redação do ENEM deve apresentar repertório, contextualizar o tema e enunciar a tese. Para preservar espaço aos dois parágrafos de desenvolvimento, esse bloco inicial deve ocupar, no máximo, cerca de",
+              "gabarito": "B",
+              "comentario": "A introdução funciona como um único parágrafo de abertura, com cerca de três a quatro linhas: repertório, contextualização e tese. Introduções longas consomem linhas que faltarão ao desenvolvimento e podem diluir a tese. As alternativas C e D descrevem introduções dilatadas; a A é curta demais para cumprir as três funções; e a E contraria a estrutura dissertativo-argumentativa.",
+              "alternativas": {
+                "A": "uma linha, apenas com a tese.",
+                "B": "quatro linhas, em um único parágrafo.",
+                "C": "oito linhas, distribuídas em dois parágrafos.",
+                "D": "metade do texto, para garantir contextualização completa.",
+                "E": "nenhuma linha fixa, pois a introdução pode ser omitida."
+              }
+            },
+            {
+              "codigo": "q-red-07",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Qual procedimento compromete mais diretamente a introdução de uma redação do ENEM?",
+              "gabarito": "D",
+              "comentario": "Uma tese vaga, como “é preciso resolver esse problema”, não indica o recorte nem os caminhos da argumentação, e os parágrafos de desenvolvimento ficam sem rumo. A alternativa A é um bom procedimento; a B também, desde que o repertório seja legitimado; a C é apenas uma recomendação estilística; e a E descreve uma introdução adequada.",
+              "alternativas": {
+                "A": "Apresentar um repertório legitimado relacionado ao tema.",
+                "B": "Contextualizar o problema antes de enunciar a tese.",
+                "C": "Evitar clichês como “desde os tempos remotos”.",
+                "D": "Enunciar uma tese vaga, como “é preciso resolver esse problema”, sem indicar os caminhos da argumentação.",
+                "E": "Fechar o parágrafo com uma tese clara e específica."
+              }
+            },
+            {
+              "codigo": "q-red-08",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Leia o início de uma redação sobre evasão escolar: “A Constituição de 1988 garante o direito à educação, mas a evasão ainda atinge milhões de jovens no Brasil. Isso ocorre porque a escola não se adapta às realidades dos estudantes.” Esse trecho cumpre as funções de",
+              "gabarito": "C",
+              "comentario": "O primeiro período traz repertório legitimado (a Constituição) e contextualiza o problema por contraste entre a lei e a realidade; o segundo enuncia a tese explicativa. A alternativa A nega a presença do repertório; a B confunde introdução com conclusão; a D ignora a tese; e a E restringe o trecho a uma função que ele não tem, já que não propõe intervenção.",
+              "alternativas": {
+                "A": "apenas contextualizar o tema, sem repertório nem tese.",
+                "B": "concluir o texto com proposta de intervenção.",
+                "C": "apresentar repertório legitimado, contextualizar o problema e enunciar uma tese explicativa.",
+                "D": "desenvolver um argumento com dados estatísticos e fechamento.",
+                "E": "apresentar exclusivamente a proposta de intervenção."
+              }
+            }
+          ]
         },
         {
           "slug": "red-desenvolvimento",
@@ -145,6 +214,40 @@
                 "C": "o repertório deixa de sustentar a tese e vira enfeite sem função argumentativa.",
                 "D": "a competência 1 é anulada quando há citação.",
                 "E": "o parágrafo precisa ter obrigatoriamente dados estatísticos."
+              }
+            },
+            {
+              "codigo": "q-red-09",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "O tópico frasal de um parágrafo de desenvolvimento tem a função de",
+              "gabarito": "B",
+              "comentario": "O tópico frasal abre o parágrafo anunciando a ideia que será defendida; o restante do parágrafo (repertório, explicação e fechamento) existe para sustentá-la. A alternativa A descreve a conclusão; a C e a E atribuem ao tópico frasal funções de introdução e de intervenção; e a D transforma o parágrafo em lista de citações sem argumento.",
+              "alternativas": {
+                "A": "concluir o parágrafo retomando a proposta de intervenção.",
+                "B": "anunciar a ideia central que será defendida no restante do parágrafo.",
+                "C": "apresentar o repertório inicial do texto e a tese geral.",
+                "D": "listar citações de autores sem relação entre si.",
+                "E": "detalhar o agente e o meio da proposta de intervenção."
+              }
+            },
+            {
+              "codigo": "q-red-10",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um parágrafo de desenvolvimento bem estruturado no ENEM costuma apresentar, nesta ordem,",
+              "gabarito": "C",
+              "comentario": "A sequência tópico frasal → repertório aplicado → explicação da relação com a tese → fechamento garante progressão e evita tanto a citação solta quanto a repetição. A alternativa A inverte a ordem e começa pela conclusão; a B descreve uma introdução; a D é uma proposta de intervenção; e a E ignora a necessidade de explicação.",
+              "alternativas": {
+                "A": "fechamento, tópico frasal, citação e proposta de intervenção.",
+                "B": "repertório, contextualização, tese e anúncio dos parágrafos seguintes.",
+                "C": "tópico frasal, repertório aplicado, explicação da relação com a tese e fechamento.",
+                "D": "agente, ação, meio, finalidade e detalhamento.",
+                "E": "citação, outra citação e repetição da tese, sem explicação."
               }
             }
           ]
@@ -193,6 +296,40 @@
                 "D": "detalhamento.",
                 "E": "tese."
               }
+            },
+            {
+              "codigo": "q-red-11",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Uma proposta de intervenção que se limita a afirmar “o governo deve resolver o problema” tende a perder pontos na Competência 5 porque",
+              "gabarito": "A",
+              "comentario": "A Competência 5 exige proposta detalhada, com agente, ação, meio, finalidade e detalhamento articulados ao tema. Uma formulação genérica não identifica quem faz o quê, como e para quê. A alternativa C está errada, pois não há limite de propostas; a D contradiz a exigência de detalhamento; a B e a E descrevem propostas completas, não o problema apontado.",
+              "alternativas": {
+                "A": "não apresenta agente, ação, meio e finalidade de forma articulada e detalhada.",
+                "B": "apresenta agente e ação bem definidos, mas esquece a finalidade.",
+                "C": "ultrapassa o número máximo de propostas permitido pela banca.",
+                "D": "é detalhada demais, o que caracteriza fuga ao tema.",
+                "E": "foi elaborada por um agente diferente do Poder Público."
+              }
+            },
+            {
+              "codigo": "q-red-12",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "No contexto da proposta de intervenção, o detalhamento corresponde a",
+              "gabarito": "B",
+              "comentario": "Detalhar é explicar como a ação será executada ou justificar sua finalidade, ampliando a especificidade da proposta — por exemplo, indicando o programa, o público ou o mecanismo de fiscalização. A alternativa A restringe o detalhamento a uma lista de itens; a C confunde detalhamento com repertório; a D descreve a tese; e a E trata de outra competência.",
+              "alternativas": {
+                "A": "listar o maior número possível de propostas diferentes.",
+                "B": "explicar como a ação será realizada ou justificar sua finalidade, tornando a proposta mais específica.",
+                "C": "inserir uma citação de autor para legitimar a proposta.",
+                "D": "retomar a tese defendida na introdução.",
+                "E": "corrigir os desvios gramaticais do texto."
+              }
             }
           ]
         },
@@ -223,7 +360,59 @@
               "dica": "Sempre conecte ao tema."
             }
           ],
-          "questoes": []
+          "questoes": [
+            {
+              "codigo": "q-red-13",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Um repertório sociocultural é mais produtivo na redação quando",
+              "gabarito": "C",
+              "comentario": "Repertório produtivo é aquele que o candidato conhece com segurança, tem relação direta com o tema e é explicado no texto, mostrando o que ele acrescenta ao argumento. A alternativa A valoriza a quantidade em vez da pertinência; a B descreve repertório decorativo; a D ignora a necessidade de vínculo com o tema; e a E trata de repertório que não pode ser comprovado.",
+              "alternativas": {
+                "A": "quanto mais citações o texto acumular, mesmo sem relação entre elas.",
+                "B": "basta mencionar o autor, sem explicar a ideia citada.",
+                "C": "é conhecido com segurança, mantém relação direta com o tema e é explicado no texto.",
+                "D": "trata de um assunto completamente diferente do proposto.",
+                "E": "é inventado pelo candidato para impressionar o corretor."
+              }
+            },
+            {
+              "codigo": "q-red-14",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Citar “o homem é um animal político” em uma redação sobre mobilidade urbana tende a ser problemático porque",
+              "gabarito": "D",
+              "comentario": "A citação só é produtiva se ajudar a explicar o problema proposto. Sem relação clara com transporte público, mobilidade e cidade, ela se torna decorativa e não sustenta argumento. A alternativa A trata de exigência que não existe; a B e a C supervalorizam a citação pela forma; e a E descreve justamente o uso adequado de repertório.",
+              "alternativas": {
+                "A": "a banca proíbe citações de filósofos gregos.",
+                "B": "toda citação longa reduz automaticamente a nota da Competência 2.",
+                "C": "citações valem mais na conclusão do que no desenvolvimento.",
+                "D": "sem relação clara com o tema, a citação se torna decorativa e não sustenta o argumento.",
+                "E": "o repertório deve ser sempre substituído por dados estatísticos."
+              }
+            },
+            {
+              "codigo": "q-red-15",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Ao usar dados numéricos como repertório, o candidato deve",
+              "gabarito": "B",
+              "comentario": "Dados só funcionam como repertório legitimado quando têm origem e período identificáveis, o que permite ao corretor reconhecer a fonte e avaliar a pertinência. A alternativa A compromete a credibilidade; a C transforma o dado em enfeite; a D expõe o candidato a erro factual; e a E contraria a função argumentativa do repertório.",
+              "alternativas": {
+                "A": "omitir a fonte para economizar linhas.",
+                "B": "indicar a fonte e o período dos dados, evitando números sem origem verificável.",
+                "C": "acumular o maior número possível de números no mesmo parágrafo.",
+                "D": "arredondar os valores livremente, mesmo que isso altere o sentido.",
+                "E": "usar dados apenas na introdução, nunca no desenvolvimento."
+              }
+            }
+          ]
         }
       ]
     }
