@@ -70,6 +70,23 @@
                 "D": "200 km.",
                 "E": "5 km."
               }
+            },
+            {
+              "codigo": "q-mat-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Oito pedreiros constroem um muro de 120 m² em 5 dias, trabalhando 6 horas por dia. Mantendo o mesmo ritmo de trabalho, quantos dias 12 pedreiros levarão para construir 360 m² trabalhando 8 horas por dia?",
+              "gabarito": "C",
+              "comentario": "Regra de três composta: 8 pedreiros × 5 dias × 6 h = 240 pedreiro-horas para 120 m², ou seja, 0,5 m² por pedreiro-hora. Para 360 m² são necessárias 720 pedreiro-horas; com 12 pedreiros × 8 h = 96 pedreiro-horas por dia, o resultado é 720 ÷ 96 = 7,5 dias. Quem trata todas as grandezas como diretamente proporcionais chega a 15 dias (não está nas opções) ou, invertendo apenas os pedreiros, a 9 dias, como no distrator D.",
+              "alternativas": {
+                "A": "4,5 dias.",
+                "B": "6 dias.",
+                "C": "7,5 dias.",
+                "D": "9 dias.",
+                "E": "10 dias."
+              }
             }
           ]
         },
@@ -134,6 +151,23 @@
                 "D": "R$ 1.200,00.",
                 "E": "R$ 1.250,00."
               }
+            },
+            {
+              "codigo": "q-mat-07",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Um produto sofreu um aumento de 20% e, em seguida, um desconto de 20% sobre o novo preço. Em relação ao preço original, o preço final ficou",
+              "gabarito": "A",
+              "comentario": "Usando fatores multiplicativos: 1,20 × 0,80 = 0,96, ou seja, 96% do preço inicial — uma redução de 4%. Aumentos e descontos sucessivos não se anulam, porque a porcentagem é aplicada sobre bases diferentes. A alternativa B (igual) é o erro clássico de somar +20% com −20%; a alternativa C inverteria o sinal.",
+              "alternativas": {
+                "A": "4% menor.",
+                "B": "igual.",
+                "C": "4% maior.",
+                "D": "20% maior.",
+                "E": "40% menor."
+              }
             }
           ]
         },
@@ -181,6 +215,40 @@
                 "D": "7,5.",
                 "E": "8."
               }
+            },
+            {
+              "codigo": "q-mat-08",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Em um curso, a nota final é a média ponderada: prova com peso 4, trabalho com peso 3 e seminário com peso 3. Um aluno obteve 6,0 na prova, 8,0 no trabalho e 7,0 no seminário. A nota final desse aluno foi",
+              "gabarito": "B",
+              "comentario": "Média ponderada: (6 × 4 + 8 × 3 + 7 × 3) ÷ (4 + 3 + 3) = (24 + 24 + 21) ÷ 10 = 69 ÷ 10 = 6,9. A alternativa D (7,2) aparece quando se esquece de dividir pela soma dos pesos; a alternativa C (7,0) é a média aritmética simples, que ignora os pesos.",
+              "alternativas": {
+                "A": "6,5.",
+                "B": "6,9.",
+                "C": "7,0.",
+                "D": "7,2.",
+                "E": "7,5."
+              }
+            },
+            {
+              "codigo": "q-mat-09",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "As notas de uma turma em uma prova foram: 3, 4, 4, 5, 6, 7, 7, 7 e 9. A moda e a amplitude dessas notas são, respectivamente,",
+              "gabarito": "A",
+              "comentario": "A moda é o valor mais frequente (7, que aparece três vezes) e a amplitude é a diferença entre o maior e o menor valor (9 − 3 = 6). A alternativa C confunde amplitude com o maior valor; a B confunde a moda com a média; e a D comete os dois erros ao mesmo tempo.",
+              "alternativas": {
+                "A": "7 e 6.",
+                "B": "5 e 6.",
+                "C": "7 e 9.",
+                "D": "5 e 7.",
+                "E": "7 e 3."
+              }
             }
           ]
         },
@@ -211,7 +279,59 @@
               "dica": "Hipotenusa ao quadrado = soma dos catetos ao quadrado."
             }
           ],
-          "questoes": []
+          "questoes": [
+            {
+              "codigo": "q-mat-10",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Uma escada de 5 m de comprimento está apoiada em um muro vertical, com a base a 3 m da parede. Desprezando a espessura da escada, a altura que ela alcança no muro é de",
+              "gabarito": "C",
+              "comentario": "A escada, o muro e o chão formam um triângulo retângulo em que a escada é a hipotenusa. Por Pitágoras: h² + 3² = 5², então h² = 25 − 9 = 16 e h = 4 m. A alternativa E (5 m) confunde a altura com o comprimento da escada, e a B surge de uma soma incorreta dos catetos.",
+              "alternativas": {
+                "A": "2 m.",
+                "B": "3,5 m.",
+                "C": "4 m.",
+                "D": "4,5 m.",
+                "E": "5 m."
+              }
+            },
+            {
+              "codigo": "q-mat-11",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um terreno retangular tem 12 m de frente e 25 m de profundidade. Para cercar todo o seu perímetro com 3 fios de arame, a quantidade mínima de arame necessária é de",
+              "gabarito": "C",
+              "comentario": "O perímetro é 2 × (12 + 25) = 74 m. Como serão três fios, são necessários 3 × 74 = 222 m de arame. A alternativa A usa apenas uma volta do perímetro; a B considera dois fios; a D multiplica 12 × 25 = 300 e confunde área com perímetro; e a E aproxima o resultado sem justificativa.",
+              "alternativas": {
+                "A": "74 m.",
+                "B": "148 m.",
+                "C": "222 m.",
+                "D": "288 m.",
+                "E": "300 m."
+              }
+            },
+            {
+              "codigo": "q-mat-12",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Uma caixa-d'água tem a forma de um paralelepípedo retângulo com 2 m de comprimento, 1,5 m de largura e 1 m de altura. A capacidade dessa caixa, em litros, é de",
+              "gabarito": "D",
+              "comentario": "O volume é 2 × 1,5 × 1 = 3 m³. Como 1 m³ corresponde a 1.000 L, a capacidade é de 3.000 L. A alternativa A erra a conversão (usa 100 L por m³); a C soma as dimensões em vez de multiplicá-las; e a E multiplica por 10.000.",
+              "alternativas": {
+                "A": "300 L.",
+                "B": "1.500 L.",
+                "C": "2.500 L.",
+                "D": "3.000 L.",
+                "E": "30.000 L."
+              }
+            }
+          ]
         }
       ]
     },
@@ -285,6 +405,23 @@
                 "D": "eufemismo.",
                 "E": "antítese."
               }
+            },
+            {
+              "codigo": "q-lin-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Leia o trecho: “A empresa anunciou que manteria o home office, mas reduziu o auxílio-alimentação e passou a exigir três dias presenciais por semana. Nos corredores, o anúncio foi recebido com aplausos discretos.” A partir do trecho, é correto concluir que",
+              "gabarito": "D",
+              "comentario": "O texto informa a manutenção do trabalho remoto, mas acrescenta duas perdas (corte do auxílio e retorno presencial parcial) e registra uma reação irônica, indicada por “aplausos discretos”. A conclusão D articula esses elementos como inferência. A alternativa A apenas repete informação explícita sem interpretar; a B ignora as perdas; a C contradiz o texto; e a E extrapola, pois o trecho não trata de demissões.",
+              "alternativas": {
+                "A": "a empresa manteve integralmente as condições anteriores de trabalho.",
+                "B": "os empregados comemoraram a redução do auxílio-alimentação.",
+                "C": "o home office foi completamente extinto pela empresa.",
+                "D": "a manutenção do trabalho remoto veio acompanhada de perdas, o que explica a reação ambígua dos empregados.",
+                "E": "a empresa demitiu os funcionários que preferiam o trabalho presencial."
+              }
             }
           ]
         },
@@ -332,6 +469,40 @@
                 "D": "fática.",
                 "E": "metalinguística."
               }
+            },
+            {
+              "codigo": "q-lin-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Na manchete “O Brasil chora a morte de sua poeta”, o emprego de “Brasil” no lugar dos brasileiros é um exemplo de",
+              "gabarito": "B",
+              "comentario": "A metonímia substitui um termo por outro com que mantém relação de proximidade (o todo pela parte, o lugar pelos habitantes, o autor pela obra). Aqui, o país representa seus habitantes. A metáfora (A) exigiria uma comparação implícita de semelhança; a hipérbole (C) seria um exagero; o eufemismo (D) suavizaria uma ideia desagradável; e a antítese (E) oporia termos contrários.",
+              "alternativas": {
+                "A": "metáfora.",
+                "B": "metonímia.",
+                "C": "hipérbole.",
+                "D": "eufemismo.",
+                "E": "antítese."
+              }
+            },
+            {
+              "codigo": "q-lin-07",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Em “Alô? Está me ouvindo? Podemos começar a reunião?”, a função da linguagem que predomina é a",
+              "gabarito": "C",
+              "comentario": "A função fática concentra-se no canal de comunicação: testar se ele está aberto e funcionando (“alô?”, “está me ouvindo?”). A emotiva (A) centraria o eu; a referencial (B) informaria fatos; a metalinguística (D) falaria sobre a própria língua; e a poética (E) valorizaria a forma da mensagem.",
+              "alternativas": {
+                "A": "emotiva.",
+                "B": "referencial.",
+                "C": "fática.",
+                "D": "metalinguística.",
+                "E": "poética."
+              }
             }
           ]
         },
@@ -378,6 +549,40 @@
                 "C": "comprovação de que a língua popular não possui regras.",
                 "D": "preconceito linguístico, que desvaloriza o falante por sua variedade.",
                 "E": "fenômeno exclusivo do português, sem equivalentes em outras línguas."
+              }
+            },
+            {
+              "codigo": "q-lin-08",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um estudante escreve “nós vai” em uma mensagem para um amigo e “nós vamos” na redação do ENEM. Essa diferença indica que",
+              "gabarito": "D",
+              "comentario": "A variação linguística é própria de qualquer língua, e o falante escolhe a variedade conforme o contexto: a mensagem privada admite a norma popular, e a redação exige a norma padrão. Isso demonstra competência linguística, não ignorância. A alternativa A nega a existência da variação; a B trata a variedade popular como erro; a C e a E invertem a relação entre contexto e registro.",
+              "alternativas": {
+                "A": "o estudante desconhece a norma padrão da língua portuguesa.",
+                "B": "a forma “nós vai” deve ser corrigida em qualquer situação de fala.",
+                "C": "a redação escolar admite a mesma variedade usada em mensagens privadas.",
+                "D": "o falante domina variedades diferentes e as adequa à situação de comunicação.",
+                "E": "o uso da norma padrão é sinal de maior inteligência."
+              }
+            },
+            {
+              "codigo": "q-lin-09",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Uma campanha de vacinação usa um cartaz com a foto de uma criança sorrindo, uma frase curta e um QR code para agendamento. A articulação entre imagem, texto verbal e recurso digital caracteriza",
+              "gabarito": "C",
+              "comentario": "Textos multimodais combinam linguagens diferentes (verbal, visual, sonora, digital) para construir o sentido, e a imagem e o QR code não são meros enfeites: orientam a leitura e a ação do leitor. A alternativa A trata o cartaz como texto literário; a B ignora o caráter persuasivo da campanha; a D supõe linguagem apenas denotativa, o que não se sustenta na foto; e a E confunde multimodalidade com variação linguística.",
+              "alternativas": {
+                "A": "um gênero do domínio literário, voltado à fruição estética.",
+                "B": "um texto dissertativo-argumentativo, organizado em tese e argumentos.",
+                "C": "um texto multimodal, em que linguagens diferentes se combinam para produzir sentido.",
+                "D": "um texto de linguagem exclusivamente denotativa, sem apelo visual.",
+                "E": "um exemplo de variação linguística regional."
               }
             }
           ]
@@ -454,6 +659,23 @@
                 "D": "fotossíntese realizada pelos consumidores.",
                 "E": "redução da concentração de toxinas nos predadores."
               }
+            },
+            {
+              "codigo": "q-cn-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "O aumento da concentração de gás carbônico na atmosfera está associado à queima de combustíveis fósseis e ao desmatamento. Uma consequência direta desse aumento é",
+              "gabarito": "B",
+              "comentario": "O CO₂ é um dos principais gases do efeito estufa: mais CO₂ retém mais radiação infravermelha na atmosfera, intensificando o efeito estufa e elevando a temperatura média global. A alternativa A não procede, pois a fotossíntese pode até se intensificar com mais CO₂; a C está errada, porque o aquecimento tende a elevar o nível dos oceanos; a D confunde efeito estufa com camada de ozônio; e a E não tem relação com o ciclo do carbono.",
+              "alternativas": {
+                "A": "redução imediata da fotossíntese em todos os ecossistemas.",
+                "B": "intensificação do efeito estufa, com elevação da temperatura média global.",
+                "C": "diminuição do nível dos oceanos por evaporação.",
+                "D": "aumento da camada de ozônio na estratosfera.",
+                "E": "eliminação do ciclo do nitrogênio na biosfera."
+              }
             }
           ]
         },
@@ -518,6 +740,23 @@
                 "D": "90 m/s.",
                 "E": "3 m/s."
               }
+            },
+            {
+              "codigo": "q-cn-07",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um automóvel parte do repouso e, com aceleração constante, atinge a velocidade de 20 m/s em 10 s. A distância percorrida nesse intervalo é de",
+              "gabarito": "C",
+              "comentario": "Como a aceleração é constante, a velocidade média vale (0 + 20) ÷ 2 = 10 m/s. Assim, d = 10 × 10 = 100 m (o mesmo resultado de d = at²/2, com a = 2 m/s²). A alternativa D surge de multiplicar 20 × 10 sem considerar a velocidade média; a B usaria a metade da velocidade média; e a A confunde distância com aceleração.",
+              "alternativas": {
+                "A": "20 m.",
+                "B": "50 m.",
+                "C": "100 m.",
+                "D": "200 m.",
+                "E": "400 m."
+              }
             }
           ]
         },
@@ -564,6 +803,40 @@
                 "C": "0,10 mol/L.",
                 "D": "0,20 mol/L.",
                 "E": "1,00 mol/L."
+              }
+            },
+            {
+              "codigo": "q-cn-08",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Dissolvem-se 20 g de cloreto de sódio em água até completar 500 mL de solução. A concentração dessa solução, em g/L, é de",
+              "gabarito": "C",
+              "comentario": "Concentração comum é massa de soluto dividida pelo volume da solução em litros: 20 g ÷ 0,5 L = 40 g/L. A alternativa E esquece a conversão de mL para L e multiplica por 500 em vez de dividir; a B divide por 1 L; e a A divide a massa pela metade do volume sem justificativa.",
+              "alternativas": {
+                "A": "10 g/L.",
+                "B": "20 g/L.",
+                "C": "40 g/L.",
+                "D": "100 g/L.",
+                "E": "400 g/L."
+              }
+            },
+            {
+              "codigo": "q-cn-09",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O suco de limão tem pH próximo de 2 e a água sanitária, pH próximo de 12. Comparando as duas soluções, é correto afirmar que",
+              "gabarito": "C",
+              "comentario": "A escala de pH vai de 0 a 14: valores abaixo de 7 indicam meio ácido e acima de 7, meio básico. O limão (pH 2) é ácido e a água sanitária (pH 12) é básica, com diferença de 10 unidades na escala. A alternativa E inverte as classificações; a D ignora que nenhuma das duas é neutra; e a A trata as duas como ácidas, o que só valeria para valores abaixo de 7.",
+              "alternativas": {
+                "A": "as duas soluções são ácidas, pois têm pH diferente de 7.",
+                "B": "o limão é básico e a água sanitária é ácida.",
+                "C": "o limão é ácido e a água sanitária é básica, com diferença de 10 unidades de pH.",
+                "D": "as duas soluções são neutras, porque o pH varia com a temperatura.",
+                "E": "a água sanitária é ácida e tem maior concentração de íons H⁺."
               }
             }
           ]
