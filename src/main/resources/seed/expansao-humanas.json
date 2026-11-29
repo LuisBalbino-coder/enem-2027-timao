@@ -1,0 +1,584 @@
+{
+  "materias": [
+    {
+      "slug": "historia",
+      "nome": "História",
+      "area": "Ciências Humanas",
+      "cor": "#D90429",
+      "prioridade": 1,
+      "ordem": 1,
+      "descricao": "Base teórica completa do Brasil e do mundo, com foco no que o ENEM mais cobra: colonial, Era Vargas, guerras e ditadura.",
+      "topicos": [
+        {
+          "slug": "hst-republica-velha",
+          "ordem": 5,
+          "titulo": "República Velha: coronelismo, café e revoltas",
+          "resumo": "Como a República nasceu de cima, funcionou pelo voto de cabresto e explodiu em revoltas como Canudos, Contestado e a Revolta da Vacina.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Da Proclamação à política dos governadores",
+              "arquivo": "aulas/hst-republica-velha.md",
+              "duracaoMin": 24
+            },
+            {
+              "titulo": "Prática: ler fontes e charges da República Velha",
+              "arquivo": "aulas/hst-republica-velha-pratica.md",
+              "duracaoMin": 18
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-hst-rep-01",
+              "frente": "O que era o voto de cabresto?",
+              "verso": "Voto controlado pelo coronel: o eleitor votava no candidato indicado pelo chefe local em troca de favores, emprego ou sob ameaça. O voto era aberto, o que tornava a coerção fácil.",
+              "dica": "Aberto + dependência do coronel."
+            },
+            {
+              "codigo": "fc-hst-rep-02",
+              "frente": "Explique a política do café com leite.",
+              "verso": "Acordo entre as oligarquias de São Paulo (café) e Minas Gerais (leite) para alternar na Presidência e dividir o poder federal, garantindo a política de valorização do café.",
+              "dica": "SP e MG se revezando no poder."
+            },
+            {
+              "codigo": "fc-hst-rep-03",
+              "frente": "Por que Canudos e Contestado foram conflitos também fundiários?",
+              "verso": "Porque envolviam posse de terra, grilagem, concentração fundiária e abandono do Estado, além da religiosidade. As comunidades foram destruídas pelo Exército por ameaçarem a ordem oligárquica.",
+              "dica": "Terra + fé + Estado ausente."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-hst-rep-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Na Primeira República, as eleições eram realizadas com voto aberto e sob forte influência dos chefes locais. O resultado mais direto desse arranjo para a política brasileira foi",
+              "gabarito": "B",
+              "comentario": "O voto aberto e a dependência econômica do eleitor em relação ao coronel permitiam coerção e fraude, mantendo no poder as mesmas oligarquias estaduais. A Constituição de 1891 garantiu apenas cidadania formal: analfabetos, mulheres e soldados ficaram de fora. As demais alternativas supõem partidos programáticos, ampliação efetiva da cidadania, perda de poder dos proprietários ou alternância democrática — nada disso ocorreu.",
+              "alternativas": {
+                "A": "a consolidação de um sistema partidário nacional e programático.",
+                "B": "a permanência das oligarquias estaduais no controle do poder federal.",
+                "C": "a ampliação efetiva da cidadania para mulheres e analfabetos.",
+                "D": "a redução da influência dos grandes proprietários sobre o Estado.",
+                "E": "a alternância democrática entre governo e oposição popular."
+              }
+            },
+            {
+              "codigo": "q-hst-rep-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A Guerra de Canudos (1896–1897) foi tratada pela imprensa republicana como ameaça monarquista, enquanto Euclides da Cunha descreveu o sertanejo como abandonado pelo Estado. A leitura historiográfica atual entende o conflito como resultado de",
+              "gabarito": "D",
+              "comentario": "Canudos combinou messianismo, miséria e ausência de políticas públicas em uma região dominada por latifúndios. A comunidade de Antônio Conselheiro ameaçava o poder local e foi destruída militarmente. A alternativa A erra ao reduzir tudo a fanatismo; B e C inventam alinhamentos com a monarquia e com o Estado; E nega a dimensão social do conflito.",
+              "alternativas": {
+                "A": "fanatismo religioso isolado, sem relação com a questão agrária.",
+                "B": "articulação militar organizada para restaurar a monarquia.",
+                "C": "projeto de industrialização defendido pelos sertanejos.",
+                "D": "exclusão social, concentração de terra e abandono estatal no sertão.",
+                "E": "disputa entre coronéis pelo controle do porto de Salvador."
+              }
+            },
+            {
+              "codigo": "q-hst-rep-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A Revolta da Vacina (1904), no Rio de Janeiro, ocorreu durante a reforma urbana do prefeito Pereira Passos. O episódio revela que a modernização da capital",
+              "gabarito": "A",
+              "comentario": "A reforma expulsou pobres do centro, derrubou cortiços e impôs vacinação obrigatória — mas a cidade não tinha saneamento básico para todos. A revolta foi contra o autoritarismo do Estado e o custo social da modernização. B inverte a causa; C e D ignoram o caráter popular do movimento; E confunde o episódio com a Revolta da Chibata.",
+              "alternativas": {
+                "A": "foi autoritária e excludente, sem resolver os problemas de moradia e saneamento da população pobre.",
+                "B": "contou com ampla participação popular em defesa das medidas sanitárias.",
+                "C": "foi pacífica e restrita às elites cariocas.",
+                "D": "teve como causa exclusiva a disputa entre monarquistas e republicanos.",
+                "E": "foi idêntica à Revolta da Chibata, que também exigia vacinação."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "hst-revolucao-francesa",
+          "ordem": 6,
+          "titulo": "Revolução Francesa e a era napoleônica",
+          "resumo": "Da crise do Antigo Regime ao Código Civil: as fases da Revolução, as ideias iluministas e o legado que chegou ao Brasil.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Antigo Regime, fases e heranças da Revolução",
+              "arquivo": "aulas/hst-revolucao-francesa.md",
+              "duracaoMin": 26
+            },
+            {
+              "titulo": "Prática: documentos, fases e conexões com o Brasil",
+              "arquivo": "aulas/hst-revolucao-francesa-pratica.md",
+              "duracaoMin": 18
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-hst-rev-fr-01",
+              "frente": "Quais eram os três estados do Antigo Regime francês?",
+              "verso": "1º estado: clero, com terras e isenção de impostos. 2º estado: nobreza, com privilégios e cargos. 3º estado: burguesia, camponeses e trabalhadores urbanos — 98% da população, que pagava os impostos.",
+              "dica": "Clero, nobreza, todo o resto."
+            },
+            {
+              "codigo": "fc-hst-rev-fr-02",
+              "frente": "Quais foram as fases da Revolução Francesa?",
+              "verso": "Assembleia Nacional Constituinte (1789–1792), Convenção (1792–1795, com o Terror jacobino), Diretório (1795–1799) e Consulado/Império napoleônico (1799–1815).",
+              "dica": "Constituinte → Convenção → Diretório → Napoleão."
+            },
+            {
+              "codigo": "fc-hst-rev-fr-03",
+              "frente": "Qual foi o principal limite social da Revolução Francesa?",
+              "verso": "A igualdade proclamada era jurídica, não econômica: garantiu a propriedade privada e os interesses da burguesia. Mulheres e escravizados ficaram fora dos direitos, e a escravidão nas colônias só foi abolida em 1848.",
+              "dica": "Igualdade jurídica, não material."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-hst-rev-fr-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "A Declaração dos Direitos do Homem e do Cidadão (1789) afirma que os homens nascem livres e iguais em direitos e que a propriedade é inviolável. Essa combinação indica que a Revolução Francesa",
+              "gabarito": "C",
+              "comentario": "A declaração universalizou direitos civis e a igualdade perante a lei, mas consagrou a propriedade como direito natural — o que atendia à burguesia e não redistribuía terra ou renda. A alternativa A erra ao falar de socialismo; B nega a igualdade jurídica; D confunde com a Revolução Industrial; E ignora operários e camponeses.",
+              "alternativas": {
+                "A": "instaurou um regime socialista de coletivização das terras.",
+                "B": "manteve os privilégios de nascimento da nobreza e do clero.",
+                "C": "garantiu igualdade jurídica, mas preservou a propriedade privada.",
+                "D": "foi um movimento exclusivamente industrial e urbano.",
+                "E": "excluiu operários e camponeses de qualquer participação política."
+              }
+            },
+            {
+              "codigo": "q-hst-rev-fr-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O Código Civil napoleônico (1804) unificou leis, garantiu propriedade e igualdade perante a lei, mas subordinou a mulher ao marido. Esse documento é um bom exemplo de que",
+              "gabarito": "A",
+              "comentario": "O Código Civil consolidou conquistas burguesas e ao mesmo tempo institucionalizou desigualdades de gênero, mostrando que revoluções produzem permanências. As demais alternativas erram ao negar a influência do código, atribuí-lo à restauração monárquica ou ignorar sua difusão na América Latina.",
+              "alternativas": {
+                "A": "as revoluções burguesas avançaram em direitos civis sem eliminar todas as hierarquias.",
+                "B": "a revolução fracassou e não deixou legado jurídico.",
+                "C": "o império napoleônico restaurou o feudalismo na Europa.",
+                "D": "o código não teve influência fora da França.",
+                "E": "a igualdade de gênero já era garantida desde 1789."
+              }
+            },
+            {
+              "codigo": "q-hst-rev-fr-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "dificil",
+              "enunciado": "A Revolução Haitiana (1791–1804) levou à independência do país e ao fim da escravidão na colônia francesa. A relação entre esse processo e a Revolução Francesa pode ser descrita como",
+              "gabarito": "D",
+              "comentario": "Os princípios de liberdade e igualdade foram apropriados pelos escravizados de São Domingos, que radicalizaram a revolução contra a própria França. A metrópole tentou manter a escravidão e Napoleão enviou tropas para restabelecê-la. A, B e C negam essa apropriação; E confunde Haiti com a Inglaterra.",
+              "alternativas": {
+                "A": "independência de um processo totalmente alheio às ideias francesas.",
+                "B": "restauração do pacto colonial com apoio dos revolucionários franceses.",
+                "C": "movimento conduzido pela elite branca local sem participação de escravizados.",
+                "D": "apropriação radical dos princípios revolucionários por africanos escravizados.",
+                "E": "resultado direto da Revolução Industrial inglesa."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "hst-abolicao-pos-abolicao",
+          "ordem": 7,
+          "titulo": "Abolição e pós-abolição: exclusão e racismo estrutural",
+          "resumo": "Leis abolicionistas, resistência negra e o que veio depois de 1888: nenhuma terra, nenhuma escola, nenhuma indenização.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Da Lei Eusébio de Queirós à Lei Áurea — e o que veio depois",
+              "arquivo": "aulas/hst-abolicao-pos-abolicao.md",
+              "duracaoMin": 22
+            },
+            {
+              "titulo": "Prática: fontes, leis e racismo estrutural",
+              "arquivo": "aulas/hst-abolicao-pos-abolicao-pratica.md",
+              "duracaoMin": 17
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-hst-abo-01",
+              "frente": "Cite as leis abolicionistas em ordem.",
+              "verso": "Lei Eusébio de Queirós (1850, fim do tráfico), Lei do Ventre Livre (1871), Lei dos Sexagenários (1885) e Lei Áurea (1888).",
+              "dica": "1850 → 1871 → 1885 → 1888."
+            },
+            {
+              "codigo": "fc-hst-abo-02",
+              "frente": "O que a Lei de Terras de 1850 tem a ver com a abolição?",
+              "verso": "Ao exigir compra para acesso à terra, impediu que ex-escravizados e pobres se tornassem proprietários depois de 1888 — consolidando o latifúndio e a exclusão fundiária.",
+              "dica": "Terra só por compra = exclusão dos libertos."
+            },
+            {
+              "codigo": "fc-hst-abo-03",
+              "frente": "O que é racismo estrutural?",
+              "verso": "Racismo embutido nas instituições e no funcionamento normal da sociedade, que produz desigualdades sem depender de intenção individual: mercado de trabalho, polícia, justiça, escola e renda.",
+              "dica": "Está na estrutura, não só no indivíduo."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-hst-abo-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "A Lei Áurea (1888) aboliu a escravidão sem indenizar senhores e sem criar políticas de acesso à terra, à educação ou ao trabalho para os libertos. Uma consequência de longo prazo dessa forma de abolição foi",
+              "gabarito": "E",
+              "comentario": "Sem terra, escola ou indenização, a população negra foi empurrada para trabalhos informais e periféricos, e o racismo se manteve nas instituições. A alternativa A ignora a Lei de Terras de 1850; B e C descrevem processos que não ocorreram; D reduz a abolição à vontade individual da princesa.",
+              "alternativas": {
+                "A": "a distribuição imediata de pequenas propriedades aos ex-escravizados.",
+                "B": "a integração plena dos libertos ao mercado formal de trabalho.",
+                "C": "a criação de escolas públicas exclusivas para a população negra.",
+                "D": "o fim imediato do preconceito racial no Brasil.",
+                "E": "a manutenção da desigualdade racial e da exclusão social."
+              }
+            },
+            {
+              "codigo": "q-hst-abo-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Anúncios de jornais do século XIX ofereciam recompensa por escravizados fugidos e descreviam suas marcas e ofícios. Para o historiador, esses anúncios são fontes que revelam",
+              "gabarito": "B",
+              "comentario": "Os anúncios documentam a resistência (fugas) e a lógica mercantil da escravidão, além de informarem ofícios e redes de solidariedade. Não provam passividade (A), harmonia (C) ou adesão dos escravizados ao sistema (E). D confunde o objetivo comercial do anúncio com iniciativa dos cativos.",
+              "alternativas": {
+                "A": "a passividade da população escravizada diante da exploração.",
+                "B": "a resistência cotidiana e o caráter mercantil da escravidão.",
+                "C": "a ausência de conflitos entre senhores e escravizados.",
+                "D": "a iniciativa dos próprios escravizados em se anunciar para venda.",
+                "E": "a integração dos escravizados ao mercado de trabalho livre."
+              }
+            },
+            {
+              "codigo": "q-hst-abo-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "dificil",
+              "enunciado": "A política de imigração brasileira no fim do século XIX e início do XX incentivou a vinda de europeus e restringiu a entrada de africanos e asiáticos. Essa política se explica pela combinação de",
+              "gabarito": "C",
+              "comentario": "O projeto de branqueamento, apoiado em teorias raciais pseudocientíficas, buscava substituir a mão de obra escravizada por trabalhadores europeus e 'clarear' a população. A economia também contava: o colono europeu era visto como mais 'adequado' ao trabalho livre. As alternativas A, B e D negam ou invertem esse projeto; E ignora a dimensão racial.",
+              "alternativas": {
+                "A": "interesse humanitário em proteger africanos da escravidão.",
+                "B": "acordos diplomáticos que proibiam a entrada de europeus.",
+                "C": "projeto de branqueamento e busca de mão de obra para a lavoura cafeeira.",
+                "D": "preferência dos fazendeiros por trabalhadores africanos assalariados.",
+                "E": "política de cotas raciais aprovada na Constituição de 1891."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "geografia",
+      "nome": "Geografia",
+      "area": "Ciências Humanas",
+      "cor": "#FF4D5E",
+      "prioridade": 1,
+      "ordem": 2,
+      "descricao": "Urbanização, campo, clima e geopolítica: leitura do espaço brasileiro e mundial com dados e conceitos que o ENEM cobra em gráficos.",
+      "topicos": [
+        {
+          "slug": "geo-industria-brasil",
+          "ordem": 5,
+          "titulo": "Industrialização brasileira e reestruturação produtiva",
+          "resumo": "Substituição de importações, Plano de Metas, concentração no Sudeste, desconcentração relativa e desindustrialização.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Quatro etapas da indústria no Brasil",
+              "arquivo": "aulas/geo-industria-brasil.md",
+              "duracaoMin": 23
+            },
+            {
+              "titulo": "Prática: gráficos e mapas da indústria",
+              "arquivo": "aulas/geo-industria-brasil-pratica.md",
+              "duracaoMin": 18
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-geo-ind-01",
+              "frente": "O que foi a substituição de importações?",
+              "verso": "Estratégia iniciada nos anos 1930 em que o país passou a produzir internamente bens que antes importava, com proteção tarifária e investimento estatal em indústria de base (CSN, Petrobras).",
+              "dica": "Produzir dentro o que se comprava fora."
+            },
+            {
+              "codigo": "fc-geo-ind-02",
+              "frente": "Por que a indústria se concentrou no Sudeste?",
+              "verso": "Pelo capital acumulado com o café, pela rede ferroviária e portuária, pelo mercado consumidor formado pela imigração e pela migração interna, além do apoio estatal.",
+              "dica": "Café + transporte + mercado + Estado."
+            },
+            {
+              "codigo": "fc-geo-ind-03",
+              "frente": "O que é desindustrialização relativa no Brasil?",
+              "verso": "Perda de participação da indústria no PIB e no emprego, com deslocamento para serviços e para exportação de commodities. É relativa porque o país continua produzindo, mas com menos peso industrial na economia.",
+              "dica": "Menos indústria no PIB, mais commodities."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-geo-ind-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Entre 1956 e 1961, o Plano de Metas concentrou investimentos em energia, transporte e indústria de bens de consumo duráveis, com forte entrada de capital estrangeiro. Esse período marcou a",
+              "gabarito": "D",
+              "comentario": "O Plano de Metas de JK internacionalizou a indústria brasileira, atraindo montadoras e ampliando o modelo rodoviarista. As alternativas A e B descrevem fases anteriores; C nega o capital externo; E confunde com o período pós-1990.",
+              "alternativas": {
+                "A": "industrialização incipiente baseada em capital cafeeiro.",
+                "B": "criação das primeiras indústrias têxteis do país.",
+                "C": "nacionalização completa do parque industrial brasileiro.",
+                "D": "internacionalização da economia e consolidação do setor automobilístico.",
+                "E": "reestruturação produtiva com privatizações dos anos 1990."
+              }
+            },
+            {
+              "codigo": "q-geo-ind-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A partir dos anos 1990, empresas industriais passaram a instalar unidades no interior do Brasil em busca de incentivos fiscais e mão de obra mais barata. Esse processo é chamado de desconcentração industrial e deve ser entendido como",
+              "gabarito": "A",
+              "comentario": "A desconcentração é relativa: o Sudeste continua concentrando boa parte da produção, mas outras regiões recebem plantas novas. B nega o fenômeno; C e D confundem incentivo fiscal com fim da indústria paulista; E mistura com desindustrialização, que é perda de peso setorial.",
+              "alternativas": {
+                "A": "desconcentração relativa, pois o Sudeste segue sendo o principal polo industrial.",
+                "B": "desconcentração absoluta, com fim da indústria no Sudeste.",
+                "C": "crescimento exclusivo da indústria paulista.",
+                "D": "processo sem relação com incentivos fiscais ou custos de produção.",
+                "E": "aumento da participação industrial no PIB nacional."
+              }
+            },
+            {
+              "codigo": "q-geo-ind-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "dificil",
+              "enunciado": "A pauta exportadora brasileira tornou-se mais dependente de soja, minério de ferro e petróleo nas últimas décadas. Essa tendência está associada à",
+              "gabarito": "C",
+              "comentario": "A reprimarização acompanha a perda de competitividade industrial (custo Brasil, baixa inovação, concorrência asiática). A alternativa A ignora a desindustrialização; B e D invertem a relação; E confunde com a industrialização da Era Vargas.",
+              "alternativas": {
+                "A": "reindustrialização acelerada com aumento da indústria de alta tecnologia.",
+                "B": "redução das exportações e isolamento econômico do país.",
+                "C": "desindustrialização relativa e perda de competitividade da indústria.",
+                "D": "política de substituição de importações retomada nos anos 2000.",
+                "E": "crescimento da indústria de base durante a Era Vargas."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "geo-recursos-hidricos",
+          "ordem": 6,
+          "titulo": "Água: bacias, usos e crise hídrica",
+          "resumo": "Bacias brasileiras, relevo e aproveitamento, poluição, enchentes, assoreamento e gestão participativa da água.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Bacias hidrográficas, usos e conflitos",
+              "arquivo": "aulas/geo-recursos-hidricos.md",
+              "duracaoMin": 21
+            },
+            {
+              "titulo": "Prática: bacias, enchentes e eutrofização",
+              "arquivo": "aulas/geo-recursos-hidricos-pratica.md",
+              "duracaoMin": 17
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-geo-hid-01",
+              "frente": "Rio de planalto x rio de planície: para que serve cada um?",
+              "verso": "Planalto (declive acentuado) favorece a geração de energia hidrelétrica; planície (declive suave) favorece a navegação.",
+              "dica": "Planalto = energia; planície = barco."
+            },
+            {
+              "codigo": "fc-geo-hid-02",
+              "frente": "O que é eutrofização?",
+              "verso": "Excesso de nutrientes (esgoto, fertilizantes) na água provoca proliferação de algas, redução do oxigênio dissolvido e mortandade de peixes.",
+              "dica": "Nutriente demais = alga demais = peixe nenhum."
+            },
+            {
+              "codigo": "fc-geo-hid-03",
+              "frente": "Por que enchentes urbanas não são apenas um fenômeno natural?",
+              "verso": "A impermeabilização do solo, a canalização de córregos, a ocupação de várzeas e a falta de drenagem e de planejamento agravam o escoamento e transformam chuvas comuns em desastres.",
+              "dica": "Cidade impermeável = água na rua."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-geo-hid-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "O Brasil concentra grande volume de água doce na Bacia Amazônica, mas essa disponibilidade não resolve o abastecimento do Semiárido nordestino. Isso ocorre porque",
+              "gabarito": "B",
+              "comentario": "A distribuição da água não coincide com a da população nem com a infraestrutura de transporte. A Amazônia tem vazão enorme e baixa densidade demográfica, enquanto o Semiárido tem pouca chuva e rios intermitentes. As demais alternativas negam dados geográficos ou atribuem o problema apenas ao clima global.",
+              "alternativas": {
+                "A": "o Semiárido possui reservas subterrâneas maiores que a Amazônia.",
+                "B": "a distribuição da água é desigual em relação à população e à infraestrutura.",
+                "C": "a água amazônica é salobra e imprópria para consumo.",
+                "D": "o Semiárido não sofre escassez hídrica, apenas calor.",
+                "E": "a transposição do São Francisco resolveu o problema na Amazônia."
+              }
+            },
+            {
+              "codigo": "q-geo-hid-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um rio com forte declive em seu leito é mais indicado para a instalação de usinas hidrelétricas, enquanto outro, com baixo declive, favorece o transporte de cargas. Essa diferença decorre do relevo, que condiciona",
+              "gabarito": "A",
+              "comentario": "O declive do leito define a energia potencial da água (potencial hidráulico) e a formação de cachoeiras — favoráveis à hidrelétrica — ou de trechos extensos navegáveis. As outras alternativas tratam de fatores secundários ou irrelevantes, como temperatura ou salinidade.",
+              "alternativas": {
+                "A": "a energia potencial da água e a formação de corredeiras ou planícies.",
+                "B": "a temperatura da água e a presença de peixes.",
+                "C": "a salinidade e o teor de oxigênio dissolvido.",
+                "D": "a quantidade de chuva anual, independente do relevo.",
+                "E": "a largura do rio, que não tem relação com o declive."
+              }
+            },
+            {
+              "codigo": "q-geo-hid-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A crise hídrica no Sudeste em 2014–2015 foi agravada por fatores climáticos e por decisões de gestão. Entre as medidas que reduzem a vulnerabilidade a novas crises, destaca-se",
+              "gabarito": "D",
+              "comentario": "Reduzir perdas na distribuição, reusar água e diversificar mananciais atacam a causa do problema. As alternativas A e B ampliam a dependência de um único reservatório e do regime de chuvas; C piora a qualidade; E aumenta o consumo.",
+              "alternativas": {
+                "A": "concentrar o abastecimento em um único grande reservatório.",
+                "B": "aumentar a dependência exclusiva das chuvas de verão.",
+                "C": "ampliar o lançamento de esgoto sem tratamento nos rios.",
+                "D": "reduzir perdas na rede, reusar água e diversificar mananciais.",
+                "E": "estimular o consumo sem cobrança pelo uso da água."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "geo-populacao-migracoes",
+          "ordem": 7,
+          "titulo": "População, transição demográfica e migrações",
+          "resumo": "Pirâmides etárias, envelhecimento, bônus demográfico, êxodo rural e os fluxos migratórios que chegam ao Brasil.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Ler pirâmides etárias e entender os fluxos migratórios",
+              "arquivo": "aulas/geo-populacao-migracoes.md",
+              "duracaoMin": 22
+            },
+            {
+              "titulo": "Prática: pirâmides, bônus e fluxos migratórios",
+              "arquivo": "aulas/geo-populacao-migracoes-pratica.md",
+              "duracaoMin": 18
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-geo-pop-01",
+              "frente": "Quais são as quatro fases da transição demográfica?",
+              "verso": "1ª: natalidade e mortalidade altas. 2ª: mortalidade cai e natalidade fica alta (explosão demográfica). 3ª: natalidade cai e o crescimento desacelera. 4ª: taxas baixas e estáveis, com envelhecimento.",
+              "dica": "Mortalidade cai primeiro, natalidade depois."
+            },
+            {
+              "codigo": "fc-geo-pop-02",
+              "frente": "O que é bônus demográfico?",
+              "verso": "Período em que a população em idade ativa cresce mais que a dependente (crianças e idosos), abrindo janela de crescimento econômico se houver emprego e qualificação.",
+              "dica": "Muita gente trabalhando, pouca dependente."
+            },
+            {
+              "codigo": "fc-geo-pop-03",
+              "frente": "Diferencie êxodo rural, migração pendular e de retorno.",
+              "verso": "Êxodo rural: campo → cidade. Pendular: mora em uma cidade e trabalha/estuda em outra, indo e voltando. De retorno: o migrante volta ao local de origem.",
+              "dica": "Sai do campo / vai e volta todo dia / volta pra casa."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-geo-pop-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "A comparação entre as pirâmides etárias brasileiras de 1980 e 2020 mostra base mais estreita e topo mais largo na mais recente. Essa mudança indica",
+              "gabarito": "C",
+              "comentario": "Base estreita significa menos crianças (queda da fecundidade) e topo largo significa mais idosos (aumento da expectativa de vida). Não se trata de aumento da natalidade (A), de imigração (B) ou de queda da expectativa de vida (D).",
+              "alternativas": {
+                "A": "aumento da taxa de natalidade e da fecundidade.",
+                "B": "predomínio da imigração internacional sobre o crescimento natural.",
+                "C": "queda da fecundidade e envelhecimento populacional.",
+                "D": "redução da expectativa de vida da população.",
+                "E": "explosão demográfica com crescimento acelerado."
+              }
+            },
+            {
+              "codigo": "q-geo-pop-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O envelhecimento populacional brasileiro pressiona o sistema previdenciário e a saúde. Uma resposta adequada a esse processo é",
+              "gabarito": "B",
+              "comentario": "Envelhecer com saúde exige prevenção, atenção básica e políticas de renda e convivência. Reduzir a natalidade (A) não resolve; C e D agravam a exclusão; E ignora o envelhecimento.",
+              "alternativas": {
+                "A": "proibir políticas de planejamento familiar para aumentar a natalidade.",
+                "B": "ampliar a atenção básica, a prevenção e políticas de renda para idosos.",
+                "C": "reduzir investimentos em saúde pública.",
+                "D": "estimular a saída de idosos do país.",
+                "E": "manter a mesma estrutura etária por meio da imigração exclusivamente europeia."
+              }
+            },
+            {
+              "codigo": "q-geo-pop-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "dificil",
+              "enunciado": "Nas últimas décadas, o Brasil passou a receber haitianos, venezuelanos e bolivianos em busca de trabalho e proteção. Esse fluxo evidencia que o país",
+              "gabarito": "A",
+              "comentario": "O Brasil deixou de ser apenas emissor de migrantes e passou a integrar rotas de destino, o que exige políticas de acolhimento, regularização e combate à xenofobia. B nega o fenômeno; C ignora a motivação econômica e política; D erra ao falar de imigração apenas qualificada; E contradiz os dados.",
+              "alternativas": {
+                "A": "se tornou destino de migrações motivadas por crises econômicas e políticas.",
+                "B": "deixou de receber imigrantes após os anos 1980.",
+                "C": "recebe apenas trabalhadores altamente qualificados.",
+                "D": "não possui legislação sobre refúgio ou migração.",
+                "E": "expulsou todos os imigrantes que chegaram no século XXI."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

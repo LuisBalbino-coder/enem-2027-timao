@@ -1,0 +1,194 @@
+{
+  "materias": [
+    {
+      "slug": "redacao",
+      "nome": "Redação",
+      "area": "Linguagens",
+      "cor": "#FF6B35",
+      "prioridade": 1,
+      "ordem": 3,
+      "descricao": "As 5 competências, a estrutura dissertativo-argumentativa, repertórios coringa e propostas de intervenção completas.",
+      "topicos": [
+        {
+          "slug": "red-estrategia-prova",
+          "ordem": 6,
+          "titulo": "Estratégia de prova: estrutura, tempo e checklist",
+          "resumo": "Como distribuir os 4 parágrafos em 25–30 linhas, gerir o tempo e revisar a proposta de intervenção antes de entregar.",
+          "dificuldade": "facil",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "O passo a passo da redação nota 1000",
+              "arquivo": "aulas/red-dicas-prova.md",
+              "duracaoMin": 20
+            },
+            {
+              "titulo": "Prática: tempo, estrutura e checklist de revisão",
+              "arquivo": "aulas/red-dicas-prova-pratica.md",
+              "duracaoMin": 18
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-red-est-01",
+              "frente": "Quais são os 5 elementos da proposta de intervenção?",
+              "verso": "Agente, ação, meio/modo, finalidade e detalhamento. Sem qualquer um deles, a Competência 5 perde pontos.",
+              "dica": "A A M F D."
+            },
+            {
+              "codigo": "fc-red-est-02",
+              "frente": "Quantas linhas deve ter a redação do ENEM?",
+              "verso": "Entre 25 e 30 linhas. Menos de 8 linhas zera; acima de 30, o excedente é desconsiderado. O ideal é 4 parágrafos bem distribuídos.",
+              "dica": "25 a 30 linhas, 4 parágrafos."
+            },
+            {
+              "codigo": "fc-red-est-03",
+              "frente": "O que zera a redação do ENEM?",
+              "verso": "Fuga total ao tema, não seguir o tipo dissertativo-argumentativo, texto com menos de 8 linhas, cópia dos textos motivadores, identificação na folha e desrespeito aos direitos humanos na proposta (perde a Competência 5).",
+              "dica": "Fuga de tema e menos de 8 linhas."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-red-est-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Um candidato escreve: 'Portanto, é preciso conscientizar as pessoas sobre o problema.' Nessa conclusão, falta principalmente",
+              "gabarito": "B",
+              "comentario": "A frase não define agente nem meio, e a ação é vaga. Uma proposta completa precisa de agente, ação concreta, meio, finalidade e detalhamento. Não há erro de coesão (A), de tema (C) ou de pessoa verbal (D).",
+              "alternativas": {
+                "A": "conectivo de conclusão",
+                "B": "agente definido, meio e detalhamento",
+                "C": "relação com o tema proposto",
+                "D": "uso da primeira pessoa",
+                "E": "citação de repertório"
+              }
+            },
+            {
+              "codigo": "q-red-est-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A Competência 2 avalia a compreensão do tema e o tipo textual. Um texto que discute um assunto próximo, mas não o recorte proposto, é penalizado porque",
+              "gabarito": "D",
+              "comentario": "A banca cobra o recorte exato do tema, não um assunto vizinho. Fugir total ou parcialmente ao tema derruba a Competência 2 e compromete toda a nota.",
+              "alternativas": {
+                "A": "usa vocabulário informal",
+                "B": "tem mais de 30 linhas",
+                "C": "não apresenta proposta de intervenção",
+                "D": "não aborda o recorte temático solicitado",
+                "E": "não usa repertório sociocultural"
+              }
+            },
+            {
+              "codigo": "q-red-est-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um candidato apresenta, nos dois parágrafos de desenvolvimento, apenas exemplos e dados, sem explicar como eles sustentam a tese. Essa falha afeta principalmente a",
+              "gabarito": "C",
+              "comentario": "A Competência 3 avalia a seleção, a relação e a organização das informações em defesa de um ponto de vista. Exemplos sem análise não constroem argumento. Não se trata de norma culta (C1), de recorte temático (C2), de coesão (C4) ou de proposta de intervenção (C5).",
+              "alternativas": {
+                "A": "Competência 1, que avalia a norma culta.",
+                "B": "Competência 2, que avalia o recorte temático.",
+                "C": "Competência 3, que avalia a argumentação.",
+                "D": "Competência 4, que avalia os conectivos.",
+                "E": "Competência 5, que avalia a proposta de intervenção."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "repertorios": [
+    {
+      "codigo": "rep-constituicao-1988",
+      "area": "Direitos e cidadania",
+      "titulo": "Constituição de 1988 — direitos sociais",
+      "autor": "Assembleia Constituinte",
+      "citacao": "São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados.",
+      "aplicacao": "Use quando o tema envolve acesso a serviços públicos, desigualdade ou omissão do Estado: a Constituição garante o direito, mas a efetivação é incompleta.",
+      "tags": "cidadania, estado, direitos sociais"
+    },
+    {
+      "codigo": "rep-bauman-modernidade",
+      "area": "Sociologia",
+      "titulo": "Modernidade líquida",
+      "autor": "Zygmunt Bauman",
+      "citacao": "Vivemos tempos líquidos: nada é feito para durar, e as relações humanas se tornam frágeis e descartáveis.",
+      "aplicacao": "Ideal para temas de redes sociais, consumismo, relações afetivas, solidão urbana e precarização do trabalho.",
+      "tags": "sociedade, tecnologia, consumo"
+    },
+    {
+      "codigo": "rep-milton-santos-cidadania",
+      "area": "Geografia",
+      "titulo": "O espaço dividido / cidadania regulada",
+      "autor": "Milton Santos",
+      "citacao": "O cidadão é também o consumidor, e a cidadania passa a ser medida pelo acesso a bens e serviços.",
+      "aplicacao": "Perfeito para mobilidade urbana, periferização, desigualdade regional e acesso desigual à tecnologia.",
+      "tags": "território, desigualdade, cidade"
+    },
+    {
+      "codigo": "rep-paulo-freire",
+      "area": "Educação",
+      "titulo": "Pedagogia do oprimido",
+      "autor": "Paulo Freire",
+      "citacao": "Educação não transforma o mundo. Educação muda as pessoas. Pessoas transformam o mundo.",
+      "aplicacao": "Use em temas de educação, evasão escolar, acesso ao ensino superior, alfabetização e desigualdade de oportunidades.",
+      "tags": "educação, transformação social"
+    },
+    {
+      "codigo": "rep-acoes-afirmativas",
+      "area": "Direitos e cidadania",
+      "titulo": "Lei de Cotas (Lei 12.711/2012)",
+      "autor": "Congresso Nacional",
+      "citacao": "A lei reserva no mínimo 50% das vagas em instituições federais para estudantes de escolas públicas, com recorte de renda, raça e deficiência.",
+      "aplicacao": "Temas de desigualdade racial, acesso ao ensino superior e políticas de reparação histórica.",
+      "tags": "cotas, racismo, universidade"
+    },
+    {
+      "codigo": "rep-dados-lgpd",
+      "area": "Tecnologia",
+      "titulo": "LGPD — Lei Geral de Proteção de Dados (Lei 13.709/2018)",
+      "autor": "Congresso Nacional",
+      "citacao": "O tratamento de dados pessoais deve ter finalidade específica, consentimento e transparência, sob pena de sanção.",
+      "aplicacao": "Temas de privacidade digital, golpes virtuais, internet e direitos do consumidor.",
+      "tags": "internet, privacidade, tecnologia"
+    }
+  ],
+  "temas": [
+    {
+      "codigo": "tema-saude-mental-jovens",
+      "titulo": "Saúde mental de jovens brasileiros na era digital",
+      "ano": 2026,
+      "proposta": "A partir dos textos motivadores, redija um texto dissertativo-argumentativo sobre os desafios para a saúde mental de jovens brasileiros no contexto de uso intensivo de redes sociais, apresentando proposta de intervenção que respeite os direitos humanos.",
+      "textosMotivadores": "Texto 1: Pesquisas apontam aumento de casos de ansiedade entre adolescentes, associados ao uso prolongado de redes sociais. Texto 2: Especialistas defendem regulação do algoritmo e programas de acolhimento nas escolas. Texto 3: A Lei 14.819/2024 instituiu a Política Nacional de Atenção Psicossocial nas Comunidades Escolares."
+    },
+    {
+      "codigo": "tema-mobilidade-periferias",
+      "titulo": "Mobilidade urbana e desigualdade nas periferias",
+      "ano": 2026,
+      "proposta": "Redija um texto dissertativo-argumentativo sobre os efeitos da precariedade do transporte público na vida de moradores de periferias urbanas brasileiras, propondo uma intervenção social.",
+      "textosMotivadores": "Texto 1: Moradores de periferia gastam até quatro horas por dia em deslocamentos. Texto 2: O Estatuto da Cidade prevê transporte público como direito urbano. Texto 3: Dados mostram que a tarifa pesa mais no orçamento das famílias de baixa renda."
+    },
+    {
+      "codigo": "tema-desinformacao-ia",
+      "titulo": "Desinformação e inteligência artificial no Brasil",
+      "ano": 2026,
+      "proposta": "Redija um texto dissertativo-argumentativo sobre os riscos da desinformação produzida por inteligência artificial para a democracia brasileira, apontando caminhos de enfrentamento.",
+      "textosMotivadores": "Texto 1: Vídeos falsos gerados por IA circulam em períodos eleitorais. Texto 2: A Justiça Eleitoral tem ampliado a fiscalização de conteúdos sintéticos. Texto 3: A educação midiática é apontada como ferramenta central de proteção."
+    },
+    {
+      "codigo": "tema-evasa-escolar",
+      "titulo": "Evasão escolar no ensino médio brasileiro",
+      "ano": 2026,
+      "proposta": "A partir dos textos motivadores, redija um texto dissertativo-argumentativo sobre as causas da evasão escolar no ensino médio e proponha medidas para enfrentá-la.",
+      "textosMotivadores": "Texto 1: A necessidade de trabalhar é a principal causa apontada por jovens que abandonam a escola. Texto 2: A busca ativa escolar é política pública prevista no ECA. Texto 3: O ensino médio noturno concentra os maiores índices de abandono."
+    }
+  ]
+}

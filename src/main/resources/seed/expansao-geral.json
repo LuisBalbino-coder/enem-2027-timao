@@ -1,0 +1,874 @@
+{
+  "materias": [
+    {
+      "slug": "matematica",
+      "nome": "Matemática",
+      "area": "Matemática",
+      "cor": "#FFB703",
+      "prioridade": 2,
+      "ordem": 4,
+      "descricao": "Fundamentos de alto retorno na TRI: proporção, porcentagem, gráficos, estatística e geometria básica.",
+      "topicos": [
+        {
+          "slug": "mat-funcoes-1-2-grau",
+          "ordem": 5,
+          "titulo": "Funções do 1º e 2º grau e exponencial",
+          "resumo": "Reta, parábola e crescimento exponencial: como montar a função, achar raiz, vértice e interpretar gráficos no contexto.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Funções na prática: custo, lucro e crescimento",
+              "arquivo": "aulas/mat-funcoes.md",
+              "duracaoMin": 25
+            },
+            {
+              "titulo": "Prática: montar, resolver e interpretar funções",
+              "arquivo": "aulas/mat-funcoes-pratica.md",
+              "duracaoMin": 20
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-mat-fun-01",
+              "frente": "O que significam a e b em f(x) = ax + b?",
+              "verso": "a é a taxa de variação (inclinação da reta) e b é o valor inicial, onde o gráfico corta o eixo y. Se a > 0, a função é crescente; se a < 0, decrescente.",
+              "dica": "a = inclinação, b = ponto de partida."
+            },
+            {
+              "codigo": "fc-mat-fun-02",
+              "frente": "Como achar o vértice de uma parábola?",
+              "verso": "x_v = −b/(2a) e y_v = f(x_v). Se a > 0, o vértice é ponto de mínimo; se a < 0, de máximo.",
+              "dica": "−b/2a sempre."
+            },
+            {
+              "codigo": "fc-mat-fun-03",
+              "frente": "Quando usar função exponencial?",
+              "verso": "Quando a variação é percentual e acumulativa: juros compostos, crescimento populacional, decaimento radioativo e depreciação. O modelo é f(x) = a·b^x.",
+              "dica": "Variação sempre em %."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-mat-fun-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Uma empresa de transporte cobra R$ 4,00 de taxa fixa mais R$ 2,50 por quilômetro rodado. O valor a ser pago por uma corrida de 14 km é",
+              "gabarito": "C",
+              "comentario": "A função é C(x) = 4 + 2,5x. Para x = 14: C = 4 + 35 = R$ 39,00. A alternativa A esquece a taxa fixa (2,5 × 14 = 35); B usa metade da distância; D dobra a distância (2,5 × 28 = 70, mais 4); E multiplica a taxa fixa pela distância (4 × 14 = 56).",
+              "alternativas": {
+                "A": "R$ 35,00",
+                "B": "R$ 16,50",
+                "C": "R$ 39,00",
+                "D": "R$ 74,00",
+                "E": "R$ 56,00"
+              }
+            },
+            {
+              "codigo": "q-mat-fun-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Uma loja estima que sua receita diária, em reais, é dada por R(x) = −2x² + 120x, em que x é o preço de venda de cada produto. Para obter a receita máxima, o preço deve ser",
+              "gabarito": "B",
+              "comentario": "Como a = −2 < 0, a parábola tem máximo no vértice: x = −120/(2·(−2)) = 30. A receita máxima é R(30) = −1800 + 3600 = R$ 1.800. As outras alternativas usam pontos do gráfico que não são o vértice.",
+              "alternativas": {
+                "A": "R$ 20,00",
+                "B": "R$ 30,00",
+                "C": "R$ 40,00",
+                "D": "R$ 60,00",
+                "E": "R$ 120,00"
+              }
+            },
+            {
+              "codigo": "q-mat-fun-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "dificil",
+              "enunciado": "Uma população de bactérias dobra a cada 3 horas. Partindo de 500 bactérias, a quantidade após 12 horas é",
+              "gabarito": "D",
+              "comentario": "Em 12 horas há 4 intervalos de 3 horas, e cada intervalo dobra a população: 500 · 2⁴ = 500 · 16 = 8.000. Somar (A) ou multiplicar linearmente (B, C, E) ignora o crescimento exponencial.",
+              "alternativas": {
+                "A": "2.000",
+                "B": "4.000",
+                "C": "6.000",
+                "D": "8.000",
+                "E": "16.000"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "mat-probabilidade-combinatoria",
+          "ordem": 6,
+          "titulo": "Probabilidade e análise combinatória",
+          "resumo": "Casos favoráveis sobre possíveis, evento complementar, união, permutação, arranjo e combinação — com os erros clássicos.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Do princípio multiplicativo à probabilidade condicional",
+              "arquivo": "aulas/mat-probabilidade.md",
+              "duracaoMin": 26
+            },
+            {
+              "titulo": "Prática: contar casos e calcular probabilidades",
+              "arquivo": "aulas/mat-probabilidade-pratica.md",
+              "duracaoMin": 20
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-mat-prob-01",
+              "frente": "Como calcular “pelo menos um” em probabilidade?",
+              "verso": "Use o complementar: P(pelo menos um) = 1 − P(nenhum). Exemplo: em 4 lançamentos de dado, P(pelo menos um 6) = 1 − (5/6)^4.",
+              "dica": "1 menos nenhum."
+            },
+            {
+              "codigo": "fc-mat-prob-02",
+              "frente": "Arranjo ou combinação?",
+              "verso": "Se a ordem importa (pódio, senha, fila), use arranjo/permutação. Se não importa (comissão, grupo de amigos, dupla de cartas), use combinação.",
+              "dica": "Ordem muda o resultado? Arranjo."
+            },
+            {
+              "codigo": "fc-mat-prob-03",
+              "frente": "Qual a fórmula da combinação?",
+              "verso": "C(n,p) = n! / [p!·(n−p)!]. Exemplo: C(5,2) = 10, que é o número de duplas possíveis em um grupo de 5 pessoas.",
+              "dica": "Sem ordem, divide pelo fatorial."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-mat-prob-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Em uma urna há 5 bolas vermelhas e 3 azuis. Retirando-se uma bola ao acaso, a probabilidade de ela ser azul é",
+              "gabarito": "C",
+              "comentario": "São 3 casos favoráveis em 8 possíveis: 3/8 = 37,5%. As demais alternativas invertem numerador e denominador ou usam o total errado.",
+              "alternativas": {
+                "A": "1/5",
+                "B": "2/5",
+                "C": "3/8",
+                "D": "5/8",
+                "E": "3/5"
+              }
+            },
+            {
+              "codigo": "q-mat-prob-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Uma equipe de 4 pessoas será escolhida entre 6 candidatos, sem cargos definidos. O número de equipes possíveis é",
+              "gabarito": "B",
+              "comentario": "A ordem não importa, então é combinação: C(6,4) = 15. O arranjo A(6,4) = 360 (alternativa E) só valeria se houvesse cargos distintos.",
+              "alternativas": {
+                "A": "10",
+                "B": "15",
+                "C": "24",
+                "D": "30",
+                "E": "360"
+              }
+            },
+            {
+              "codigo": "q-mat-prob-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "dificil",
+              "enunciado": "De um grupo de 5 mulheres e 4 homens, três pessoas são sorteadas. A probabilidade de o grupo ter exatamente 2 mulheres e 1 homem é de aproximadamente",
+              "gabarito": "D",
+              "comentario": "Total de grupos: C(9,3) = 84. Favoráveis: C(5,2)·C(4,1) = 10·4 = 40. Logo P = 40/84 ≈ 47,6%. As demais alternativas calculam combinações erradas ou esquecem de dividir pelo espaço amostral.",
+              "alternativas": {
+                "A": "12,5%",
+                "B": "23,8%",
+                "C": "35,0%",
+                "D": "47,6%",
+                "E": "60,0%"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "mat-pa-pg",
+          "ordem": 7,
+          "titulo": "Progressões aritméticas e geométricas",
+          "resumo": "Reconhecer se o crescimento é por soma ou por multiplicação, aplicar termo geral e soma, e não confundir com função.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "PA e PG em problemas reais",
+              "arquivo": "aulas/mat-progressoes.md",
+              "duracaoMin": 20
+            },
+            {
+              "titulo": "Prática: PA, PG e somas em problemas reais",
+              "arquivo": "aulas/mat-progressoes-pratica.md",
+              "duracaoMin": 20
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-mat-pa-01",
+              "frente": "Termo geral da PA e da PG?",
+              "verso": "PA: a_n = a_1 + (n−1)·r. PG: a_n = a_1·q^(n−1).",
+              "dica": "Soma (n−1) vezes ou multiplica (n−1) vezes."
+            },
+            {
+              "codigo": "fc-mat-pa-02",
+              "frente": "Soma dos n primeiros termos de uma PA?",
+              "verso": "S_n = (a_1 + a_n)·n/2. É a média entre o primeiro e o último termo multiplicada pela quantidade de termos.",
+              "dica": "Média dos extremos × n."
+            },
+            {
+              "codigo": "fc-mat-pa-03",
+              "frente": "Como distinguir PA de PG no enunciado?",
+              "verso": "Valor fixo somado (R$ 100 a mais por ano) = PA. Percentual fixo (5% a mais por ano, dobra a cada hora) = PG.",
+              "dica": "Valor fixo → PA; % → PG."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-mat-pa-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Um poupador guarda R$ 50 no primeiro mês, R$ 70 no segundo, R$ 90 no terceiro, mantendo o aumento constante. No 12º mês, ele guardará",
+              "gabarito": "C",
+              "comentario": "É uma PA com a₁ = 50 e r = 20: a₁₂ = 50 + 11·20 = R$ 270,00. A alternativa D usa n em vez de (n − 1) e chega a 290; E soma um aumento a mais (310).",
+              "alternativas": {
+                "A": "R$ 230",
+                "B": "R$ 250",
+                "C": "R$ 270",
+                "D": "R$ 290",
+                "E": "R$ 310,00"
+              }
+            },
+            {
+              "codigo": "q-mat-pa-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Uma dívida cresce 10% ao mês. Se hoje ela é de R$ 1.000,00, o valor após 3 meses será de aproximadamente",
+              "gabarito": "B",
+              "comentario": "Crescimento percentual é PG: 1000 · 1,1³ = 1.331. A alternativa A usa juros simples (30% = 1.300), e as demais somam percentuais de forma incorreta.",
+              "alternativas": {
+                "A": "R$ 1.300,00",
+                "B": "R$ 1.331,00",
+                "C": "R$ 1.100,00",
+                "D": "R$ 1.210,00",
+                "E": "R$ 1.500,00"
+              }
+            },
+            {
+              "codigo": "q-mat-pa-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "dificil",
+              "enunciado": "Uma bola cai de 8 m de altura e, a cada quique, atinge 1/2 da altura anterior. A altura máxima após o 4º quique é",
+              "gabarito": "B",
+              "comentario": "As alturas após cada quique formam uma PG com a₁ = 4 e q = 1/2: 4 m, 2 m, 1 m e, no 4º quique, 0,5 m. Quem conta a altura inicial (8 m) como primeiro termo chega a 1 m — a alternativa A.",
+              "alternativas": {
+                "A": "1,0 m",
+                "B": "0,5 m",
+                "C": "2,0 m",
+                "D": "4,0 m",
+                "E": "1,5 m"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "linguagens",
+      "nome": "Linguagens",
+      "area": "Linguagens",
+      "cor": "#4CC9F0",
+      "prioridade": 3,
+      "ordem": 5,
+      "descricao": "Interpretação, figuras de linguagem, funções da linguagem e variação linguística — leitura estratégica para ganhar pontos rápidos.",
+      "topicos": [
+        {
+          "slug": "lin-modernismo",
+          "ordem": 4,
+          "titulo": "Modernismo brasileiro: as três fases",
+          "resumo": "Semana de 1922, Macunaíma, romance de 30 e pós-45 — como identificar ruptura formal e contexto social na prova.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Da Semana de 22 ao concretismo",
+              "arquivo": "aulas/lin-modernismo.md",
+              "duracaoMin": 24
+            },
+            {
+              "titulo": "Prática: identificar fases e autores na prova",
+              "arquivo": "aulas/lin-modernismo-pratica.md",
+              "duracaoMin": 18
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-lin-mod-01",
+              "frente": "Quais são as três fases do Modernismo brasileiro?",
+              "verso": "1ª (1922–1930): ruptura e humor. 2ª (1930–1945): romance regionalista e poesia social. 3ª (pós-1945): rigor formal, concretismo e prosa psicológica.",
+              "dica": "22 / 30 / 45."
+            },
+            {
+              "codigo": "fc-lin-mod-02",
+              "frente": "O que propõe o Manifesto Antropófago?",
+              "verso": "Oswald de Andrade (1928) propõe 'devorar' a cultura estrangeira para transformá-la em algo novo e brasileiro — crítica ao mimetismo e ao nacionalismo ufanista.",
+              "dica": "Devorar para criar."
+            },
+            {
+              "codigo": "fc-lin-mod-03",
+              "frente": "Qual a marca de Vidas Secas?",
+              "verso": "Graciliano Ramos usa frases curtas, animalização dos personagens e ausência de nomes próprios para mostrar a desumanização causada pela seca e pela estrutura social.",
+              "dica": "Seca como estrutura social."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-lin-mod-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "A Semana de Arte Moderna de 1922 foi recebida com vaias pela elite paulistana e inaugurou um debate sobre a identidade nacional. Esse episódio é considerado um marco porque",
+              "gabarito": "D",
+              "comentario": "A Semana propôs romper com o academicismo e buscar linguagem brasileira, sem resolver tudo de imediato. As alternativas A e C negam a ruptura estética; B inventa apoio popular; E confunde com o Romantismo.",
+              "alternativas": {
+                "A": "consolidou o Parnasianismo como escola oficial.",
+                "B": "contou com apoio unânime da crítica e do público.",
+                "C": "recusou qualquer temática nacional.",
+                "D": "abriu caminho para a ruptura estética e para a busca de brasilidade.",
+                "E": "retomou os ideais indianistas do Romantismo."
+              }
+            },
+            {
+              "codigo": "q-lin-mod-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Em Vidas Secas, os personagens são chamados de 'o menino mais velho', 'a mãe' e 'o pai', e Fabiano é comparado a um animal. Esse recurso narrativo serve para",
+              "gabarito": "B",
+              "comentario": "A impessoalidade dos nomes e a animalização mostram a desumanização produzida pela seca e pela exploração, não uma escolha meramente estética. A e C negam o projeto crítico; D erra ao falar de lirismo; E reduz o romance a um retrato pitoresco.",
+              "alternativas": {
+                "A": "demonstrar o domínio do narrador sobre as personagens.",
+                "B": "evidenciar a desumanização imposta pela seca e pela estrutura social.",
+                "C": "suavizar a crítica social em favor do humor.",
+                "D": "criar um efeito lírico e romântico.",
+                "E": "descrever apenas o cotidiano do sertão sem crítica."
+              }
+            },
+            {
+              "codigo": "q-lin-mod-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O romance de 30, do qual Vidas Secas e O Quinze são exemplos, deslocou o foco modernista da experimentação estética para",
+              "gabarito": "B",
+              "comentario": "A segunda fase modernista manteve a liberdade formal, mas colocou no centro a denúncia das desigualdades sociais e regionais. A alternativa A descreve a terceira fase e a elite urbana; C e D retomam escolas anteriores; E contradiz o projeto nacionalista do período.",
+              "alternativas": {
+                "A": "a descrição da vida urbana das elites letradas.",
+                "B": "a denúncia das desigualdades sociais e regionais.",
+                "C": "a defesa do retorno ao Parnasianismo.",
+                "D": "a valorização do idealismo romântico.",
+                "E": "a recusa de qualquer temática nacional."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "lin-coesao-coerencia",
+          "ordem": 5,
+          "titulo": "Coesão, coerência e conectivos",
+          "resumo": "O que liga as frases, o que garante o sentido e o que fazer para não perder pontos na Competência 3 e 4 da redação.",
+          "dificuldade": "facil",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Amarração textual sem decorar lista",
+              "arquivo": "aulas/lin-coesao-coerencia.md",
+              "duracaoMin": 18
+            },
+            {
+              "titulo": "Prática: corrigir referência, conectivo e coerência",
+              "arquivo": "aulas/lin-coesao-coerencia-pratica.md",
+              "duracaoMin": 18
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-lin-coe-01",
+              "frente": "Coesão x coerência?",
+              "verso": "Coesão é a ligação formal entre as partes (conectivos, pronomes). Coerência é a lógica global do texto. Um texto pode ser coeso e incoerente.",
+              "dica": "Forma x sentido."
+            },
+            {
+              "codigo": "fc-lin-coe-02",
+              "frente": "Que conectivo usar para oposição e para conclusão?",
+              "verso": "Oposição: mas, porém, contudo, todavia, entretanto, no entanto. Conclusão: portanto, assim, logo, por isso, em suma.",
+              "dica": "Oposição = 'mas'; conclusão = 'portanto'."
+            },
+            {
+              "codigo": "fc-lin-coe-03",
+              "frente": "Dois erros que quebram a coerência na redação?",
+              "verso": "Mudar de ponto de vista no meio do texto e introduzir tema novo na conclusão. Também quebra a coerência usar 'eu acho' em texto argumentativo formal.",
+              "dica": "Um tema só, do começo ao fim."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-lin-coe-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "No trecho 'A cidade cresceu rapidamente; os serviços públicos, no entanto, não acompanharam esse ritmo', o conectivo destacado estabelece relação de",
+              "gabarito": "C",
+              "comentario": "'No entanto' é conectivo de oposição: contrapõe o crescimento da cidade à falta de serviços. As demais alternativas indicam relações que não aparecem no trecho.",
+              "alternativas": {
+                "A": "adição",
+                "B": "conclusão",
+                "C": "oposição",
+                "D": "finalidade",
+                "E": "condição"
+              }
+            },
+            {
+              "codigo": "q-lin-coe-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Em 'Pedro contou a João que seu celular quebrou', o problema do trecho é de",
+              "gabarito": "B",
+              "comentario": "O pronome 'seu' pode retomar Pedro ou João, criando ambiguidade — falha de coesão referencial. Não há erro de pontuação, ortografia ou tempo verbal, e o texto continua coeso, apenas impreciso.",
+              "alternativas": {
+                "A": "concordância verbal",
+                "B": "ambiguidade referencial",
+                "C": "ortografia",
+                "D": "incoerência temporal",
+                "E": "redundância"
+              }
+            },
+            {
+              "codigo": "q-lin-coe-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Na revisão de uma redação, o autor percebe que um parágrafo de desenvolvimento contradiz a tese apresentada na introdução. Essa falha compromete principalmente",
+              "gabarito": "B",
+              "comentario": "A coerência é a relação lógica entre as partes do texto: se o desenvolvimento nega a tese, o leitor perde o fio argumentativo. Concordância, ortografia e pontuação são problemas de superfície (coesão gramatical) e não explicam a contradição.",
+              "alternativas": {
+                "A": "a ortografia e a acentuação.",
+                "B": "a coerência argumentativa.",
+                "C": "a concordância nominal.",
+                "D": "a pontuação das orações.",
+                "E": "a variedade linguística empregada."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "lin-ingles-leitura",
+          "ordem": 6,
+          "titulo": "Inglês no ENEM: leitura estratégica",
+          "resumo": "Skimming, scanning, cognatos e falsos cognatos para responder as 5 questões de inglês sem traduzir tudo.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Ache a resposta no texto",
+              "arquivo": "aulas/lin-ingles-leitura.md",
+              "duracaoMin": 18
+            },
+            {
+              "titulo": "Prática: skimming, scanning e falsos cognatos",
+              "arquivo": "aulas/lin-ingles-leitura-pratica.md",
+              "duracaoMin": 18
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-lin-ing-01",
+              "frente": "O que é skimming e scanning?",
+              "verso": "Skimming é leitura rápida para captar a ideia geral do texto. Scanning é a busca por uma informação específica (data, nome, número).",
+              "dica": "Geral x específico."
+            },
+            {
+              "codigo": "fc-lin-ing-02",
+              "frente": "Cite quatro falsos cognatos do inglês.",
+              "verso": "Actually = na verdade; pretend = fingir; parents = pais; library = biblioteca. Outros: push = empurrar, realize = perceber.",
+              "dica": "Parece, mas não é."
+            },
+            {
+              "codigo": "fc-lin-ing-03",
+              "frente": "Como reconhecer voz passiva em inglês?",
+              "verso": "Estrutura: verbo to be + particípio (was built, is used, has been made). O foco fica na ação, não em quem a pratica.",
+              "dica": "be + particípio."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-lin-ing-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Read: 'Many companies advertise products as eco-friendly, but actually only a small part of their packaging is recyclable.' The word 'actually' in the sentence means",
+              "gabarito": "D",
+              "comentario": "'Actually' é falso cognato: significa 'na verdade', usado para corrigir uma ideia anterior. Não significa 'atualmente' (A) nem 'finalmente' (C).",
+              "alternativas": {
+                "A": "atualmente",
+                "B": "rapidamente",
+                "C": "finalmente",
+                "D": "na verdade",
+                "E": "certamente"
+              }
+            },
+            {
+              "codigo": "q-lin-ing-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Read: 'The new law was approved after years of pressure from environmental groups.' The sentence is in the passive voice because the focus is on",
+              "gabarito": "B",
+              "comentario": "Na voz passiva (was approved), o destaque é a lei e o processo de aprovação, não quem aprovou. As demais alternativas descrevem funções que a estrutura não cumpre.",
+              "alternativas": {
+                "A": "quem aprovou a lei",
+                "B": "a lei e o processo de aprovação, não no agente",
+                "C": "o tempo verbal futuro",
+                "D": "uma ordem direta ao leitor",
+                "E": "uma pergunta indireta"
+              }
+            },
+            {
+              "codigo": "q-lin-ing-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Read: 'Despite the high cost, many families still choose to install solar panels.' The word 'despite' introduces",
+              "gabarito": "C",
+              "comentario": "A palavra destacada é conectivo de concessão: indica que o custo alto não impediu a escolha. Em português, equivale a 'apesar de'. Não expressa causa (A), condição (B), finalidade (D) ou consequência (E).",
+              "alternativas": {
+                "A": "uma causa.",
+                "B": "uma condição.",
+                "C": "uma concessão, com ideia de contraste.",
+                "D": "uma finalidade.",
+                "E": "uma consequência."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-natureza",
+      "nome": "Ciências da Natureza",
+      "area": "Ciências da Natureza",
+      "cor": "#2EC4B6",
+      "prioridade": 3,
+      "ordem": 6,
+      "descricao": "Biologia, Física e Química essenciais: ecologia, cinemática e soluções, com foco em interpretação e fórmulas básicas.",
+      "topicos": [
+        {
+          "slug": "cn-eletricidade-consumo",
+          "ordem": 4,
+          "titulo": "Eletricidade, potência e consumo de energia",
+          "resumo": "Lei de Ohm, potência, kWh, série e paralelo — o conteúdo que mais aparece nas questões de conta de luz.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Do circuito à conta de luz",
+              "arquivo": "aulas/cn-eletricidade.md",
+              "duracaoMin": 24
+            },
+            {
+              "titulo": "Prática: conta de luz, Ohm e associação",
+              "arquivo": "aulas/cn-eletricidade-pratica.md",
+              "duracaoMin": 20
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-cn-ele-01",
+              "frente": "Quais são as fórmulas de potência elétrica?",
+              "verso": "P = U·i; P = R·i²; P = U²/R. E energia consumida é E = P·t (com P em kW e t em h para obter kWh).",
+              "dica": "P = U·i é a principal."
+            },
+            {
+              "codigo": "fc-cn-ele-02",
+              "frente": "Como se calcula a resistência equivalente em série e em paralelo?",
+              "verso": "Série: soma direta (R1 + R2). Paralelo: 1/R = 1/R1 + 1/R2, ou R = (R1·R2)/(R1+R2) para dois resistores.",
+              "dica": "Série soma; paralelo divide."
+            },
+            {
+              "codigo": "fc-cn-ele-03",
+              "frente": "Por que o chuveiro elétrico consome tanto?",
+              "verso": "Porque usa efeito Joule para aquecer água: potência alta (4.000 a 7.500 W) durante o banho. Um banho de 15 min pode gastar mais que vários aparelhos pequenos.",
+              "dica": "Efeito Joule + potência alta."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-cn-ele-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Um chuveiro de 5.500 W é usado 20 minutos por dia. O consumo mensal (30 dias) desse aparelho é de aproximadamente",
+              "gabarito": "C",
+              "comentario": "20 min = 1/3 h. E = 5,5 kW × (1/3) h ≈ 1,83 kWh/dia; em 30 dias, ≈ 55 kWh. A alternativa A usa 2 h; D usa 20 h (esquece de converter minutos em horas); E usa 30 h.",
+              "alternativas": {
+                "A": "11 kWh",
+                "B": "27 kWh",
+                "C": "55 kWh",
+                "D": "110 kWh",
+                "E": "165 kWh"
+              }
+            },
+            {
+              "codigo": "q-cn-ele-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Em uma residência, as lâmpadas são ligadas de modo que, ao queimar uma, as outras continuem acesas e todas recebam a mesma tensão. Esse tipo de ligação é",
+              "gabarito": "B",
+              "comentario": "Em paralelo, cada aparelho recebe a tensão da rede e funciona independentemente. Na série, a corrente é a mesma e a interrupção de uma apaga o circuito.",
+              "alternativas": {
+                "A": "em série, pois a corrente é a mesma em todos os pontos.",
+                "B": "em paralelo, pois cada uma recebe a tensão da rede.",
+                "C": "em curto-circuito controlado.",
+                "D": "em série, com resistência total menor que a de cada lâmpada.",
+                "E": "mista, sem relação com o funcionamento independente."
+              }
+            },
+            {
+              "codigo": "q-cn-ele-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Três resistores de 6 Ω são associados em paralelo. A resistência equivalente da associação é de",
+              "gabarito": "D",
+              "comentario": "Em paralelo, 1/R = 1/6 + 1/6 + 1/6 = 3/6, logo R = 2 Ω. A associação em paralelo sempre tem resistência menor que a do menor resistor; 18 Ω seria a soma em série.",
+              "alternativas": {
+                "A": "18 Ω",
+                "B": "6 Ω",
+                "C": "3 Ω",
+                "D": "2 Ω",
+                "E": "0,5 Ω"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "cn-genetica-hereditariedade",
+          "ordem": 5,
+          "titulo": "Genética: Mendel, heredogramas e grupos sanguíneos",
+          "resumo": "Alelos dominantes e recessivos, as duas leis de Mendel, leitura de heredograma e sistema ABO/Rh.",
+          "dificuldade": "medio",
+          "fase": 1,
+          "aulas": [
+            {
+              "titulo": "Proporções mendelianas sem decoreba",
+              "arquivo": "aulas/cn-genetica.md",
+              "duracaoMin": 25
+            },
+            {
+              "titulo": "Prática: Punnett, heredograma e ABO",
+              "arquivo": "aulas/cn-genetica-pratica.md",
+              "duracaoMin": 20
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-cn-gen-01",
+              "frente": "Qual proporção fenotípica sai de Aa × Aa?",
+              "verso": "3 dominantes : 1 recessivo (1 AA : 2 Aa : 1 aa). A proporção 9:3:3:1 aparece no cruzamento de dois genes independentes (AaBb × AaBb).",
+              "dica": "Um gene: 3:1. Dois genes: 9:3:3:1."
+            },
+            {
+              "codigo": "fc-cn-gen-02",
+              "frente": "Como saber se uma herança é recessiva em um heredograma?",
+              "verso": "Quando pais não afetados têm filho afetado. Se a doença aparece mais em homens e a mãe é portadora, pode ser ligada ao X recessiva.",
+              "dica": "Pais normais, filho afetado = recessiva."
+            },
+            {
+              "codigo": "fc-cn-gen-03",
+              "frente": "Genótipos do sistema ABO?",
+              "verso": "A: I^A I^A ou I^A i. B: I^B I^B ou I^B i. AB: I^A I^B. O: ii. I^A e I^B são codominantes e i é recessivo.",
+              "dica": "AB é codominância; O é ii."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-cn-gen-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Do cruzamento entre dois indivíduos heterozigotos (Aa × Aa) para uma característica de dominância completa, a proporção esperada de descendentes com fenótipo recessivo é",
+              "gabarito": "B",
+              "comentario": "O quadro de Punnett gera 1 AA : 2 Aa : 1 aa. Apenas aa mostra o fenótipo recessivo, ou seja, 1/4 = 25%.",
+              "alternativas": {
+                "A": "0%",
+                "B": "25%",
+                "C": "50%",
+                "D": "75%",
+                "E": "100%"
+              }
+            },
+            {
+              "codigo": "q-cn-gen-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um casal em que ambos têm sangue tipo A pode ter filho de sangue tipo O? E tipo AB?",
+              "gabarito": "A",
+              "comentario": "Se ambos são I^A i, o filho pode ser ii (tipo O), mas nunca AB, porque nenhum dos dois possui o alelo I^B. As demais alternativas contrariam a herança do sistema ABO.",
+              "alternativas": {
+                "A": "Sim para O, não para AB.",
+                "B": "Sim para O e sim para AB.",
+                "C": "Não para O e sim para AB.",
+                "D": "Não para O e não para AB.",
+                "E": "Só é possível se um dos pais for tipo B."
+              }
+            },
+            {
+              "codigo": "q-cn-gen-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Em uma família, um casal sem a doença tem uma filha afetada por uma condição genética recessiva. A explicação mais provável é que",
+              "gabarito": "B",
+              "comentario": "Se os pais não manifestam a doença, mas a filha manifesta, ambos precisam ser heterozigotos (Aa × Aa), com 25% de chance para aa. Herança ligada ao Y não afetaria uma menina, e uma doença dominante apareceria em pelo menos um dos pais.",
+              "alternativas": {
+                "A": "a doença seja dominante e um dos pais também seja afetado.",
+                "B": "os dois pais sejam heterozigotos para o alelo recessivo.",
+                "C": "a doença esteja ligada ao cromossomo Y.",
+                "D": "a menina tenha adquirido o alelo apenas do pai, por ser dominante.",
+                "E": "a herança seja exclusivamente mitocondrial."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "cn-reacoes-estequiometria",
+          "ordem": 6,
+          "titulo": "Reações químicas, mol e estequiometria",
+          "resumo": "Balanceamento, mol, cálculo estequiométrico, reagente limitante, soluções e pH — a base da química do ENEM.",
+          "dificuldade": "dificil",
+          "fase": 2,
+          "aulas": [
+            {
+              "titulo": "Do balanceamento ao cálculo com mol",
+              "arquivo": "aulas/cn-reacoes-quimicas.md",
+              "duracaoMin": 27
+            },
+            {
+              "titulo": "Prática: mol, limitante, soluções e pH",
+              "arquivo": "aulas/cn-reacoes-quimicas-pratica.md",
+              "duracaoMin": 20
+            }
+          ],
+          "flashcards": [
+            {
+              "codigo": "fc-cn-rea-01",
+              "frente": "O que é 1 mol?",
+              "verso": "Quantidade de matéria com 6,02 × 10²³ partículas. A massa de 1 mol em gramas é numericamente igual à massa molar (H₂O: 18 g/mol).",
+              "dica": "6,02 × 10²³."
+            },
+            {
+              "codigo": "fc-cn-rea-02",
+              "frente": "Como achar o reagente limitante?",
+              "verso": "Divida a quantidade de mol de cada reagente pelo seu coeficiente na equação balanceada. O menor resultado é o limitante.",
+              "dica": "Mol dividido pelo coeficiente."
+            },
+            {
+              "codigo": "fc-cn-rea-03",
+              "frente": "Fórmulas de concentração e diluição?",
+              "verso": "C = m/V (g/L); M = n/V (mol/L); diluição: C₁V₁ = C₂V₂. pH = −log[H⁺], com escala de 0 a 14.",
+              "dica": "C₁V₁ = C₂V₂."
+            }
+          ],
+          "questoes": [
+            {
+              "codigo": "q-cn-rea-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Quantos mols há em 36 g de água (H₂O, M = 18 g/mol)?",
+              "gabarito": "C",
+              "comentario": "n = m/M = 36/18 = 2 mol. A alternativa A confunde gramas com mols; B e E erram a divisão; D multiplica em vez de dividir.",
+              "alternativas": {
+                "A": "1 mol",
+                "B": "1,5 mol",
+                "C": "2 mol",
+                "D": "18 mol",
+                "E": "36 mol"
+              }
+            },
+            {
+              "codigo": "q-cn-rea-02",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "dificil",
+              "enunciado": "Na combustão completa do metano (CH₄ + 2 O₂ → CO₂ + 2 H₂O), 16 g de CH₄ reagem com 64 g de O₂. A massa de CO₂ formada é",
+              "gabarito": "D",
+              "comentario": "16 g de CH₄ = 1 mol, que produz 1 mol de CO₂ (44 g/mol). Há 64 g de O₂ = 2 mol, exatamente a proporção exigida — nenhum dos dois é limitante. As demais alternativas confundem massas molares ou proporções.",
+              "alternativas": {
+                "A": "16 g",
+                "B": "18 g",
+                "C": "32 g",
+                "D": "44 g",
+                "E": "64 g"
+              }
+            },
+            {
+              "codigo": "q-cn-rea-03",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "100 mL de uma solução de NaCl 0,5 mol/L são diluídos com água até o volume final de 500 mL. A concentração final da solução é de",
+              "gabarito": "B",
+              "comentario": "Na diluição, C₁V₁ = C₂V₂: 0,5 × 0,1 = C₂ × 0,5, logo C₂ = 0,1 mol/L. A quantidade de soluto não muda; o volume quintuplicou, então a concentração caiu cinco vezes.",
+              "alternativas": {
+                "A": "0,05 mol/L",
+                "B": "0,1 mol/L",
+                "C": "0,25 mol/L",
+                "D": "0,5 mol/L",
+                "E": "2,5 mol/L"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
