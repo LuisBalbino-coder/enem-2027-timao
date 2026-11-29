@@ -26,6 +26,9 @@ public final class Seed {
             "/seed/humanas.json",
             "/seed/redacao.json",
             "/seed/geral.json",
+            "/seed/expansao-humanas.json",
+            "/seed/expansao-geral.json",
+            "/seed/expansao-redacao.json",
             "/seed/calendario.json");
 
     private Seed() {
@@ -139,6 +142,7 @@ public final class Seed {
         if (slug == null) {
             throw new IllegalArgumentException("Tópico sem slug no seed");
         }
+        int ordemFinal = inteiro(t, "ordem", ordem);
         Integer id = buscarId(c, "SELECT id FROM topico WHERE slug = ?", slug);
         if (id == null) {
             String sql = "INSERT INTO topico (materia_id, slug, titulo, resumo, dificuldade, fase, ordem) VALUES (?,?,?,?,?,?,?)";
@@ -149,7 +153,7 @@ public final class Seed {
                 ps.setString(4, texto(t, "resumo"));
                 ps.setString(5, texto(t, "dificuldade", "medio"));
                 ps.setInt(6, inteiro(t, "fase", 1));
-                ps.setInt(7, ordem);
+                ps.setInt(7, ordemFinal);
                 ps.executeUpdate();
                 try (ResultSet chaves = ps.getGeneratedKeys()) {
                     chaves.next();
@@ -164,7 +168,7 @@ public final class Seed {
                 ps.setString(3, texto(t, "resumo"));
                 ps.setString(4, texto(t, "dificuldade", "medio"));
                 ps.setInt(5, inteiro(t, "fase", 1));
-                ps.setInt(6, ordem);
+                ps.setInt(6, ordemFinal);
                 ps.setInt(7, id);
                 ps.executeUpdate();
             }
