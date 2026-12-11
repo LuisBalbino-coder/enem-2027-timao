@@ -336,6 +336,23 @@
                 "D": "4,0 m",
                 "E": "1,5 m"
               }
+            },
+            {
+              "codigo": "q-mat-pa-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Em uma progressão aritmética, o primeiro termo é 3 e a razão é 4. O décimo termo é",
+              "gabarito": "C",
+              "comentario": "O termo geral da PA é aₙ = a₁ + (n − 1)r. Para n = 10: a₁₀ = 3 + 9 × 4 = 3 + 36 = 39. A alternativa A usa 3 + 9 × 4? Não: 36 esquece o primeiro termo; a B arredonda; a E subtrai em vez de somar.",
+              "alternativas": {
+                "A": "36",
+                "B": "40",
+                "C": "39",
+                "D": "43",
+                "E": "27"
+              }
             }
           ]
         }
@@ -439,6 +456,23 @@
                 "C": "a defesa do retorno ao Parnasianismo.",
                 "D": "a valorização do idealismo romântico.",
                 "E": "a recusa de qualquer temática nacional."
+              }
+            },
+            {
+              "codigo": "q-lin-mod-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A Semana de Arte Moderna de 1922 foi importante porque",
+              "gabarito": "B",
+              "comentario": "A Semana reuniu artistas que criticavam o academicismo e buscavam uma expressão nacional, com liberdade formal, verso livre e temas brasileiros. Não foi um movimento único nem homogêneo, mas um marco de ruptura. Não proibiu o português nem defendeu o estilo colonial; ao contrário, rompeu com modelos importados.",
+              "alternativas": {
+                "A": "consolidou o academicismo nas artes brasileiras",
+                "B": "questionou modelos acadêmicos e propôs uma arte brasileira, com rupturas formais",
+                "C": "proibiu o uso da língua portuguesa nas obras",
+                "D": "defendeu o retorno ao estilo colonial",
+                "E": "acabou com a literatura no Brasil"
               }
             }
           ]
@@ -642,6 +676,23 @@
                 "C": "uma concessão, com ideia de contraste.",
                 "D": "uma finalidade.",
                 "E": "uma consequência."
+              }
+            },
+            {
+              "codigo": "q-lin-ing-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Read: “The study found that students who slept more performed better on tests.” According to the text, students who slept more",
+              "gabarito": "B",
+              "comentario": "“Performed better on tests” significa “tiveram melhores resultados nas provas”. O texto não diz que estudaram menos nem que faltaram mais; ele relaciona mais sono a melhor desempenho. A alternativa D contradiz o texto, e a E inventa uma informação.",
+              "alternativas": {
+                "A": "studied less",
+                "B": "had better test results",
+                "C": "missed more classes",
+                "D": "had worse grades",
+                "E": "did not take tests"
               }
             }
           ]
@@ -966,6 +1017,23 @@
                 "C": "0,25 mol/L",
                 "D": "0,5 mol/L",
                 "E": "2,5 mol/L"
+              }
+            },
+            {
+              "codigo": "q-cn-rea-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Na reação 2 H₂ + O₂ → 2 H₂O, com 4 mols de H₂ e oxigênio em excesso, formam-se",
+              "gabarito": "C",
+              "comentario": "A proporção da equação é 2 mols de H₂ para 2 mols de H₂O, ou 1:1. Com 4 mols de H₂ e O₂ suficiente, formam-se 4 mols de água. A alternativa A usa a proporção do O₂ (1:2) e a E dobra duas vezes o valor.",
+              "alternativas": {
+                "A": "2 mols de água",
+                "B": "3 mols de água",
+                "C": "4 mols de água",
+                "D": "6 mols de água",
+                "E": "8 mols de água"
               }
             }
           ]
