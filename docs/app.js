@@ -370,6 +370,12 @@
         return;
       }
 
+      const desafioRapido = evento.target.closest("[data-desafio-rapido]");
+      if (desafioRapido) {
+        iniciarSimulado(5, true);
+        return;
+      }
+
       const simuladoFinalizar = evento.target.closest("[data-simulado-finalizar]");
       if (simuladoFinalizar) {
         finalizarSimulado();
@@ -984,6 +990,7 @@
         </div>
         <div class="editor-acoes">
           <button class="botao" data-simulado-iniciar>Simulado cronometrado</button>
+          <button class="botao-fantasma" data-desafio-rapido>Desafio rápido (5)</button>
           <button class="botao-fantasma" data-ir-erros>Revisar erros (${erros.pendentes})</button>
         </div>
       </div>
@@ -1215,7 +1222,7 @@
     estado.timerSimulado = setInterval(atualizar, 1000);
   }
 
-  function iniciarSimulado() {
+  function iniciarSimulado(quantidade = 20, desafio = false) {
     if (estado.simulado && !estado.simulado.finalizado &&
         !window.confirm("Já existe um simulado em andamento. Começar outro e perder o atual?")) {
       return;
@@ -1224,12 +1231,14 @@
       toast("As questões ainda não carregaram.");
       return;
     }
-    const questoes = embaralhar(estado.questoes).slice(0, 20);
+    const total = Math.min(quantidade, estado.questoes.length);
+    const questoes = embaralhar(estado.questoes).slice(0, total);
     estado.simulado = {
       questoes,
       respostas: new Map(),
       inicio: Date.now(),
-      finalizado: null
+      finalizado: null,
+      desafio
     };
     renderQuestoes();
     iniciarTimerSimulado();
@@ -1244,7 +1253,7 @@
     $("#view-questoes").innerHTML = `
       <div class="simulado-topo">
         <div>
-          <h2>Simulado cronometrado</h2>
+          <h2>${s.desafio ? "Desafio rápido" : "Simulado cronometrado"}</h2>
           <p>${s.questoes.length} questões sorteadas. Responda sem consultar o gabarito; a correção aparece no fim.</p>
         </div>
       </div>
