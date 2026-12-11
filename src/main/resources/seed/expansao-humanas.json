@@ -46,6 +46,12 @@
               "frente": "Por que Canudos e Contestado foram conflitos também fundiários?",
               "verso": "Porque envolviam posse de terra, grilagem, concentração fundiária e abandono do Estado, além da religiosidade. As comunidades foram destruídas pelo Exército por ameaçarem a ordem oligárquica.",
               "dica": "Terra + fé + Estado ausente."
+            },
+            {
+              "codigo": "fc2-hst-rep-01",
+              "frente": "Como funcionava o coronelismo?",
+              "verso": "O coronel controlava votos no município em troca de favores (emprego, terra, proteção). O voto era aberto e frequentemente fraudado; a \"política dos governadores\" ligava essas oligarquias ao governo federal.",
+              "dica": "Voto de cabresto."
             }
           ],
           "questoes": [
@@ -116,6 +122,23 @@
                 "D": "proibição do voto de cabresto e criação da Justiça Eleitoral",
                 "E": "distribuição de terras aos pequenos proprietários"
               }
+            },
+            {
+              "codigo": "q2-hst-rep-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A \"política dos governadores\" na República Velha funcionava por meio",
+              "gabarito": "D",
+              "comentario": "Troca de apoio entre o governo federal e as oligarquias estaduais, com o controle das eleições e da verificação de poderes. O coronelismo garantia votos em troca de favores, e a fraude era comum.",
+              "alternativas": {
+                "A": "de eleições diretas e livres em todos os estados",
+                "B": "do voto secreto e universal",
+                "C": "da alternância entre partidos de esquerda",
+                "D": "de alianças entre o governo federal e as oligarquias estaduais, com fraude eleitoral",
+                "E": "da autonomia total dos municípios"
+              }
             }
           ]
         },
@@ -156,6 +179,12 @@
               "frente": "Qual foi o principal limite social da Revolução Francesa?",
               "verso": "A igualdade proclamada era jurídica, não econômica: garantiu a propriedade privada e os interesses da burguesia. Mulheres e escravizados ficaram fora dos direitos, e a escravidão nas colônias só foi abolida em 1848.",
               "dica": "Igualdade jurídica, não material."
+            },
+            {
+              "codigo": "fc2-hst-rev-01",
+              "frente": "Quem eram jacobinos e sans-culottes?",
+              "verso": "Jacobinos: grupo radical que liderou a Convenção e o Terror (Robespierre). Sans-culottes: trabalhadores urbanos que apoiavam medidas populares, como controle de preços.",
+              "dica": "Radicais + povo urbano."
             }
           ],
           "questoes": [
@@ -209,6 +238,23 @@
                 "D": "apropriação radical dos princípios revolucionários por africanos escravizados.",
                 "E": "resultado direto da Revolução Industrial inglesa."
               }
+            },
+            {
+              "codigo": "q2-hst-rev-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Em 1793, os jacobinos, com apoio dos sans-culottes, assumiram o poder na Revolução Francesa e",
+              "gabarito": "C",
+              "comentario": "Os jacobinos instalaram a Convenção e o Terror, com execuções e controle de preços, além de abolir a escravidão nas colônias. A fase terminou com o golpe do 9 Termidor, em 1794.",
+              "alternativas": {
+                "A": "restauraram o Antigo Regime e o poder do clero",
+                "B": "entregaram o poder à nobreza emigrada",
+                "C": "radicalizaram a revolução, com o Terror e medidas populares",
+                "D": "criaram o Império Napoleônico imediatamente",
+                "E": "devolveram as terras aos senhores feudais"
+              }
             }
           ]
         },
@@ -249,6 +295,12 @@
               "frente": "O que é racismo estrutural?",
               "verso": "Racismo embutido nas instituições e no funcionamento normal da sociedade, que produz desigualdades sem depender de intenção individual: mercado de trabalho, polícia, justiça, escola e renda.",
               "dica": "Está na estrutura, não só no indivíduo."
+            },
+            {
+              "codigo": "fc2-hst-abo-01",
+              "frente": "Por que a abolição não resolveu a desigualdade racial?",
+              "verso": "Porque não houve distribuição de terra, indenização, educação nem políticas de trabalho para os libertos. A exclusão social se somou ao racismo e criou desigualdades que persistem.",
+              "dica": "Liberdade sem condições materiais."
             }
           ],
           "questoes": [
@@ -319,6 +371,23 @@
                 "D": "extinguiu os latifúndios e criou pequenas propriedades",
                 "E": "garantiu usucapião imediato a quem ocupasse terras por um ano"
               }
+            },
+            {
+              "codigo": "q2-hst-abo-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A Lei Áurea (1888) aboliu a escravidão no Brasil, mas não garantiu",
+              "gabarito": "B",
+              "comentario": "A lei não previu indenização, terra ou educação para os libertos. Sem políticas de inclusão, a população negra ficou em grande parte à margem do mercado de trabalho formal, o que alimentou o racismo estrutural.",
+              "alternativas": {
+                "A": "o fim jurídico da escravidão",
+                "B": "terra, indenização ou políticas de inclusão para os libertos",
+                "C": "a proibição do trabalho infantil",
+                "D": "a liberdade dos nascidos após 1871",
+                "E": "a abolição nas cidades"
+              }
             }
           ]
         }
@@ -370,6 +439,12 @@
               "frente": "O que é desindustrialização relativa no Brasil?",
               "verso": "Perda de participação da indústria no PIB e no emprego, com deslocamento para serviços e para exportação de commodities. É relativa porque o país continua produzindo, mas com menos peso industrial na economia.",
               "dica": "Menos indústria no PIB, mais commodities."
+            },
+            {
+              "codigo": "fc2-geo-ind-01",
+              "frente": "Por que a indústria saiu da Grande São Paulo?",
+              "verso": "Para reduzir custos: incentivos fiscais de outros estados, mão de obra mais barata, sindicatos menos fortes e custos de transporte e de terreno menores. É a desconcentração industrial.",
+              "dica": "Custos e incentivos."
             }
           ],
           "questoes": [
@@ -440,6 +515,23 @@
                 "D": "desindustrialização total do Sudeste",
                 "E": "transferência da indústria para o campo, perto das lavouras"
               }
+            },
+            {
+              "codigo": "q2-geo-ind-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A desconcentração industrial brasileira, a partir dos anos 1990, caracterizou-se por",
+              "gabarito": "C",
+              "comentario": "Empresas saíram da Região Metropolitana de São Paulo para o interior e para outros estados, em busca de incentivos fiscais, mão de obra mais barata e menor custo logístico. São Paulo ainda concentra a indústria mais moderna.",
+              "alternativas": {
+                "A": "fim da indústria no Sudeste",
+                "B": "crescimento igual em todas as regiões",
+                "C": "deslocamento de fábricas para o interior e para outros estados",
+                "D": "retorno ao modelo agrário-exportador",
+                "E": "proibição de incentivos fiscais"
+              }
             }
           ]
         },
@@ -480,6 +572,12 @@
               "frente": "Por que enchentes urbanas não são apenas um fenômeno natural?",
               "verso": "A impermeabilização do solo, a canalização de córregos, a ocupação de várzeas e a falta de drenagem e de planejamento agravam o escoamento e transformam chuvas comuns em desastres.",
               "dica": "Cidade impermeável = água na rua."
+            },
+            {
+              "codigo": "fc2-geo-hid-01",
+              "frente": "O que é o Aquífero Guarani?",
+              "verso": "Uma vasta reserva de água subterrânea sob Brasil, Argentina, Uruguai e Paraguai. É estratégica para abastecimento, mas vulnerável à poluição e à exploração excessiva.",
+              "dica": "Água sob quatro países."
             }
           ],
           "questoes": [
@@ -550,6 +648,23 @@
                 "D": "impede o uso da água para irrigação",
                 "E": "foi construída apenas para gerar energia elétrica"
               }
+            },
+            {
+              "codigo": "q2-geo-hid-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "O Aquífero Guarani é importante porque",
+              "gabarito": "D",
+              "comentario": "É uma grande reserva de água subterrânea que ocupa parte do Brasil, Argentina, Uruguai e Paraguai. É usado para abastecimento, irrigação e indústria, e precisa de proteção contra contaminação.",
+              "alternativas": {
+                "A": "é um rio que atravessa a Amazônia",
+                "B": "é uma usina hidrelétrica",
+                "C": "abastece apenas o Nordeste",
+                "D": "é uma reserva transfronteiriça de água subterrânea",
+                "E": "é um lago artificial de irrigação"
+              }
             }
           ]
         },
@@ -590,6 +705,12 @@
               "frente": "Diferencie êxodo rural, migração pendular e de retorno.",
               "verso": "Êxodo rural: campo → cidade. Pendular: mora em uma cidade e trabalha/estuda em outra, indo e voltando. De retorno: o migrante volta ao local de origem.",
               "dica": "Sai do campo / vai e volta todo dia / volta pra casa."
+            },
+            {
+              "codigo": "fc2-geo-pop-01",
+              "frente": "O que é a transição demográfica?",
+              "verso": "A passagem de altas taxas de natalidade e mortalidade para taxas baixas. No Brasil, a fecundidade caiu e a expectativa de vida subiu, o que envelhece a população.",
+              "dica": "Menos nascimentos, mais idosos."
             }
           ],
           "questoes": [
@@ -642,6 +763,23 @@
                 "C": "recebe apenas trabalhadores altamente qualificados.",
                 "D": "não possui legislação sobre refúgio ou migração.",
                 "E": "expulsou todos os imigrantes que chegaram no século XXI."
+              }
+            },
+            {
+              "codigo": "q2-geo-pop-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A transição demográfica brasileira tem como característica atual",
+              "gabarito": "B",
+              "comentario": "A queda da fecundidade e o aumento da expectativa de vida reduzem o crescimento populacional e envelhecem a população. Isso pressiona previdência e saúde.",
+              "alternativas": {
+                "A": "aumento explosivo da natalidade",
+                "B": "queda da fecundidade e envelhecimento populacional",
+                "C": "predomínio da população rural",
+                "D": "fim das migrações internas",
+                "E": "redução da expectativa de vida"
               }
             }
           ]

@@ -301,6 +301,68 @@
     return ler().simulados.slice();
   }
 
+  function dataDe(texto) {
+    const d = new Date(texto);
+    return Number.isNaN(d.getTime()) ? "" : iso(d);
+  }
+
+  function questoesHoje() {
+    return ler().tentativas.filter((t) => dataDe(t.criadoEm) === hoje()).length;
+  }
+
+  function sequencia() {
+    const dados = ler();
+    const dias = new Set();
+    for (const t of dados.tentativas) {
+      const dia = dataDe(t.criadoEm);
+      if (dia) dias.add(dia);
+    }
+    for (const s of dados.simulados) {
+      const dia = dataDe(s.data);
+      if (dia) dias.add(dia);
+    }
+    let cursor = hoje();
+    if (!dias.has(cursor)) cursor = addDias(cursor, -1);
+    let total = 0;
+    while (dias.has(cursor) && total < 3650) {
+      total += 1;
+      cursor = addDias(cursor, -1);
+    }
+    return total;
+  }
+
+  function desempenho(materias) {
+    const mapa = ultimasTentativas();
+    const areaPorMateria = new Map((materias || []).map((m) => [m.nome, m.area]));
+    const porArea = {};
+    let acertos = 0;
+    for (const tentativa of mapa.values()) {
+      const area = areaPorMateria.get(tentativa.materia) || tentativa.materia || "Outras";
+      if (!porArea[area]) porArea[area] = { total: 0, acertos: 0 };
+      porArea[area].total += 1;
+      if (tentativa.correta) {
+        porArea[area].acertos += 1;
+        acertos += 1;
+      }
+    }
+    const areas = Object.entries(porArea)
+      .map(([area, dados]) => ({
+        area,
+        total: dados.total,
+        acertos: dados.acertos,
+        percentual: dados.total ? Math.round((dados.acertos / dados.total) * 100) : 0
+      }))
+      .sort((a, b) => b.total - a.total);
+    return {
+      respondidas: mapa.size,
+      acertos,
+      percentual: mapa.size ? Math.round((acertos / mapa.size) * 100) : 0,
+      areas,
+      sequencia: sequencia(),
+      questoesHoje: questoesHoje()
+    };
+  }
+
   window.Estudos = {
     CHAVE,
     hoje,
@@ -323,6 +385,9 @@
     listarRedacoes,
     excluirRedacao,
     salvarSimulado,
-    listarSimulados
+    listarSimulados,
+    questoesHoje,
+    sequencia,
+    desempenho
   };
 })();

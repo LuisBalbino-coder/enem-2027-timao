@@ -2672,6 +2672,111 @@ button.tarefa:hover {
   gap: 0.5rem;
 }
 
+.simulado-opcoes {
+  align-items: flex-end;
+}
+
+.campo-filtro.compacto select {
+  min-width: 120px;
+}
+
+.desempenho {
+  display: grid;
+  grid-template-columns: minmax(180px, 230px) 1fr;
+  gap: 1rem 1.4rem;
+  align-items: start;
+  padding: 1.2rem;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  background: linear-gradient(160deg, #171717, #101010);
+}
+
+.desempenho-principal strong {
+  display: block;
+  font-size: 2.8rem;
+  line-height: 1;
+  color: var(--branco);
+}
+
+.desempenho-principal span {
+  display: block;
+  margin-top: 0.3rem;
+  color: var(--cinza-2);
+  font-size: 0.85rem;
+}
+
+.desempenho-principal p {
+  margin: 0.8rem 0 0;
+  color: var(--cinza-2);
+  font-size: 0.82rem;
+}
+
+.desempenho-areas {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.desempenho-area-topo {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.3rem;
+  font-size: 0.8rem;
+}
+
+.desempenho-area-topo strong {
+  color: var(--branco);
+  font-weight: 600;
+}
+
+.desempenho-area-topo span {
+  color: var(--cinza-2);
+}
+
+.desempenho-pendencias {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.desempenho-pendencia {
+  flex: 1 1 160px;
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #333333;
+  border-radius: var(--raio-pequeno);
+  background: #171717;
+  color: var(--cinza-2);
+  font-family: inherit;
+  font-size: 0.8rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.desempenho-pendencia strong {
+  color: var(--branco);
+  font-size: 1.15rem;
+}
+
+.desempenho-pendencia:hover {
+  border-color: var(--vermelho);
+  color: var(--cinza);
+}
+
+.desempenho-vazio p {
+  color: var(--cinza-2);
+  margin: 0 0 0.9rem;
+}
+
+@media (max-width: 760px) {
+  .desempenho {
+    grid-template-columns: 1fr;
+  }
+}
+
 .rascunhos {
   margin-top: 1.2rem;
 }

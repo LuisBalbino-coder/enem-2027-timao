@@ -52,6 +52,12 @@
               "frente": "Como achar a raiz de uma função do 1º grau?",
               "verso": "Iguale f(x) = 0 na forma ax + b = 0 e resolva x = −b/a. A raiz é o ponto em que a reta corta o eixo x.",
               "dica": "Zero da função: −b/a."
+            },
+            {
+              "codigo": "fc2-mat-fun-01",
+              "frente": "O que é o coeficiente linear b em f(x) = ax + b?",
+              "verso": "É o valor inicial, onde o gráfico corta o eixo y (x = 0). Em problemas de custo, costuma ser a taxa fixa.",
+              "dica": "b = ponto de partida."
             }
           ],
           "questoes": [
@@ -139,6 +145,23 @@
                 "D": "R$ 48.000,00",
                 "E": "R$ 30.000,00"
               }
+            },
+            {
+              "codigo": "q2-mat-fun-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "O custo de uma corrida é C(x) = 15 + 2x, em que x é a distância em quilômetros. Uma corrida de 8 km custa",
+              "gabarito": "C",
+              "comentario": "C(8) = 15 + 2 × 8 = 15 + 16 = R$ 31,00. A taxa fixa de R$ 15,00 não pode ser esquecida.",
+              "alternativas": {
+                "A": "R$ 17,00",
+                "B": "R$ 23,00",
+                "C": "R$ 31,00",
+                "D": "R$ 46,00",
+                "E": "R$ 30,00"
+              }
             }
           ]
         },
@@ -179,6 +202,12 @@
               "frente": "Qual a fórmula da combinação?",
               "verso": "C(n,p) = n! / [p!·(n−p)!]. Exemplo: C(5,2) = 10, que é o número de duplas possíveis em um grupo de 5 pessoas.",
               "dica": "Sem ordem, divide pelo fatorial."
+            },
+            {
+              "codigo": "fc2-mat-prob-01",
+              "frente": "Como usar a probabilidade complementar?",
+              "verso": "P(não A) = 1 − P(A). Se a chance de chover é 30%, a de não chover é 70%. Em questões de \"pelo menos um\", calcule o complemento do caso nenhum.",
+              "dica": "1 menos a chance do contrário."
             }
           ],
           "questoes": [
@@ -249,6 +278,23 @@
                 "D": "2/5",
                 "E": "4/5"
               }
+            },
+            {
+              "codigo": "q2-mat-prob-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Uma urna tem 5 bolas vermelhas e 3 bolas azuis, todas iguais no tamanho. Retirando uma bola ao acaso, a probabilidade de ela ser vermelha é",
+              "gabarito": "D",
+              "comentario": "São 5 casos favoráveis em 8 possíveis: 5/8 = 0,625 = 62,5%. A probabilidade de azul é 37,5%.",
+              "alternativas": {
+                "A": "37,5%",
+                "B": "50%",
+                "C": "60%",
+                "D": "62,5%",
+                "E": "75%"
+              }
             }
           ]
         },
@@ -289,6 +335,12 @@
               "frente": "Como distinguir PA de PG no enunciado?",
               "verso": "Valor fixo somado (R$ 100 a mais por ano) = PA. Percentual fixo (5% a mais por ano, dobra a cada hora) = PG.",
               "dica": "Valor fixo → PA; % → PG."
+            },
+            {
+              "codigo": "fc2-mat-pg-01",
+              "frente": "Qual é a fórmula do termo geral de uma PG?",
+              "verso": "aₙ = a₁ · q^(n−1), em que q é a razão. Em crescimento percentual, q = 1 + taxa.",
+              "dica": "Multiplicar pela razão (n−1) vezes."
             }
           ],
           "questoes": [
@@ -359,6 +411,23 @@
                 "D": "43",
                 "E": "27"
               }
+            },
+            {
+              "codigo": "q2-mat-pg-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Uma população de 5.000 habitantes dobra a cada 10 anos. Mantido esse ritmo, em 30 anos ela será de",
+              "gabarito": "D",
+              "comentario": "Em 30 anos são 3 períodos de 10 anos: 5.000 × 2³ = 5.000 × 8 = 40.000 habitantes. É uma progressão geométrica de razão 2.",
+              "alternativas": {
+                "A": "15.000",
+                "B": "20.000",
+                "C": "30.000",
+                "D": "40.000",
+                "E": "45.000"
+              }
             }
           ]
         }
@@ -410,6 +479,12 @@
               "frente": "Qual a marca de Vidas Secas?",
               "verso": "Graciliano Ramos usa frases curtas, animalização dos personagens e ausência de nomes próprios para mostrar a desumanização causada pela seca e pela estrutura social.",
               "dica": "Seca como estrutura social."
+            },
+            {
+              "codigo": "fc2-lin-mod-01",
+              "frente": "Qual foi o impacto da Semana de Arte Moderna de 1922?",
+              "verso": "Abriu espaço para a experimentação, a valorização da cultura brasileira e a crítica ao academicismo. Teve forte reação conservadora, mas renovou a literatura e as artes.",
+              "dica": "1922: ruptura e brasilidade."
             }
           ],
           "questoes": [
@@ -480,6 +555,23 @@
                 "D": "defendeu o retorno ao estilo colonial",
                 "E": "acabou com a literatura no Brasil"
               }
+            },
+            {
+              "codigo": "q2-lin-mod-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "A Semana de Arte Moderna de 1922 teve como principal proposta",
+              "gabarito": "B",
+              "comentario": "O evento em São Paulo buscou romper com o academicismo e valorizar a experimentação, a cultura nacional e a linguagem brasileira. Não pregou o retorno ao romantismo nem a cópia de modelos europeus.",
+              "alternativas": {
+                "A": "voltar ao estilo parnasiano",
+                "B": "romper com o academicismo e valorizar a cultura nacional",
+                "C": "proibir a poesia de vanguarda",
+                "D": "defender a monarquia",
+                "E": "copiar os modelos europeus sem crítica"
+              }
             }
           ]
         },
@@ -520,6 +612,12 @@
               "frente": "Dois erros que quebram a coerência na redação?",
               "verso": "Mudar de ponto de vista no meio do texto e introduzir tema novo na conclusão. Também quebra a coerência usar 'eu acho' em texto argumentativo formal.",
               "dica": "Um tema só, do começo ao fim."
+            },
+            {
+              "codigo": "fc2-lin-coe-01",
+              "frente": "Quais conectivos indicam consequência?",
+              "verso": "Portanto, logo, assim, por isso, de modo que. Indicam que a segunda ideia é resultado da primeira.",
+              "dica": "Consequência = portanto, logo."
             }
           ],
           "questoes": [
@@ -590,6 +688,23 @@
                 "D": "assim",
                 "E": "pois"
               }
+            },
+            {
+              "codigo": "q2-lin-coe-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "\"Choveu forte durante toda a noite; ______, as ruas do centro amanheceram alagadas.\" O conectivo que completa a relação de causa e consequência é",
+              "gabarito": "C",
+              "comentario": "A segunda oração é consequência da primeira. \"Portanto\" marca conclusão/consequência; \"embora\" marca concessão; \"todavia\" e \"porém\" marcam oposição; \"pois\" explicaria a causa antes.",
+              "alternativas": {
+                "A": "embora",
+                "B": "todavia",
+                "C": "portanto",
+                "D": "porém",
+                "E": "ou seja"
+              }
             }
           ]
         },
@@ -630,6 +745,12 @@
               "frente": "Como reconhecer voz passiva em inglês?",
               "verso": "Estrutura: verbo to be + particípio (was built, is used, has been made). O foco fica na ação, não em quem a pratica.",
               "dica": "be + particípio."
+            },
+            {
+              "codigo": "fc2-lin-ing-01",
+              "frente": "O que são skimming e scanning?",
+              "verso": "Skimming: leitura rápida para a ideia geral. Scanning: busca de informação específica (números, nomes). Use os dois antes de ler o texto todo.",
+              "dica": "Geral x específico."
             }
           ],
           "questoes": [
@@ -700,6 +821,23 @@
                 "D": "had worse grades",
                 "E": "did not take tests"
               }
+            },
+            {
+              "codigo": "q2-lin-ing-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "\"Many students study late at night, but research suggests that sleep is essential for memory. Information learned during the day is consolidated while we sleep.\" According to the text,",
+              "gabarito": "B",
+              "comentario": "O texto afirma que o sono consolida o que foi aprendido durante o dia. Ele não diz que estudar à noite é inútil, apenas contrapõe o hábito à importância do sono.",
+              "alternativas": {
+                "A": "studying late at night improves memory",
+                "B": "sleep helps consolidate what was learned during the day",
+                "C": "students should never study at night",
+                "D": "memory does not depend on sleep",
+                "E": "research proves that sleep is unnecessary"
+              }
             }
           ]
         }
@@ -751,6 +889,12 @@
               "frente": "Por que o chuveiro elétrico consome tanto?",
               "verso": "Porque usa efeito Joule para aquecer água: potência alta (4.000 a 7.500 W) durante o banho. Um banho de 15 min pode gastar mais que vários aparelhos pequenos.",
               "dica": "Efeito Joule + potência alta."
+            },
+            {
+              "codigo": "fc2-cn-ele-01",
+              "frente": "Como calcular o consumo em kWh?",
+              "verso": "kWh = potência em kW × tempo em horas. Some os dias se necessário. Um aparelho de 1.000 W ligado 1 h gasta 1 kWh.",
+              "dica": "W ÷ 1.000 = kW."
             }
           ],
           "questoes": [
@@ -821,6 +965,23 @@
                 "D": "90 kWh",
                 "E": "120 kWh"
               }
+            },
+            {
+              "codigo": "q2-cn-ele-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um chuveiro de 2.000 W é usado 2 horas por dia durante 30 dias. O consumo de energia elétrica no período é",
+              "gabarito": "C",
+              "comentario": "E = P × t = 2 kW × 2 h/dia × 30 dias = 120 kWh. Dividir por 1.000 de novo ou esquecer os dias leva a alternativas erradas.",
+              "alternativas": {
+                "A": "12 kWh",
+                "B": "60 kWh",
+                "C": "120 kWh",
+                "D": "1.200 kWh",
+                "E": "240 kWh"
+              }
             }
           ]
         },
@@ -861,6 +1022,12 @@
               "frente": "Genótipos do sistema ABO?",
               "verso": "A: I^A I^A ou I^A i. B: I^B I^B ou I^B i. AB: I^A I^B. O: ii. I^A e I^B são codominantes e i é recessivo.",
               "dica": "AB é codominância; O é ii."
+            },
+            {
+              "codigo": "fc2-cn-gen-01",
+              "frente": "Qual é o resultado de Aa × Aa?",
+              "verso": "Genótipos: 1 AA : 2 Aa : 1 aa (25%, 50%, 25%). Fenótipos: 3 dominantes : 1 recessivo (75% e 25%) quando há dominância completa.",
+              "dica": "3:1 no fenótipo."
             }
           ],
           "questoes": [
@@ -931,6 +1098,23 @@
                 "D": "75%",
                 "E": "100%"
               }
+            },
+            {
+              "codigo": "q2-cn-gen-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "No cruzamento entre dois indivíduos heterozigotos (Aa × Aa), a proporção esperada de descendentes com o fenótipo dominante é",
+              "gabarito": "D",
+              "comentario": "O quadro de Punnett dá AA, Aa, Aa e aa: 3 dominantes para 1 recessivo, ou 75% com fenótipo dominante. A proporção genotípica é 1:2:1.",
+              "alternativas": {
+                "A": "25%",
+                "B": "50%",
+                "C": "66%",
+                "D": "75%",
+                "E": "100%"
+              }
             }
           ]
         },
@@ -971,6 +1155,12 @@
               "frente": "Fórmulas de concentração e diluição?",
               "verso": "C = m/V (g/L); M = n/V (mol/L); diluição: C₁V₁ = C₂V₂. pH = −log[H⁺], com escala de 0 a 14.",
               "dica": "C₁V₁ = C₂V₂."
+            },
+            {
+              "codigo": "fc2-cn-est-01",
+              "frente": "Como usar a proporção estequiométrica?",
+              "verso": "Use os coeficientes da equação balanceada. Em 2 H₂ + O₂ → 2 H₂O, a razão é 2:2 entre H₂ e H₂O, ou 1:1. Multiplique os mols pelo fator da razão.",
+              "dica": "Coeficientes = proporção em mols."
             }
           ],
           "questoes": [
@@ -1040,6 +1230,23 @@
                 "C": "4 mols de água",
                 "D": "6 mols de água",
                 "E": "8 mols de água"
+              }
+            },
+            {
+              "codigo": "q2-cn-est-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Na reação 2 H₂ + O₂ → 2 H₂O, quantos mols de água são formados a partir de 4 mols de H₂, com O₂ em excesso?",
+              "gabarito": "B",
+              "comentario": "A proporção é 2 mol H₂ : 2 mol H₂O, ou 1:1. Portanto, 4 mols de H₂ formam 4 mols de H₂O. O O₂ em excesso não é limitante.",
+              "alternativas": {
+                "A": "2 mols",
+                "B": "4 mols",
+                "C": "6 mols",
+                "D": "8 mols",
+                "E": "1 mol"
               }
             }
           ]

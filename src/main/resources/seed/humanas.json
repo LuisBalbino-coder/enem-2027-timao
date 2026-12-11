@@ -51,6 +51,12 @@
               "frente": "O que foi o pacto colonial?",
               "verso": "Relação de exclusividade comercial entre colônia e metrópole: a colônia fornecia matérias-primas e comprava manufaturas. O comércio com outras nações era proibido ou taxado.",
               "dica": "Metrópole manda no comércio."
+            },
+            {
+              "codigo": "fc2-hst-col-01",
+              "frente": "Cite três efeitos da mineração no Brasil colonial.",
+              "verso": "Urbanização e surgimento de cidades, deslocamento populacional para Minas Gerais e aumento do mercado interno e da fiscalização da Coroa (derrama, quinto).",
+              "dica": "Cidades, povoamento, impostos."
             }
           ],
           "questoes": [
@@ -172,6 +178,23 @@
                 "D": "autonomia para criar impostos e moeda",
                 "E": "fim do trabalho escravizado"
               }
+            },
+            {
+              "codigo": "q2-hst-col-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A mineração de ouro em Minas Gerais, no século XVIII, teve como consequência social e econômica",
+              "gabarito": "C",
+              "comentario": "A mineração atraiu população, criou cidades, fortaleceu o mercado interno e aumentou a fiscalização e a cobrança de impostos pela Coroa. A economia continuou baseada no trabalho escravizado.",
+              "alternativas": {
+                "A": "o fim da escravidão nas regiões mineradoras",
+                "B": "a substituição completa do açúcar pelo ouro na pauta de exportação",
+                "C": "o crescimento urbano e a formação de um mercado interno colonial",
+                "D": "a independência imediata da colônia",
+                "E": "a proibição da entrada de africanos escravizados"
+              }
             }
           ]
         },
@@ -200,6 +223,12 @@
               "frente": "Por que a Revolução Industrial começou na Inglaterra?",
               "verso": "Acumulação de capital colonial, cercamentos (mão de obra barata), carvão e ferro, mercado interno e estabilidade política que favorecia investimentos.",
               "dica": "Capital, mão de obra, recursos e mercado."
+            },
+            {
+              "codigo": "fc2-hst-ilu-01",
+              "frente": "Quem defendeu a separação dos três poderes?",
+              "verso": "Montesquieu, em \"O Espírito das Leis\" (1748). A ideia inspirou constituições modernas, inclusive a brasileira.",
+              "dica": "Montesquieu = poderes."
             }
           ],
           "questoes": [
@@ -270,6 +299,23 @@
                 "D": "eliminar o Poder Judiciário",
                 "E": "manter os privilégios da nobreza"
               }
+            },
+            {
+              "codigo": "q2-hst-ilu-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "A separação dos três poderes (Executivo, Legislativo e Judiciário) foi defendida por",
+              "gabarito": "B",
+              "comentario": "Montesquieu, em \"O Espírito das Leis\", propôs a divisão dos poderes para evitar o despotismo. Voltaire criticava a Igreja; Rousseau defendeu a soberania popular; Locke, o liberalismo e a propriedade.",
+              "alternativas": {
+                "A": "Voltaire",
+                "B": "Montesquieu",
+                "C": "Rousseau",
+                "D": "Locke",
+                "E": "Maquiavel"
+              }
             }
           ]
         },
@@ -304,6 +350,12 @@
               "frente": "O que era o DIP no Estado Novo?",
               "verso": "O Departamento de Imprensa e Propaganda censurava jornais, rádios e artes e produzia a propaganda oficial do governo Vargas.",
               "dica": "Censura + propaganda."
+            },
+            {
+              "codigo": "fc2-hst-var-01",
+              "frente": "Qual é a contradição central da CLT de Vargas?",
+              "verso": "Ao mesmo tempo em que garantiu direitos (jornada, férias, salário mínimo), manteve os sindicatos atrelados ao Estado e limitou a autonomia e a greve. É a \"cidadania regulada\".",
+              "dica": "Direitos + controle."
             }
           ],
           "questoes": [
@@ -374,6 +426,23 @@
                 "D": "alinhamento automático com a União Soviética",
                 "E": "fim das leis trabalhistas e do salário mínimo"
               }
+            },
+            {
+              "codigo": "q2-hst-var-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A Consolidação das Leis do Trabalho (CLT), de 1943, durante o Estado Novo, é caracterizada por",
+              "gabarito": "B",
+              "comentario": "A CLT garantiu direitos como jornada de 8 horas, férias e salário mínimo, mas foi criada junto com uma estrutura sindical controlada pelo Estado, com imposto sindical e forte tutela.",
+              "alternativas": {
+                "A": "ampliar a liberdade sindical e o direito de greve",
+                "B": "conceder direitos trabalhistas e manter os sindicatos sob controle do Estado",
+                "C": "extinguir o salário mínimo e a jornada de trabalho",
+                "D": "atender apenas aos trabalhadores rurais",
+                "E": "implantar o seguro-desemprego universal"
+              }
             }
           ]
         },
@@ -402,6 +471,12 @@
               "frente": "O que foi o milagre econômico brasileiro?",
               "verso": "Crescimento acelerado do PIB entre 1968 e 1973, com inflação controlada, mas financiado por dívida externa, concentração de renda e arrocho salarial.",
               "dica": "Cresceu, mas concentrou renda e endividou o país."
+            },
+            {
+              "codigo": "fc2-hst-dit-01",
+              "frente": "O que o AI-5 permitiu ao regime militar?",
+              "verso": "Fechar o Congresso, cassar mandatos, suspender o habeas corpus em crimes políticos, censurar a imprensa e institucionalizar a tortura. Vigorou de 1968 a 1978.",
+              "dica": "1968: o golpe dentro do golpe."
             }
           ],
           "questoes": [
@@ -472,6 +547,23 @@
                 "D": "extinguiu os órgãos de repressão",
                 "E": "garantiu autonomia plena aos sindicatos"
               }
+            },
+            {
+              "codigo": "q2-hst-dit-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "O Ato Institucional nº 5 (AI-5), de 1968, representou",
+              "gabarito": "A",
+              "comentario": "O AI-5 fechou o Congresso, suspendeu o habeas corpus para crimes políticos, permitiu cassações e reforçou a censura e a tortura. Foi o marco do endurecimento da ditadura militar.",
+              "alternativas": {
+                "A": "o endurecimento da ditadura, com censura e suspensão de garantias",
+                "B": "a abertura democrática e a volta das eleições diretas",
+                "C": "a criação do Plano Real",
+                "D": "o fim do bipartidarismo e da censura",
+                "E": "a anistia ampla aos presos políticos"
+              }
             }
           ]
         }
@@ -511,6 +603,12 @@
               "frente": "Por que a urbanização brasileira foi acelerada e desordenada?",
               "verso": "Industrialização concentrada no Sudeste atraiu trabalhadores do campo sem política habitacional ou de planejamento, gerando periferização e favelas.",
               "dica": "Indústria atraiu, Estado não planejou."
+            },
+            {
+              "codigo": "fc2-geo-urb-01",
+              "frente": "O que é segregação socioespacial?",
+              "verso": "É a separação dos grupos sociais no espaço urbano. A população mais pobre ocupa periferias e áreas de risco, com menos infraestrutura, enquanto a renda alta ocupa áreas valorizadas.",
+              "dica": "Cidade dividida por renda."
             }
           ],
           "questoes": [
@@ -581,6 +679,23 @@
                 "D": "retorno da população urbana para o campo",
                 "E": "fim da especulação imobiliária"
               }
+            },
+            {
+              "codigo": "q2-geo-urb-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O processo de periferização das grandes cidades brasileiras está associado principalmente",
+              "gabarito": "C",
+              "comentario": "A especulação imobiliária e a falta de planejamento empurram a população de baixa renda para as periferias, muitas vezes em áreas de risco. Isso produz segregação socioespacial e mobilidade precária.",
+              "alternativas": {
+                "A": "à redução da população urbana",
+                "B": "à distribuição igualitária de infraestrutura",
+                "C": "à especulação imobiliária e à segregação socioespacial",
+                "D": "à diminuição das favelas",
+                "E": "ao fim do êxodo rural"
+              }
             }
           ]
         },
@@ -609,6 +724,12 @@
               "frente": "Qual a importância da agricultura familiar no abastecimento?",
               "verso": "É responsável por parcela significativa dos alimentos básicos consumidos no país (feijão, mandioca, hortaliças, leite), apesar de ocupar menor área que o agronegócio.",
               "dica": "Muita comida, pouca área."
+            },
+            {
+              "codigo": "fc2-geo-agr-01",
+              "frente": "O que o Índice de Gini da terra mede?",
+              "verso": "A desigualdade na distribuição de terras, de 0 (igualdade total) a 1 (concentração total). Quanto maior, mais concentrada é a propriedade fundiária.",
+              "dica": "Perto de 1 = terra nas mãos de poucos."
             }
           ],
           "questoes": [
@@ -679,6 +800,23 @@
                 "D": "redução da produção de soja",
                 "E": "fim do uso de agrotóxicos"
               }
+            },
+            {
+              "codigo": "q2-geo-agr-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A concentração fundiária no Brasil é indicada por um elevado Índice de Gini da terra. Esse índice mede",
+              "gabarito": "D",
+              "comentario": "O Gini varia de 0 a 1. Quanto mais perto de 1, mais concentrada é a posse da terra. O Brasil tem um dos índices mais altos do mundo, o que alimenta conflitos no campo.",
+              "alternativas": {
+                "A": "a produtividade média por hectare",
+                "B": "a quantidade de trabalhadores rurais",
+                "C": "o volume de exportação agrícola",
+                "D": "a desigualdade na distribuição de terras",
+                "E": "a área total plantada"
+              }
             }
           ]
         },
@@ -713,6 +851,12 @@
               "frente": "Por que o Cerrado tem inverno seco?",
               "verso": "No inverno, uma massa de ar tropical seca domina a região e impede a chuva. No verão, a umidade vinda da Amazônia e do Atlântico provoca chuvas concentradas.",
               "dica": "Inverno seco, verão chuvoso."
+            },
+            {
+              "codigo": "fc2-geo-cli-01",
+              "frente": "Quais são as características do semiárido?",
+              "verso": "Chuvas escassas e irregulares (menos de 800 mm/ano), temperaturas altas, forte evaporação e secas prolongadas. Vegetação de caatinga e rios intermitentes.",
+              "dica": "Pouca chuva e má distribuição."
             }
           ],
           "questoes": [
@@ -783,6 +927,23 @@
                 "D": "vegetação rasteira de musgos e líquens",
                 "E": "temperaturas sempre abaixo de 10 °C"
               }
+            },
+            {
+              "codigo": "q2-geo-cli-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "O clima semiárido do Nordeste brasileiro é caracterizado por",
+              "gabarito": "B",
+              "comentario": "Chuvas escassas e irregulares, altas temperaturas e longos períodos de seca. A vegetação típica é a caatinga, adaptada à escassez de água.",
+              "alternativas": {
+                "A": "chuvas abundantes o ano todo",
+                "B": "chuvas escassas e irregulares, com longa estiagem",
+                "C": "invernos rigorosos com neve",
+                "D": "umidade constante e vegetação de mangue",
+                "E": "temperaturas baixas durante todo o ano"
+              }
             }
           ]
         },
@@ -817,6 +978,12 @@
               "frente": "O que é a nova divisão internacional do trabalho?",
               "verso": "É a fragmentação da produção pelas transnacionais: etapas intensivas em mão de obra vão para países periféricos, enquanto os centros controlam tecnologia, patentes e finanças.",
               "dica": "Fábrica na periferia, comando no centro."
+            },
+            {
+              "codigo": "fc2-geo-glo-01",
+              "frente": "Qual é a diferença entre zona de livre comércio e união aduaneira?",
+              "verso": "Na zona de livre comércio, os membros eliminam tarifas entre si, mas mantêm tarifas próprias para terceiros. Na união aduaneira, há também uma tarifa externa comum.",
+              "dica": "União aduaneira = tarifa externa comum."
             }
           ],
           "questoes": [
@@ -886,6 +1053,23 @@
                 "C": "etapas intensivas em mão de obra sejam transferidas para países periféricos, enquanto os centros controlam tecnologia e finanças",
                 "D": "o comércio internacional deixe de existir",
                 "E": "as multinacionais abandonem os países periféricos"
+              }
+            },
+            {
+              "codigo": "q2-geo-glo-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "O Mercosul é um exemplo de bloco econômico que busca",
+              "gabarito": "A",
+              "comentario": "O Mercosul reúne Brasil, Argentina, Uruguai e Paraguai (com outros associados) para criar uma zona de livre comércio e uma união aduaneira, com tarifa externa comum.",
+              "alternativas": {
+                "A": "integrar economias com livre circulação de bens e tarifa externa comum",
+                "B": "proibir o comércio entre seus membros",
+                "C": "adotar uma moeda única obrigatória",
+                "D": "eliminar as fronteiras nacionais",
+                "E": "restringir a entrada de empresas estrangeiras"
               }
             }
           ]
