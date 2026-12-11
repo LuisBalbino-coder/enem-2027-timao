@@ -149,6 +149,23 @@
                 "D": "convocou a Assembleia Constituinte que elaborou a Constituição de 1988.",
                 "E": "suspendeu garantias constitucionais, fechou o Congresso e ampliou a repressão política."
               }
+            },
+            {
+              "codigo": "q-hst-col-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O pacto colonial impunha à colônia portuguesa na América, entre outras obrigações,",
+              "gabarito": "B",
+              "comentario": "O pacto colonial organizava a economia em benefício da metrópole: a colônia fornecia matérias-primas e consumia manufaturas portuguesas, e o comércio era controlado pela Coroa. Não havia liberdade de comércio com outras nações nem autonomia monetária. O açúcar era justamente o principal produto de exportação, e a escravidão foi mantida.",
+              "alternativas": {
+                "A": "liberdade para comerciar com qualquer país",
+                "B": "produzir matérias-primas e comprar manufaturas da metrópole, com exclusividade comercial",
+                "C": "proibição de cultivar açúcar",
+                "D": "autonomia para criar impostos e moeda",
+                "E": "fim do trabalho escravizado"
+              }
             }
           ]
         },
@@ -229,6 +246,23 @@
                 "C": "foi rejeitada pela burguesia, que defendeu a volta do Antigo Regime.",
                 "D": "serviu apenas para justificar os privilégios do clero e da nobreza.",
                 "E": "eliminou a propriedade privada e criou a igualdade econômica entre todos."
+              }
+            },
+            {
+              "codigo": "q-hst-ilu-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A separação dos três poderes, proposta por Montesquieu, tinha como objetivo",
+              "gabarito": "C",
+              "comentario": "Montesquieu defendeu que Executivo, Legislativo e Judiciário não deveriam ficar nas mesmas mãos. A divisão cria freios e contrapesos, evitando o despotismo. A proposta se opõe ao absolutismo e ao poder ilimitado do rei, não à separação entre Igreja e Estado nem à manutenção de privilégios de nascimento.",
+              "alternativas": {
+                "A": "concentrar todo o poder no rei",
+                "B": "garantir o poder absoluto da Igreja",
+                "C": "limitar o poder do Estado por meio de freios e contrapesos",
+                "D": "eliminar o Poder Judiciário",
+                "E": "manter os privilégios da nobreza"
               }
             }
           ]
@@ -615,6 +649,23 @@
                 "C": "o agronegócio concentra terra e crédito e exporta commodities, enquanto a agricultura familiar abastece parte importante do mercado interno.",
                 "D": "o agronegócio produz apenas para o consumo interno de alimentos básicos.",
                 "E": "a reforma agrária foi concluída nos anos 1990, eliminando conflitos por terra."
+              }
+            },
+            {
+              "codigo": "q-geo-agr-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A expansão da fronteira agrícola no Cerrado brasileiro caracterizou-se por",
+              "gabarito": "B",
+              "comentario": "A partir dos anos 1970, técnicas de correção da acidez do solo e irrigação permitiram cultivar grãos no Cerrado, que se tornou uma das principais fronteiras agrícolas do país. O avanço ocorreu sobre vegetação nativa e ampliou a exportação de soja e milho, mas trouxe pressão ambiental e conflitos por terra. Não houve preservação integral nem fim dos insumos.",
+              "alternativas": {
+                "A": "preservação integral da vegetação nativa",
+                "B": "avanço sobre áreas de Cerrado com irrigação e correção do solo, voltado à produção de grãos para exportação",
+                "C": "predomínio da agricultura familiar sem tecnologia",
+                "D": "redução da produção de soja",
+                "E": "fim do uso de agrotóxicos"
               }
             }
           ]

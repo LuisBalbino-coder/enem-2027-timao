@@ -87,6 +87,23 @@
                 "D": "9 dias.",
                 "E": "10 dias."
               }
+            },
+            {
+              "codigo": "q-mat-raz-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Uma receita para 4 pessoas usa 300 g de arroz. Mantendo a mesma proporção, para 10 pessoas serão necessários",
+              "gabarito": "C",
+              "comentario": "A quantidade por pessoa é 300 ÷ 4 = 75 g. Para 10 pessoas: 75 × 10 = 750 g. Também se pode montar a proporção 300/4 = x/10, o que dá 4x = 3.000 e x = 750. A alternativa A dobra a receita para 8 pessoas; a E multiplica por 4 em vez de 2,5.",
+              "alternativas": {
+                "A": "600 g",
+                "B": "700 g",
+                "C": "750 g",
+                "D": "900 g",
+                "E": "1.200 g"
+              }
             }
           ]
         },
@@ -973,6 +990,23 @@
                 "C": "o limão é ácido e a água sanitária é básica, com diferença de 10 unidades de pH.",
                 "D": "as duas soluções são neutras, porque o pH varia com a temperatura.",
                 "E": "a água sanitária é ácida e tem maior concentração de íons H⁺."
+              }
+            },
+            {
+              "codigo": "q-cn-sol-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Diluem-se 100 mL de uma solução de concentração 2 mol/L até o volume final de 500 mL. A concentração final é",
+              "gabarito": "B",
+              "comentario": "Na diluição, a quantidade de soluto não muda: C₁V₁ = C₂V₂. Assim, 2 × 100 = C₂ × 500, logo C₂ = 200 ÷ 500 = 0,4 mol/L. O volume quintuplicou, então a concentração caiu para um quinto de 2 mol/L. A alternativa C confunde 0,4 com 0,5.",
+              "alternativas": {
+                "A": "0,2 mol/L",
+                "B": "0,4 mol/L",
+                "C": "0,5 mol/L",
+                "D": "1,0 mol/L",
+                "E": "2,0 mol/L"
               }
             }
           ]

@@ -533,6 +533,23 @@
                 "D": "reduzir perdas na rede, reusar água e diversificar mananciais.",
                 "E": "estimular o consumo sem cobrança pelo uso da água."
               }
+            },
+            {
+              "codigo": "q-geo-hid-06",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A transposição do rio São Francisco é uma obra que",
+              "gabarito": "B",
+              "comentario": "A transposição desvia parte da água do São Francisco para rios e açudes do semiárido, ampliando a oferta em algumas áreas. Ela não acaba com a seca nem garante acesso equitativo: é preciso cuidar de vazamentos, gestão dos reservatórios e distribuição local. A obra reduz a vazão no curso natural e não se destina apenas à geração de energia.",
+              "alternativas": {
+                "A": "elimina a seca no semiárido de forma definitiva",
+                "B": "leva água para áreas do semiárido, mas não resolve sozinha a gestão local nem a distribuição desigual",
+                "C": "aumenta a vazão do rio em seu curso natural",
+                "D": "impede o uso da água para irrigação",
+                "E": "foi construída apenas para gerar energia elétrica"
+              }
             }
           ]
         },
