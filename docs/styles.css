@@ -2272,3 +2272,36 @@ button.tarefa:hover {
     scroll-behavior: auto !important;
   }
 }
+
+/* Leitor em voz alta */
+.botao-audiolivro {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: 0.4rem;
+}
+
+.tts-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  color: var(--cinza-2);
+  user-select: none;
+}
+
+.tts-btn[aria-pressed="true"] {
+  color: var(--vermelho-claro);
+  border-color: var(--vermelho);
+}
+
+.tts-lendo {
+  outline: 2px solid var(--vermelho);
+  outline-offset: 4px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--vermelho) 8%, transparent);
+}
+
+@media (max-width: 480px) {
+  .botao-audiolivro .tts-label {
+    display: none;
+  }
+}

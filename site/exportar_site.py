@@ -72,6 +72,7 @@ def montar_snapshot() -> dict:
 def gerar_index() -> str:
     html = (PUBLICO / "index.html").read_text(encoding="utf-8")
     html = html.replace('href="/styles.css"', 'href="styles.css"')
+    html = html.replace('  <script src="/tts.js"></script>', '  <script src="tts.js"></script>', 1)
     html = html.replace('  <script src="/backup-core.js"></script>', '  <script src="backup-core.js"></script>', 1)
     html = html.replace(
         '  <link rel="icon"',
@@ -88,10 +89,10 @@ def gerar_index() -> str:
     html = html.replace("carregar o conteúdo do banco", "carregar o conteúdo do site")
 
     if ('href="/styles.css"' in html or 'src="/app.js"' in html or
-            'src="/backup-core.js"' in html):
+            'src="/backup-core.js"' in html or 'src="/tts.js"' in html):
         raise RuntimeError("O index gerado ainda tem caminhos absolutos incompatíveis com o Pages.")
     if ("window.ENEM_ESTATICO" not in html or 'src="offline.js"' not in html or
-            'src="backup-core.js"' not in html):
+            'src="backup-core.js"' not in html or 'src="tts.js"' not in html):
         raise RuntimeError("O index gerado não ativou o modo estático.")
     return html
 
@@ -112,6 +113,7 @@ def main() -> int:
     shutil.copy2(PUBLICO / "backup-core.js", DOCS / "backup-core.js")
     shutil.copy2(PUBLICO / "app.js", DOCS / "app.js")
     shutil.copy2(PUBLICO / "styles.css", DOCS / "styles.css")
+    shutil.copy2(PUBLICO / "tts.js", DOCS / "tts.js")
     for nome in ("offline.js", "sw.js", "manifest.webmanifest", "icon.svg"):
         shutil.copy2(BASE / nome, DOCS / nome)
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
