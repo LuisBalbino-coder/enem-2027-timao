@@ -366,7 +366,9 @@
 
       const simuladoIniciar = evento.target.closest("[data-simulado-iniciar]");
       if (simuladoIniciar) {
-        iniciarSimulado();
+        const tamanho = Number(($("#simulado-tamanho") || {}).value) || 20;
+        const area = ($("#simulado-area") || {}).value || "";
+        iniciarSimulado(tamanho, false, area);
         return;
       }
 
@@ -552,6 +554,7 @@
       carregarCalendario(mes);
     }
     if (nome === "revisao") renderRevisao();
+    if (nome === "painel" && estado.dashboard) renderPainel();
   }
 
   function irParaMateria(slug) {
@@ -569,10 +572,65 @@
     document.body.classList.toggle("nivel-3", urgencia >= 80);
   }
 
+  function desempenhoHtml(d) {
+    const erros = Estudos.resumoErros();
+    const flash = Estudos.resumoFlash(estado.flashcards);
+    const pendencias = `
+      <div class="desempenho-pendencias">
+        <button class="desempenho-pendencia" data-ir-erros>
+          <strong>${erros.pendentes}</strong><span>erros no caderno</span>
+        </button>
+        <button class="desempenho-pendencia" data-view="revisao">
+          <strong>${flash.pendentes}</strong><span>flashcards para hoje</span>
+        </button>
+      </div>`;
+
+    if (!d.respondidas) {
+      return `
+      <section class="secao">
+        <div class="secao-topo"><h2>Seu desempenho</h2></div>
+        <div class="cartao desempenho-vazio">
+          <p>Responda algumas questões para ver seu aproveitamento por área, sua sequência de dias e as revisões pendentes.</p>
+          <div class="editor-acoes">
+            <button class="botao" data-view="questoes">Começar a treinar</button>
+            <button class="botao-fantasma" data-simulado-iniciar>Fazer um simulado</button>
+          </div>
+        </div>
+      </section>`;
+    }
+
+    const barras = d.areas
+      .map((a) => `
+        <div class="desempenho-area">
+          <div class="desempenho-area-topo"><strong>${escapar(a.area)}</strong><span>${a.acertos}/${a.total} · ${a.percentual}%</span></div>
+          <div class="barra" aria-hidden="true"><i style="width:${a.percentual}%"></i></div>
+        </div>`)
+      .join("");
+
+    return `
+      <section class="secao">
+        <div class="secao-topo">
+          <h2>Seu desempenho</h2>
+          <span>${d.respondidas} questão(ões) respondida(s) no total</span>
+        </div>
+        <div class="desempenho">
+          <div class="desempenho-principal">
+            <strong>${d.percentual}%</strong>
+            <span>de acerto geral</span>
+            <p>${d.sequencia ? `Sequência de ${d.sequencia} dia(s) estudando.` : "Estude hoje para começar uma sequência."}</p>
+          </div>
+          <div class="desempenho-areas">${barras}</div>
+          ${pendencias}
+        </div>
+      </section>`;
+  }
+
   function renderPainel() {
     const d = estado.dashboard;
+    const desempenho = Estudos.desempenho(estado.materias || []);
+    const questoesHoje = Math.max(d.meta.questoesHoje || 0, desempenho.questoesHoje);
     const pctMin = percentual(d.meta.minutosHoje, d.meta.minutosMeta);
-    const pctQuestoes = percentual(d.meta.questoesHoje, d.meta.questoesMeta);
+    const pctQuestoes = percentual(questoesHoje, d.meta.questoesMeta);
     const planoHoje = estado.cronograma && estado.cronograma.dias.length ? estado.cronograma.dias[0] : null;
     const aulasConcluidas = d.resumo ? d.resumo.concluidas : 0;
     const aulasTotal = d.resumo ? d.resumo.total : 0;
@@ -647,7 +705,7 @@
         </div>
         <div class="metrica">
           <small>Questões hoje</small>
-          <strong>${d.meta.questoesHoje}<span class="alvo-meta"> / ${d.meta.questoesMeta}</span></strong>
+          <strong>${questoesHoje}<span class="alvo-meta"> / ${d.meta.questoesMeta}</span></strong>
           <div class="barra" aria-hidden="true"><i style="width:${pctQuestoes}%"></i></div>
         </div>
         <div class="metrica">
@@ -661,6 +719,8 @@
           <div class="barra" aria-hidden="true"><i style="width:100%"></i></div>
         </div>
       </div>
+
+      ${desempenhoHtml(desempenho)}
 
       <section class="secao">
         <div class="secao-topo">
@@ -973,6 +1033,7 @@
     const erros = Estudos.resumoErros();
     const resumo = Estudos.resumoQuestoes();
     const bancas = [...new Set(estado.questoes.map((q) => q.banca))].sort();
+    const areas = [...new Set(estado.materias.map((m) => m.area).filter(Boolean))].sort();
     const opcoesMateria = estado.materias
       .map(
         (m) =>
@@ -988,7 +1049,20 @@
           A resposta fica salva, e cada erro entra automaticamente no caderno de revisão.</p>
           <span class="placar" id="placar">${resumo.acertos} acerto(s) / ${resumo.respondidas} respondida(s)</span>
         </div>
-        <div class="editor-acoes">
+        <div class="editor-acoes simulado-opcoes">
+          <label class="campo-filtro compacto">Área
+            <select id="simulado-area">
+              <option value="">Todas</option>
+              ${areas.map((a) => `<option value="${escapar(a)}">${escapar(a)}</option>`).join("")}
+            </select>
+          </label>
+          <label class="campo-filtro compacto">Questões
+            <select id="simulado-tamanho">
+              <option value="10">10</option>
+              <option value="20" selected>20</option>
+              <option value="40">40</option>
+            </select>
+          </label>
           <button class="botao" data-simulado-iniciar>Simulado cronometrado</button>
           <button class="botao-fantasma" data-desafio-rapido>Desafio rápido (5)</button>
           <button class="botao-fantasma" data-ir-erros>Revisar erros (${erros.pendentes})</button>
@@ -1222,7 +1296,7 @@
     estado.timerSimulado = setInterval(atualizar, 1000);
   }
 
-  function iniciarSimulado(quantidade = 20, desafio = false) {
+  function iniciarSimulado(quantidade = 20, desafio = false, area = "") {
     if (estado.simulado && !estado.simulado.finalizado &&
         !window.confirm("Já existe um simulado em andamento. Começar outro e perder o atual?")) {
       return;
@@ -1231,19 +1305,29 @@
       toast("As questões ainda não carregaram.");
       return;
     }
-    const total = Math.min(quantidade, estado.questoes.length);
-    const questoes = embaralhar(estado.questoes).slice(0, total);
+    let pool = estado.questoes;
+    if (area) {
+      const nomes = new Set(estado.materias.filter((m) => m.area === area).map((m) => m.nome));
+      pool = pool.filter((q) => nomes.has(q.materia));
+    }
+    if (!pool.length) {
+      toast(`Nenhuma questão de ${area || "outra área"} no banco.`);
+      return;
+    }
+    const total = Math.min(quantidade, pool.length);
+    const questoes = embaralhar(pool).slice(0, total);
     estado.simulado = {
       questoes,
       respostas: new Map(),
       inicio: Date.now(),
       finalizado: null,
-      desafio
+      desafio,
+      area
     };
     renderQuestoes();
     iniciarTimerSimulado();
     window.scrollTo({ top: 0, behavior: "smooth" });
-    toast(`${questoes.length} questões. O tempo começou a contar.`);
+    toast(`${questoes.length} questões${area ? ` de ${area}` : ""}. O tempo começou a contar.`);
   }
 
   function renderSimulado() {
@@ -1253,7 +1337,7 @@
     $("#view-questoes").innerHTML = `
       <div class="simulado-topo">
         <div>
-          <h2>${s.desafio ? "Desafio rápido" : "Simulado cronometrado"}</h2>
+          <h2>${s.desafio ? "Desafio rápido" : "Simulado cronometrado"}${s.area ? ` · ${escapar(s.area)}` : ""}</h2>
           <p>${s.questoes.length} questões sorteadas. Responda sem consultar o gabarito; a correção aparece no fim.</p>
         </div>
       </div>
@@ -2460,6 +2544,7 @@
     }
 
     if (estado.view === "revisao") renderRevisao();
+    if (estado.view === "painel") renderPainel();
   }
 
   document.addEventListener("DOMContentLoaded", iniciar);

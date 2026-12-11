@@ -34,6 +34,12 @@
               "frente": "Como transformar escala 1:50.000 em distância real?",
               "verso": "Multiplique a medida no mapa por 50.000 e converta para a unidade pedida. 1 cm no mapa = 50.000 cm = 0,5 km.",
               "dica": "Escala é razão, não soma."
+            },
+            {
+              "codigo": "fc2-mat-raz-01",
+              "frente": "Como converter a escala 1:50.000 para distância real?",
+              "verso": "Multiplique a medida no mapa por 50.000 e converta: 100.000 cm = 1 km. Exemplo: 4 cm × 50.000 = 200.000 cm = 2 km.",
+              "dica": "1 km = 100.000 cm."
             }
           ],
           "questoes": [
@@ -104,6 +110,23 @@
                 "D": "900 g",
                 "E": "1.200 g"
               }
+            },
+            {
+              "codigo": "q2-mat-raz-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Em um mapa com escala 1:50.000, a distância entre duas cidades é de 4 cm. A distância real, em quilômetros, é",
+              "gabarito": "B",
+              "comentario": "Cada centímetro no mapa vale 50.000 cm no terreno. Assim, 4 cm = 200.000 cm = 2.000 m = 2 km.",
+              "alternativas": {
+                "A": "0,2 km",
+                "B": "2 km",
+                "C": "20 km",
+                "D": "200 km",
+                "E": "5 km"
+              }
             }
           ]
         },
@@ -138,6 +161,12 @@
               "frente": "Como calcular um aumento percentual?",
               "verso": "Multiplique o valor por (1 + taxa). Exemplo: aumento de 15% → valor × 1,15. Para desconto, use (1 − taxa).",
               "dica": "Aumento soma 1; desconto subtrai."
+            },
+            {
+              "codigo": "fc2-mat-porc-01",
+              "frente": "Um aumento de 10% seguido de desconto de 10% volta ao preço original?",
+              "verso": "Não. O fator final é 1,10 × 0,90 = 0,99, ou seja, sobra 99% do valor: queda de 1%. Só se anulariam se a taxa fosse aplicada sobre a mesma base.",
+              "dica": "Multiplique os fatores, não some as taxas."
             }
           ],
           "questoes": [
@@ -208,6 +237,23 @@
                 "D": "R$ 2.500,00",
                 "E": "R$ 2.440,00"
               }
+            },
+            {
+              "codigo": "q2-mat-porc-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um produto custava R$ 200,00. Ele recebeu um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. O preço final é",
+              "gabarito": "B",
+              "comentario": "Aumento de 10%: 200 × 1,10 = R$ 220,00. Desconto de 10%: 220 × 0,90 = R$ 198,00. Aumento e desconto de mesma taxa não se anulam, porque as bases são diferentes.",
+              "alternativas": {
+                "A": "R$ 200,00",
+                "B": "R$ 198,00",
+                "C": "R$ 190,00",
+                "D": "R$ 202,00",
+                "E": "R$ 180,00"
+              }
             }
           ]
         },
@@ -236,6 +282,12 @@
               "frente": "O que a amplitude mostra?",
               "verso": "A diferença entre o maior e o menor valor do conjunto. Indica a dispersão total, mas é sensível a valores extremos.",
               "dica": "Maior menos menor."
+            },
+            {
+              "codigo": "fc2-mat-est-01",
+              "frente": "Como achar a mediana com quantidade par de dados?",
+              "verso": "Ordene os valores e faça a média dos dois centrais. Com quantidade ímpar, a mediana é o valor central.",
+              "dica": "Par: média dos dois do meio."
             }
           ],
           "questoes": [
@@ -306,6 +358,23 @@
                 "D": "8,0",
                 "E": "8,2"
               }
+            },
+            {
+              "codigo": "q2-mat-est-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "As notas de um aluno em seis provas foram 4, 6, 6, 8, 9 e 10. A mediana dessas notas é",
+              "gabarito": "C",
+              "comentario": "Com seis valores já em ordem, a mediana é a média do 3º e do 4º: (6 + 8) / 2 = 7. A média seria 7,17 e a moda, 6.",
+              "alternativas": {
+                "A": "6",
+                "B": "6,5",
+                "C": "7",
+                "D": "7,5",
+                "E": "8"
+              }
             }
           ]
         },
@@ -334,6 +403,12 @@
               "frente": "Enuncie o Teorema de Pitágoras.",
               "verso": "Em um triângulo retângulo, a² = b² + c², em que a é a hipotenusa e b e c são os catetos.",
               "dica": "Hipotenusa ao quadrado = soma dos catetos ao quadrado."
+            },
+            {
+              "codigo": "fc2-mat-geo-01",
+              "frente": "Qual é a relação entre cm³, mL e litro?",
+              "verso": "1 cm³ = 1 mL e 1.000 cm³ = 1 L. Para achar litros a partir de cm³, divida por 1.000.",
+              "dica": "Cubo de 10 cm = 1 L."
             }
           ],
           "questoes": [
@@ -404,6 +479,23 @@
                 "D": "9π",
                 "E": "16π"
               }
+            },
+            {
+              "codigo": "q2-mat-geo-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Uma caixa retangular tem 20 cm de comprimento, 30 cm de largura e 40 cm de altura. Sua capacidade, em litros, é",
+              "gabarito": "B",
+              "comentario": "Volume = 20 × 30 × 40 = 24.000 cm³. Como 1.000 cm³ = 1 L, a capacidade é 24 L.",
+              "alternativas": {
+                "A": "2,4 L",
+                "B": "24 L",
+                "C": "240 L",
+                "D": "2.400 L",
+                "E": "12 L"
+              }
             }
           ]
         }
@@ -443,6 +535,12 @@
               "frente": "O que é tese de um texto argumentativo?",
               "verso": "É o ponto de vista central defendido pelo autor, sustentado por argumentos e exemplos.",
               "dica": "É a opinião que o texto defende."
+            },
+            {
+              "codigo": "fc2-lin-int-01",
+              "frente": "O que é inferência em leitura?",
+              "verso": "É concluir o que o texto não diz de forma explícita, com base em pistas do enunciado. Não é opinião livre: precisa ter apoio no texto.",
+              "dica": "Dito nas entrelinhas, com prova no texto."
             }
           ],
           "questoes": [
@@ -513,6 +611,23 @@
                 "D": "toda leitura na tela é superficial",
                 "E": "a pausa impede a compreensão"
               }
+            },
+            {
+              "codigo": "q2-lin-int-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "\"A cidade acordou cedo naquele dia. Os ônibus já vinham cheios, e o cheiro de café se espalhava pelas calçadas. Cada rosto carregava uma pressa diferente.\" No trecho, a expressão \"cada rosto carregava uma pressa diferente\" sugere que",
+              "gabarito": "C",
+              "comentario": "A metonímia (rosto pela pessoa) e a ideia de pressas diferentes indicam ritmos e motivos distintos de uma rotina urbana comum. Não há indicação de tristeza geral nem de ausência de transporte.",
+              "alternativas": {
+                "A": "ninguém estava com pressa",
+                "B": "todos tinham o mesmo objetivo",
+                "C": "as pessoas viviam ritmos e urgências próprios na rotina da cidade",
+                "D": "a cidade estava deserta",
+                "E": "o café era o único assunto"
+              }
             }
           ]
         },
@@ -547,6 +662,12 @@
               "frente": "O que é prosopopeia (personificação)?",
               "verso": "É atribuir ações, sentimentos ou características humanas a seres inanimados, animais ou ideias. Exemplo: “o vento sussurrou”.",
               "dica": "Coisa fazendo coisa de gente."
+            },
+            {
+              "codigo": "fc2-lin-fig-01",
+              "frente": "O que é ironia?",
+              "verso": "É dizer o contrário do que se quer significar, apoiando-se no contexto. Exemplo: \"Que belo silêncio!\" durante um barulho. Não é mentira: é crítica ou humor.",
+              "dica": "Sentido invertido pelo contexto."
             }
           ],
           "questoes": [
@@ -615,6 +736,23 @@
                 "B": "personificação (prosopopeia)",
                 "C": "hipérbole",
                 "D": "eufemismo",
+                "E": "pleonasmo"
+              }
+            },
+            {
+              "codigo": "q2-lin-fig-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "\"Que belo silêncio!\", disse o professor, depois que a turma fez o maior barulho da escola. A figura de linguagem predominante é",
+              "gabarito": "D",
+              "comentario": "A ironia diz o contrário do que se quer expressar. O contexto (barulho) mostra que o professor critica a falta de silêncio, não elogia.",
+              "alternativas": {
+                "A": "metáfora",
+                "B": "hipérbole",
+                "C": "personificação",
+                "D": "ironia",
                 "E": "pleonasmo"
               }
             }
@@ -760,6 +898,12 @@
               "frente": "O que são os “rios voadores”?",
               "verso": "São grandes massas de vapor d'água que saem da Amazônia pela evapotranspiração e são levadas pelos ventos para outras regiões, onde podem cair como chuva.",
               "dica": "Vapor da floresta virando chuva longe."
+            },
+            {
+              "codigo": "fc2-cn-eco-01",
+              "frente": "Quanto da energia passa para o nível trófico seguinte?",
+              "verso": "Cerca de 10%. O resto é perdido como calor, usada no metabolismo ou não é consumida. Por isso as pirâmides de energia sempre diminuem para cima.",
+              "dica": "Regra dos 10%."
             }
           ],
           "questoes": [
@@ -830,6 +974,23 @@
                 "D": "reduz a temperatura do ar em todo o planeta",
                 "E": "impede a entrada de umidade do oceano"
               }
+            },
+            {
+              "codigo": "q2-cn-eco-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Em uma cadeia alimentar, a transferência de energia entre níveis tróficos é baixa. Em média, apenas cerca de 10% da energia passa para o nível seguinte. Isso explica por que",
+              "gabarito": "C",
+              "comentario": "A maior parte da energia se perde como calor na respiração. Por isso as cadeias têm poucos níveis e a biomassa diminui dos produtores para os consumidores.",
+              "alternativas": {
+                "A": "os carnívoros são mais numerosos que os herbívoros",
+                "B": "a energia aumenta a cada nível",
+                "C": "há poucos níveis tróficos e menos biomassa nos níveis superiores",
+                "D": "os produtores não precisam de luz",
+                "E": "a decomposição não participa do ciclo"
+              }
             }
           ]
         },
@@ -864,6 +1025,12 @@
               "frente": "Quando usar a equação de Torricelli?",
               "verso": "Quando o problema não dá o tempo: v² = v₀² + 2aΔs. Ela relaciona velocidade, aceleração e deslocamento em movimento uniformemente variado.",
               "dica": "Sem tempo? Torricelli."
+            },
+            {
+              "codigo": "fc2-cn-cin-01",
+              "frente": "Como converter minutos em horas para calcular velocidade?",
+              "verso": "Divida os minutos por 60. Exemplo: 1 h 30 min = 1,5 h. Depois use v = Δs / Δt.",
+              "dica": "30 min = 0,5 h."
             }
           ],
           "questoes": [
@@ -934,6 +1101,23 @@
                 "D": "80 m",
                 "E": "100 m"
               }
+            },
+            {
+              "codigo": "q2-cn-cin-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Um carro percorre 120 km em 1 hora e 30 minutos. A velocidade média, em km/h, é",
+              "gabarito": "B",
+              "comentario": "1 h 30 min = 1,5 h. v = 120 / 1,5 = 80 km/h. Dividir por 1,3 ou por 1,5 de forma errada leva a valores como 92 km/h.",
+              "alternativas": {
+                "A": "60 km/h",
+                "B": "80 km/h",
+                "C": "90 km/h",
+                "D": "100 km/h",
+                "E": "120 km/h"
+              }
             }
           ]
         },
@@ -962,6 +1146,12 @@
               "frente": "Como interpretar pH 3?",
               "verso": "Solução ácida, com concentração de H+ igual a 10^-3 mol/L. Quanto menor o pH, mais ácida a solução.",
               "dica": "pH baixo = mais H+ = ácido."
+            },
+            {
+              "codigo": "fc2-cn-qui-01",
+              "frente": "Como o pH se relaciona com [H⁺]?",
+              "verso": "pH = −log[H⁺]. pH 3 → [H⁺] = 10⁻³ mol/L. Escala: abaixo de 7 é ácido, 7 é neutro, acima de 7 é básico.",
+              "dica": "Cada unidade de pH = fator 10."
             }
           ],
           "questoes": [
@@ -1031,6 +1221,23 @@
                 "C": "0,5 mol/L",
                 "D": "1,0 mol/L",
                 "E": "2,0 mol/L"
+              }
+            },
+            {
+              "codigo": "q2-cn-qui-01",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Uma solução aquosa tem pH igual a 3. Isso significa que a concentração de íons H⁺ é",
+              "gabarito": "D",
+              "comentario": "pH = −log[H⁺], então [H⁺] = 10^−pH = 10^−3 mol/L. O pH 3 indica solução ácida.",
+              "alternativas": {
+                "A": "10³ mol/L",
+                "B": "3 mol/L",
+                "C": "10⁻¹⁴ mol/L",
+                "D": "10⁻³ mol/L",
+                "E": "10⁻⁷ mol/L"
               }
             }
           ]
