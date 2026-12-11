@@ -1113,6 +1113,23 @@ main {
   border-color: var(--vermelho);
 }
 
+.campo-filtro input[type="search"] {
+  min-width: 200px;
+  padding: 0.55rem 0.7rem;
+  border-radius: 10px;
+  border: 1px solid #333333;
+  background: #171717;
+  color: var(--cinza);
+  font-size: 0.86rem;
+  font-family: inherit;
+}
+
+.campo-filtro input[type="search"]:hover,
+.campo-filtro input[type="search"]:focus {
+  border-color: var(--vermelho);
+  outline: none;
+}
+
 .placar {
   padding: 0.45rem 0.8rem;
   border-radius: 999px;

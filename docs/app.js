@@ -12,7 +12,7 @@
     config: null,
     materiaAtiva: "",
     detalheTopico: null,
-    filtros: { materia: "", dificuldade: "", banca: "" },
+    filtros: { materia: "", dificuldade: "", banca: "", busca: "" },
     respostas: new Map(),
     acertos: 0,
     respondidas: 0,
@@ -37,6 +37,14 @@
   const $$ = (seletor, raiz = document) => Array.from(raiz.querySelectorAll(seletor));
   const BackupCore = window.BackupCore;
   const Estudos = window.Estudos;
+
+  function normalizarBusca(valor) {
+    return String(valor ?? "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .trim();
+  }
 
   function escapar(valor) {
     return String(valor ?? "")
@@ -444,6 +452,14 @@
 
       if (evento.target.closest("[data-fechar-config]")) {
         fecharConfig();
+      }
+    });
+
+    document.addEventListener("input", (evento) => {
+      const busca = evento.target.closest("[data-filtro-busca]");
+      if (busca) {
+        estado.filtros.busca = busca.value;
+        renderListaQuestoes();
       }
     });
 
@@ -1012,6 +1028,9 @@
             <option value="acertadas" ${estado.filtroSituacao === "acertadas" ? "selected" : ""}>Só as acertadas</option>
           </select>
         </label>
+        <label class="campo-filtro">Buscar
+          <input type="search" data-filtro-busca value="${escapar(estado.filtros.busca)}" placeholder="palavra do enunciado">
+        </label>
       </div>
 
       <div class="lista-questoes" id="lista-questoes"></div>
@@ -1051,6 +1070,8 @@
       if (materiaSelecionada && q.materia !== materiaSelecionada) return false;
       if (estado.filtros.dificuldade && q.dificuldade !== estado.filtros.dificuldade) return false;
       if (estado.filtros.banca && q.banca !== estado.filtros.banca) return false;
+      const termo = normalizarBusca(estado.filtros.busca);
+      if (termo && !normalizarBusca(`${q.enunciado} ${q.topico} ${q.materia}`).includes(termo)) return false;
       const resposta = estado.respostas.get(q.id);
       if (estado.filtroSituacao === "nao-respondidas" && resposta !== undefined) return false;
       if (estado.filtroSituacao === "erradas" && (resposta === undefined || resposta === q.gabarito)) return false;
