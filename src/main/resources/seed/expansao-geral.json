@@ -46,6 +46,12 @@
               "frente": "Quando usar função exponencial?",
               "verso": "Quando a variação é percentual e acumulativa: juros compostos, crescimento populacional, decaimento radioativo e depreciação. O modelo é f(x) = a·b^x.",
               "dica": "Variação sempre em %."
+            },
+            {
+              "codigo": "fc-mat-fun-04",
+              "frente": "Como achar a raiz de uma função do 1º grau?",
+              "verso": "Iguale f(x) = 0 na forma ax + b = 0 e resolva x = −b/a. A raiz é o ponto em que a reta corta o eixo x.",
+              "dica": "Zero da função: −b/a."
             }
           ],
           "questoes": [

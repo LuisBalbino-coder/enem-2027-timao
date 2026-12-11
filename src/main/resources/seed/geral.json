@@ -132,6 +132,12 @@
               "frente": "Qual a diferença entre juros simples e compostos?",
               "verso": "Juros simples incidem sempre sobre o capital inicial. Juros compostos incidem sobre o montante acumulado (juros sobre juros).",
               "dica": "Composto = bola de neve."
+            },
+            {
+              "codigo": "fc-mat-por-04",
+              "frente": "Como calcular um aumento percentual?",
+              "verso": "Multiplique o valor por (1 + taxa). Exemplo: aumento de 15% → valor × 1,15. Para desconto, use (1 − taxa).",
+              "dica": "Aumento soma 1; desconto subtrai."
             }
           ],
           "questoes": [
@@ -535,6 +541,12 @@
               "frente": "Quais são as seis funções da linguagem?",
               "verso": "Referencial, emotiva, conativa, fática, metalinguística e poética.",
               "dica": "RE-CON-FÁ-META-POÉ."
+            },
+            {
+              "codigo": "fc-lin-fig-04",
+              "frente": "O que é prosopopeia (personificação)?",
+              "verso": "É atribuir ações, sentimentos ou características humanas a seres inanimados, animais ou ideias. Exemplo: “o vento sussurrou”.",
+              "dica": "Coisa fazendo coisa de gente."
             }
           ],
           "questoes": [
@@ -742,6 +754,12 @@
               "frente": "O que é bioacumulação?",
               "verso": "Acúmulo de substâncias tóxicas (como metais pesados) nos organismos ao longo da cadeia alimentar, com concentração crescente nos níveis superiores.",
               "dica": "Quanto mais alto o nível trófico, maior a concentração."
+            },
+            {
+              "codigo": "fc-cn-eco-04",
+              "frente": "O que são os “rios voadores”?",
+              "verso": "São grandes massas de vapor d'água que saem da Amazônia pela evapotranspiração e são levadas pelos ventos para outras regiões, onde podem cair como chuva.",
+              "dica": "Vapor da floresta virando chuva longe."
             }
           ],
           "questoes": [
@@ -840,6 +858,12 @@
               "frente": "Qual a fórmula da velocidade média?",
               "verso": "vm = Δs / Δt, em que Δs é a variação de espaço e Δt é o intervalo de tempo.",
               "dica": "Distância sobre tempo."
+            },
+            {
+              "codigo": "fc-cn-cin-04",
+              "frente": "Quando usar a equação de Torricelli?",
+              "verso": "Quando o problema não dá o tempo: v² = v₀² + 2aΔs. Ela relaciona velocidade, aceleração e deslocamento em movimento uniformemente variado.",
+              "dica": "Sem tempo? Torricelli."
             }
           ],
           "questoes": [
