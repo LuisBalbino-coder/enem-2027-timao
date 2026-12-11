@@ -16,6 +16,15 @@
     respostas: new Map(),
     acertos: 0,
     respondidas: 0,
+    filtroSituacao: "",
+    flashcards: [],
+    flashFila: [],
+    flashIndice: 0,
+    flashRevelado: false,
+    simulado: null,
+    timerSimulado: null,
+    redacaoAtual: null,
+    redacaoTimer: null,
     abaRedacao: "competencias",
     calendario: null,
     cronograma: null,
@@ -27,6 +36,7 @@
   const $ = (seletor, raiz = document) => raiz.querySelector(seletor);
   const $$ = (seletor, raiz = document) => Array.from(raiz.querySelectorAll(seletor));
   const BackupCore = window.BackupCore;
+  const Estudos = window.Estudos;
 
   function escapar(valor) {
     return String(valor ?? "")
@@ -334,9 +344,90 @@
         return;
       }
 
+      const erroLetra = evento.target.closest("[data-erro-questao]");
+      if (erroLetra) {
+        responderErro(Number(erroLetra.dataset.erroQuestao), erroLetra.dataset.letra);
+        return;
+      }
+
+      const simuladoQuestao = evento.target.closest("[data-simulado-questao]");
+      if (simuladoQuestao) {
+        responderSimulado(Number(simuladoQuestao.dataset.simuladoQuestao), simuladoQuestao.dataset.letra);
+        return;
+      }
+
+      const simuladoIniciar = evento.target.closest("[data-simulado-iniciar]");
+      if (simuladoIniciar) {
+        iniciarSimulado();
+        return;
+      }
+
+      const simuladoFinalizar = evento.target.closest("[data-simulado-finalizar]");
+      if (simuladoFinalizar) {
+        finalizarSimulado();
+        return;
+      }
+
+      const simuladoSair = evento.target.closest("[data-simulado-sair]");
+      if (simuladoSair) {
+        sairSimulado();
+        return;
+      }
+
+      const irErros = evento.target.closest("[data-ir-erros]");
+      if (irErros) {
+        mostrarView("revisao");
+        renderRevisao();
+        return;
+      }
+
+      const flashRevelar = evento.target.closest("[data-flash-revelar]");
+      if (flashRevelar) {
+        estado.flashRevelado = true;
+        renderRevisao();
+        return;
+      }
+
+      const flashNota = evento.target.closest("[data-flash-nota]");
+      if (flashNota) {
+        anotarFlash(flashNota.dataset.flashNota);
+        return;
+      }
+
+      const salvarRedacao = evento.target.closest("[data-salvar-redacao]");
+      if (salvarRedacao) {
+        salvarRedacaoAtual(true);
+        return;
+      }
+
+      const novaRedacao = evento.target.closest("[data-nova-redacao]");
+      if (novaRedacao) {
+        novaRedacaoAtual();
+        return;
+      }
+
+      const excluirRedacaoAtual = evento.target.closest("[data-excluir-redacao]");
+      if (excluirRedacaoAtual) {
+        excluirRascunhoAtual();
+        return;
+      }
+
+      const abrirRedacao = evento.target.closest("[data-abrir-redacao]");
+      if (abrirRedacao) {
+        abrirRascunho(abrirRedacao.dataset.abrirRedacao);
+        return;
+      }
+
+      const apagarRedacao = evento.target.closest("[data-apagar-redacao]");
+      if (apagarRedacao) {
+        apagarRascunho(apagarRedacao.dataset.apagarRedacao);
+        return;
+      }
+
       const abaRedacao = evento.target.closest("[data-redacao-aba]");
       if (abaRedacao) {
         estado.abaRedacao = abaRedacao.dataset.redacaoAba;
+        if (estado.abaRedacao === "editor" && !estado.redacaoAtual) novaRedacaoAtual(false);
         renderRedacao();
         return;
       }
@@ -362,10 +453,46 @@
         importarBackupArquivo(arquivo.files && arquivo.files[0]);
         return;
       }
+      const situacao = evento.target.closest("[data-filtro-situacao]");
+      if (situacao) {
+        estado.filtroSituacao = situacao.value;
+        renderListaQuestoes();
+        return;
+      }
       const filtro = evento.target.closest("[data-filtro]");
-      if (!filtro) return;
-      estado.filtros[filtro.dataset.filtro] = filtro.value;
-      renderListaQuestoes();
+      if (filtro) {
+        estado.filtros[filtro.dataset.filtro] = filtro.value;
+        renderListaQuestoes();
+        return;
+      }
+      const checklist = evento.target.closest("[data-competencia-check]");
+      if (checklist && estado.redacaoAtual) {
+        const numero = Number(checklist.dataset.competenciaCheck);
+        const marcados = new Set(estado.redacaoAtual.checklist || []);
+        if (checklist.checked) marcados.add(numero);
+        else marcados.delete(numero);
+        estado.redacaoAtual.checklist = [...marcados];
+        salvarRedacaoAtual(false);
+        return;
+      }
+      const tema = evento.target.closest("#redacao-tema");
+      if (tema && estado.redacaoAtual) {
+        estado.redacaoAtual.tema = tema.value;
+        salvarRedacaoAtual(false);
+      }
+    });
+
+    document.addEventListener("input", (evento) => {
+      if (evento.target.id === "redacao-titulo" && estado.redacaoAtual) {
+        estado.redacaoAtual.titulo = evento.target.value;
+        salvarRedacaoAtual(false);
+        return;
+      }
+      if (evento.target.id !== "redacao-texto" || !estado.redacaoAtual) return;
+      estado.redacaoAtual.texto = evento.target.value;
+      atualizarContadoresRedacao();
+      clearTimeout(estado.redacaoTimer);
+      estado.redacaoTimer = setTimeout(() => salvarRedacaoAtual(false), 900);
     });
 
     $("#form-config").addEventListener("submit", salvarConfig);
@@ -402,6 +529,7 @@
       const mes = estado.mesCalendario || (estado.dashboard ? estado.dashboard.hoje.slice(0, 7) : "");
       carregarCalendario(mes);
     }
+    if (nome === "revisao") renderRevisao();
   }
 
   function irParaMateria(slug) {
@@ -797,10 +925,31 @@
 
   async function carregarQuestoes() {
     estado.questoes = await api("/api/questoes?limite=200");
+    hidratarRespostas();
     renderQuestoes();
   }
 
+  function hidratarRespostas() {
+    const ultimas = Estudos.ultimasTentativas();
+    estado.respostas = new Map();
+    estado.acertos = 0;
+    for (const questao of estado.questoes) {
+      const tentativa = ultimas.get(Number(questao.id));
+      if (!tentativa) continue;
+      estado.respostas.set(questao.id, tentativa.letra);
+      if (tentativa.correta) estado.acertos += 1;
+    }
+    estado.respondidas = estado.respostas.size;
+  }
+
   function renderQuestoes() {
+    if (estado.simulado) {
+      if (estado.simulado.finalizado) renderResultadoSimulado();
+      else renderSimulado();
+      return;
+    }
+    const erros = Estudos.resumoErros();
+    const resumo = Estudos.resumoQuestoes();
     const bancas = [...new Set(estado.questoes.map((q) => q.banca))].sort();
     const opcoesMateria = estado.materias
       .map(
@@ -813,10 +962,21 @@
       <div class="questoes-topo">
         <div>
           <h2>Banco de questões</h2>
-          <p>${estado.questoes.length} questões comentadas de ENEM e outras bancas, no estilo das provas.
-          Nesta fase o modo é leitura: responda, veja o gabarito e o comentário.</p>
+          <p>${estado.questoes.length} questões comentadas de ENEM e outras bancas.
+          A resposta fica salva, e cada erro entra automaticamente no caderno de revisão.</p>
+          <span class="placar" id="placar">${resumo.acertos} acerto(s) / ${resumo.respondidas} respondida(s)</span>
         </div>
-        <span class="placar" id="placar">0 acertos / 0 respondidas</span>
+        <div class="editor-acoes">
+          <button class="botao" data-simulado-iniciar>Simulado cronometrado</button>
+          <button class="botao-fantasma" data-ir-erros>Revisar erros (${erros.pendentes})</button>
+        </div>
+      </div>
+
+      <div class="revisao-resumo">
+        <div class="revisao-numero"><strong>${resumo.acertos}/${resumo.respondidas}</strong><span>acertos nas últimas tentativas</span></div>
+        <div class="revisao-numero"><strong>${erros.pendentes}</strong><span>erros no caderno</span></div>
+        <div class="revisao-numero"><strong>${erros.vencidos}</strong><span>erros para revisar hoje</span></div>
+        <div class="revisao-numero"><strong>${Estudos.resumoFlash(estado.flashcards).pendentes}</strong><span>flashcards para hoje</span></div>
       </div>
 
       <div class="filtros" id="filtros-questoes">
@@ -844,13 +1004,35 @@
               .join("")}
           </select>
         </label>
+        <label class="campo-filtro">Situação
+          <select data-filtro-situacao>
+            <option value="">Todas</option>
+            <option value="nao-respondidas" ${estado.filtroSituacao === "nao-respondidas" ? "selected" : ""}>Não respondidas</option>
+            <option value="erradas" ${estado.filtroSituacao === "erradas" ? "selected" : ""}>Só as erradas</option>
+            <option value="acertadas" ${estado.filtroSituacao === "acertadas" ? "selected" : ""}>Só as acertadas</option>
+          </select>
+        </label>
       </div>
 
       <div class="lista-questoes" id="lista-questoes"></div>
+
+      <section class="revisao-secao provas-oficiais">
+        <h3>Provas oficiais do INEP</h3>
+        <p>As questões acima são autorais, escritas no estilo das bancas. Para treinar com a prova real, baixe o caderno e o gabarito oficiais.</p>
+        <div class="provas-links">
+          <a class="botao-fantasma" href="https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D1_CD1.pdf" target="_blank" rel="noopener">Prova 2025 · Dia 1</a>
+          <a class="botao-fantasma" href="https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D1_CD1.pdf" target="_blank" rel="noopener">Gabarito 2025 · Dia 1</a>
+          <a class="botao-fantasma" href="https://download.inep.gov.br/enem/provas_e_gabaritos/2023_PV_impresso_D1_CD1.pdf" target="_blank" rel="noopener">Prova 2023 · Dia 1</a>
+          <a class="botao-fantasma" href="https://download.inep.gov.br/enem/provas_e_gabaritos/2023_GB_impresso_D1_CD1.pdf" target="_blank" rel="noopener">Gabarito 2023 · Dia 1</a>
+          <a class="botao-fantasma" href="https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos" target="_blank" rel="noopener">Todos os anos (INEP)</a>
+        </div>
+        <p class="observacao-plano">Fonte: INEP. Confira sempre o gabarito oficial antes de corrigir. O site não copia nem vende o material.</p>
+      </section>
+
       <div class="aviso-fase">
         <span aria-hidden="true">✦</span>
-        <span><strong>Fase 4 do projeto:</strong> gravação de tentativas, simulados cronometrados e estatísticas por tópico.
-        Aqui você já treina com o gabarito comentado.</span>
+        <span><strong>Como funciona:</strong> ao errar, a questão entra no caderno com revisão em 2, 7 e 30 dias.
+        O simulado sorteia 20 questões e mostra o tempo por área, sem estimar nota de TRI.</span>
       </div>
     `;
     renderListaQuestoes();
@@ -863,22 +1045,27 @@
     const materiaSelecionada = estado.filtros.materia
       ? (estado.materias.find((m) => m.slug === estado.filtros.materia) || {}).nome
       : null;
+    const errosMap = new Map(Estudos.listarErros().map((erro) => [erro.questaoId, erro]));
 
     const filtradas = estado.questoes.filter((q) => {
       if (materiaSelecionada && q.materia !== materiaSelecionada) return false;
       if (estado.filtros.dificuldade && q.dificuldade !== estado.filtros.dificuldade) return false;
       if (estado.filtros.banca && q.banca !== estado.filtros.banca) return false;
+      const resposta = estado.respostas.get(q.id);
+      if (estado.filtroSituacao === "nao-respondidas" && resposta !== undefined) return false;
+      if (estado.filtroSituacao === "erradas" && (resposta === undefined || resposta === q.gabarito)) return false;
+      if (estado.filtroSituacao === "acertadas" && (resposta === undefined || resposta !== q.gabarito)) return false;
       return true;
     });
 
     alvo.innerHTML = filtradas.length
-      ? filtradas.map(questaoHtml).join("")
+      ? filtradas.map((q) => questaoHtml(q, errosMap.get(Number(q.id)))).join("")
       : '<p class="filtro-vazio">Nenhuma questão com esses filtros.</p>';
 
     atualizarPlacar();
   }
 
-  function questaoHtml(q) {
+  function questaoHtml(q, erro) {
     const resposta = estado.respostas.get(q.id);
     const respondida = resposta !== undefined;
     const alternativas = (q.alternativas || [])
@@ -896,29 +1083,46 @@
       })
       .join("");
 
+    const notaErro = respondida && resposta !== q.gabarito && erro && !erro.resolvido
+      ? `<div class="erro-meta">No caderno de erros${erro.proxima ? ` · próxima revisão em ${formatarDiaCurto(erro.proxima)}` : ""}</div>`
+      : "";
+
     return `
       <article class="questao" id="q-${q.id}">
         <div class="questao-cabecalho">
           <span class="badge vermelho">${escapar(q.materia)}</span>
           <span class="badge">${escapar(q.banca)}</span>
           <span class="badge ${classeDificuldade(q.dificuldade)}">${escapar(rotuloDificuldade(q.dificuldade))}</span>
-          ${q.autoral ? '<span class="badge">autoral</span>' : ""}
+          ${q.autoral ? '<span class="badge">autoral</span>' : '<span class="badge">oficial</span>'}
         </div>
         <p class="enunciado">${escapar(q.enunciado)}</p>
         <div class="alternativas">${alternativas}</div>
+        ${notaErro}
       </article>
     `;
   }
 
   function responder(id, letra) {
-    const questao = estado.questoes.find((q) => q.id === id);
-    if (!questao || estado.respostas.has(id)) return;
+    const questao = estado.questoes.find((q) => Number(q.id) === Number(id));
+    if (!questao || estado.respostas.has(questao.id)) return;
 
-    estado.respostas.set(id, letra);
+    const correta = letra === questao.gabarito;
+    estado.respostas.set(questao.id, letra);
     estado.respondidas += 1;
-    if (letra === questao.gabarito) estado.acertos += 1;
+    if (correta) estado.acertos += 1;
 
-    const cartao = document.getElementById(`q-${id}`);
+    Estudos.registrarTentativa({
+      questaoId: questao.id,
+      codigo: questao.codigo,
+      letra,
+      correta,
+      materia: questao.materia,
+      topico: questao.topico,
+      origem: "treino"
+    });
+    if (!correta) Estudos.registrarErro(questao.id, questao.codigo, letra);
+
+    const cartao = document.getElementById(`q-${questao.id}`);
     if (!cartao) return;
 
     $$(".alternativa", cartao).forEach((botao) => {
@@ -929,7 +1133,8 @@
 
     cartao.insertAdjacentHTML(
       "beforeend",
-      `<div class="comentario"><strong>Gabarito: ${questao.gabarito}.</strong> ${escapar(questao.comentario)}</div>`
+      `<div class="comentario"><strong>${correta ? "Você acertou." : "Você errou."} Gabarito: ${questao.gabarito}.</strong> ${escapar(questao.comentario)}` +
+      `${correta ? "" : "<br><em>Este erro entrou no caderno de revisão. A primeira volta é em 2 dias.</em>"}</div>`
     );
     atualizarPlacar();
   }
@@ -937,8 +1142,372 @@
   function atualizarPlacar() {
     const placar = $("#placar");
     if (placar) {
-      placar.textContent = `${estado.acertos} acerto(s) / ${estado.respondidas} respondida(s)`;
+      const percentualAcerto = estado.respondidas
+        ? Math.round((estado.acertos / estado.respondidas) * 100)
+        : 0;
+      placar.textContent = `${estado.acertos} acerto(s) / ${estado.respondidas} respondida(s) · ${percentualAcerto}%`;
     }
+  }
+
+  // -------------------------------------------------------------- simulado
+
+  function embaralhar(lista) {
+    const copia = lista.slice();
+    for (let i = copia.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copia[i], copia[j]] = [copia[j], copia[i]];
+    }
+    return copia;
+  }
+
+  function formatarRelogio(segundos) {
+    const total = Math.max(0, Math.round(segundos));
+    const horas = Math.floor(total / 3600);
+    const minutos = Math.floor((total % 3600) / 60);
+    const seg = total % 60;
+    if (horas) return `${horas}:${String(minutos).padStart(2, "0")}:${String(seg).padStart(2, "0")}`;
+    return `${String(minutos).padStart(2, "0")}:${String(seg).padStart(2, "0")}`;
+  }
+
+  function formatarDuracao(segundos) {
+    const total = Math.max(0, Math.round(segundos));
+    const horas = Math.floor(total / 3600);
+    const minutos = Math.floor((total % 3600) / 60);
+    if (horas) return `${horas} h ${minutos} min`;
+    return `${minutos} min ${total % 60} s`;
+  }
+
+  function pararTimerSimulado() {
+    if (estado.timerSimulado) clearInterval(estado.timerSimulado);
+    estado.timerSimulado = null;
+  }
+
+  function iniciarTimerSimulado() {
+    pararTimerSimulado();
+    const atualizar = () => {
+      const alvo = $("#simulado-tempo");
+      if (alvo && estado.simulado && !estado.simulado.finalizado) {
+        alvo.textContent = formatarRelogio((Date.now() - estado.simulado.inicio) / 1000);
+      }
+    };
+    atualizar();
+    estado.timerSimulado = setInterval(atualizar, 1000);
+  }
+
+  function iniciarSimulado() {
+    if (estado.simulado && !estado.simulado.finalizado &&
+        !window.confirm("Já existe um simulado em andamento. Começar outro e perder o atual?")) {
+      return;
+    }
+    if (!estado.questoes.length) {
+      toast("As questões ainda não carregaram.");
+      return;
+    }
+    const questoes = embaralhar(estado.questoes).slice(0, 20);
+    estado.simulado = {
+      questoes,
+      respostas: new Map(),
+      inicio: Date.now(),
+      finalizado: null
+    };
+    renderQuestoes();
+    iniciarTimerSimulado();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    toast(`${questoes.length} questões. O tempo começou a contar.`);
+  }
+
+  function renderSimulado() {
+    const s = estado.simulado;
+    if (!s) return renderQuestoes();
+    const cartoes = s.questoes.map((q, indice) => questaoHtmlSimulado(q, indice)).join("");
+    $("#view-questoes").innerHTML = `
+      <div class="simulado-topo">
+        <div>
+          <h2>Simulado cronometrado</h2>
+          <p>${s.questoes.length} questões sorteadas. Responda sem consultar o gabarito; a correção aparece no fim.</p>
+        </div>
+      </div>
+      <div class="simulado-barra">
+        <strong class="simulado-timer" id="simulado-tempo">00:00</strong>
+        <span id="simulado-progresso">${s.respostas.size} de ${s.questoes.length} respondidas</span>
+        <div class="editor-acoes">
+          <button class="botao" data-simulado-finalizar>Finalizar simulado</button>
+          <button class="botao-fantasma" data-simulado-sair>Descartar</button>
+        </div>
+      </div>
+      <div class="lista-questoes">${cartoes}</div>
+    `;
+    iniciarTimerSimulado();
+  }
+
+  function questaoHtmlSimulado(q, indice) {
+    const marcada = estado.simulado.respostas.get(q.id);
+    const alternativas = (q.alternativas || [])
+      .map((a) => `
+        <button class="alternativa ${marcada === a.letra ? "selecionada" : ""}"
+                data-simulado-questao="${q.id}" data-letra="${a.letra}">
+          <span class="letra" aria-hidden="true">${a.letra}</span>
+          <span>${escapar(a.texto)}</span>
+        </button>`)
+      .join("");
+    return `
+      <article class="questao" id="sq-${q.id}">
+        <div class="questao-cabecalho">
+          <span class="badge vermelho">Questão ${indice + 1}</span>
+          <span class="badge">${escapar(q.materia)}</span>
+          <span class="badge ${classeDificuldade(q.dificuldade)}">${escapar(rotuloDificuldade(q.dificuldade))}</span>
+        </div>
+        <p class="enunciado">${escapar(q.enunciado)}</p>
+        <div class="alternativas">${alternativas}</div>
+      </article>`;
+  }
+
+  function responderSimulado(id, letra) {
+    const s = estado.simulado;
+    if (!s || s.finalizado) return;
+    s.respostas.set(Number(id), letra);
+    const cartao = document.getElementById(`sq-${id}`);
+    if (cartao) {
+      $$(".alternativa", cartao).forEach((botao) => {
+        botao.classList.toggle("selecionada", botao.dataset.letra === letra);
+      });
+    }
+    const progresso = $("#simulado-progresso");
+    if (progresso) progresso.textContent = `${s.respostas.size} de ${s.questoes.length} respondidas`;
+  }
+
+  function finalizarSimulado() {
+    const s = estado.simulado;
+    if (!s || s.finalizado) return;
+    const faltam = s.questoes.length - s.respostas.size;
+    if (faltam && !window.confirm(`Ainda faltam ${faltam} questão(ões). Finalizar mesmo assim?`)) return;
+
+    const tempoSeg = Math.max(1, Math.round((Date.now() - s.inicio) / 1000));
+    const porMateria = {};
+    const areaPorMateria = new Map((estado.materias || []).map((m) => [m.nome, m.area]));
+    let acertos = 0;
+
+    s.questoes.forEach((q) => {
+      const letra = s.respostas.get(q.id) || "";
+      const correta = letra === q.gabarito;
+      if (correta) acertos += 1;
+      const area = areaPorMateria.get(q.materia) || q.materia || "Outras";
+      if (!porMateria[area]) porMateria[area] = { total: 0, acertos: 0 };
+      porMateria[area].total += 1;
+      if (correta) porMateria[area].acertos += 1;
+
+      Estudos.registrarTentativa({
+        questaoId: q.id,
+        codigo: q.codigo,
+        letra,
+        correta,
+        materia: q.materia,
+        topico: q.topico,
+        origem: "simulado",
+        tempoSeg: Math.round(tempoSeg / s.questoes.length)
+      });
+      if (!correta) Estudos.registrarErro(q.id, q.codigo, letra);
+    });
+
+    const registrado = Estudos.salvarSimulado({
+      total: s.questoes.length,
+      acertos,
+      tempoSeg,
+      porMateria,
+      questoes: s.questoes.map((q) => q.id)
+    });
+
+    s.finalizado = { total: s.questoes.length, acertos, tempoSeg, porMateria, registrado };
+    pararTimerSimulado();
+    renderQuestoes();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function renderResultadoSimulado() {
+    const s = estado.simulado;
+    const r = s && s.finalizado;
+    if (!r) return renderQuestoes();
+    const percentual = r.total ? Math.round((r.acertos / r.total) * 100) : 0;
+    const areas = Object.entries(r.porMateria).map(([materia, dados]) => {
+      const pct = dados.total ? Math.round((dados.acertos / dados.total) * 100) : 0;
+      return `
+        <div class="resultado-area">
+          <header><strong>${escapar(materia)}</strong><span>${dados.acertos}/${dados.total}</span></header>
+          <div class="barra-resultado"><i style="width:${pct}%"></i></div>
+        </div>`;
+    }).join("");
+
+    const erradas = s.questoes.filter((q) => s.respostas.get(q.id) !== q.gabarito);
+    const revisao = erradas.map((q) => {
+      const marcada = s.respostas.get(q.id) || "—";
+      return `
+        <article class="erro-card">
+          <div class="erro-meta"><span>${escapar(q.materia)}</span><span>Sua resposta: ${escapar(marcada)}</span><span>Gabarito: ${q.gabarito}</span></div>
+          <p class="enunciado">${escapar(q.enunciado)}</p>
+          <div class="comentario"><strong>Comentário:</strong> ${escapar(q.comentario)}</div>
+        </article>`;
+    }).join("");
+
+    const historico = Estudos.listarSimulados().slice(0, 6).map((item) =>
+      `<div class="rascunho"><span>${new Date(item.data).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}</span><span>${item.acertos}/${item.total} · ${formatarDuracao(item.tempoSeg)}</span></div>`
+    ).join("");
+
+    $("#view-questoes").innerHTML = `
+      <div class="resultado-simulado">
+        <div class="resultado-total">
+          <strong>${r.acertos}/${r.total}</strong>
+          <span>${percentual}% de acerto · ${formatarDuracao(r.tempoSeg)} · ${formatarRelogio(r.tempoSeg / Math.max(1, r.total))} por questão</span>
+        </div>
+        <h3>Acertos por área</h3>
+        <div class="resultado-grid">${areas}</div>
+        <div class="editor-acoes">
+          <button class="botao" data-simulado-iniciar>Novo simulado</button>
+          <button class="botao-fantasma" data-ir-erros>Revisar erros</button>
+          <button class="botao-fantasma" data-simulado-sair>Voltar ao banco</button>
+        </div>
+        ${erradas.length ? `<div class="revisao-secao"><h3>Questões para revisar</h3><p>Elas já estão no caderno de erros.</p>${revisao}</div>` : '<div class="revisao-vazio">Nenhum erro neste simulado. Bom trabalho.</div>'}
+        ${historico ? `<div class="historico-simulados"><h3>Últimos simulados</h3>${historico}</div>` : ""}
+      </div>`;
+  }
+
+  function sairSimulado() {
+    const s = estado.simulado;
+    if (s && !s.finalizado && s.respostas.size &&
+        !window.confirm("Descartar este simulado? As respostas não serão salvas.")) return;
+    pararTimerSimulado();
+    estado.simulado = null;
+    renderQuestoes();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  // --------------------------------------------------------------- revisão
+
+  function renderRevisao() {
+    const view = $("#view-revisao");
+    if (!view) return;
+    if (!estado.questoes.length || !estado.flashcards.length) {
+      view.innerHTML = '<div class="carregando">Carregando revisão…</div>';
+      return;
+    }
+
+    const erros = Estudos.listarErros();
+    const pendentes = erros.filter((erro) => !erro.resolvido);
+    const vencidos = pendentes.filter((erro) => erro.proxima && erro.proxima <= Estudos.hoje());
+    const futuros = pendentes.filter((erro) => !erro.proxima || erro.proxima > Estudos.hoje());
+    const questoesPorId = new Map(estado.questoes.map((q) => [Number(q.id), q]));
+    const resumoFlash = Estudos.resumoFlash(estado.flashcards);
+
+    const feedback = estado.erroResultado
+      ? `<article class="erro-card"><div class="erro-meta"><span>${estado.erroResultado.correta ? "Acertou" : "Errou"}</span><span>${estado.erroResultado.resolvido ? "Erro concluído" : `Próxima revisão: ${formatarDiaCurto(estado.erroResultado.proxima)}`}</span></div><div class="comentario"><strong>Gabarito: ${estado.erroResultado.questao.gabarito}.</strong> ${escapar(estado.erroResultado.questao.comentario)}</div></article>`
+      : "";
+
+    const cards = pendentes.slice(0, 12).map((erro) => {
+      const questao = questoesPorId.get(Number(erro.questaoId));
+      if (!questao) return "";
+      const alternativas = (questao.alternativas || []).map((a) =>
+        `<button class="alternativa" data-erro-questao="${questao.id}" data-letra="${a.letra}"><span class="letra" aria-hidden="true">${a.letra}</span><span>${escapar(a.texto)}</span></button>`
+      ).join("");
+      const quando = erro.proxima && erro.proxima <= Estudos.hoje()
+        ? "Revisar hoje"
+        : `Agendado: ${formatarDiaCurto(erro.proxima)} · revisão antecipada`;
+      return `
+        <article class="erro-card">
+          <div class="erro-meta"><span>${escapar(questao.materia)}</span><span>Erros: ${erro.erros}</span><span>Etapa ${Number(erro.etapa) + 1} de 3</span><span>${quando}</span></div>
+          <p class="enunciado">${escapar(questao.enunciado)}</p>
+          <div class="erro-opcoes">${alternativas}</div>
+        </article>`;
+    }).filter(Boolean).join("");
+
+    if (!estado.flashFila.length) {
+      const pendentesFlash = Estudos.flashPendentes(estado.flashcards);
+      if (pendentesFlash.length) {
+        estado.flashFila = pendentesFlash.slice(0, 20);
+        estado.flashIndice = 0;
+        estado.flashRevelado = false;
+      }
+    }
+    const cartao = estado.flashFila[estado.flashIndice];
+    const flashHtml = cartao
+      ? `<div class="flash-revisor" id="secao-flash">
+          <div class="revisao-numero"><strong>${estado.flashIndice + 1}/${estado.flashFila.length}</strong><span>${escapar(cartao.materia || "")} · ${escapar(cartao.topico || "")}</span></div>
+          <p class="flash-frente">${escapar(cartao.frente)}</p>
+          ${estado.flashRevelado
+            ? `<div class="flash-verso"><strong>Resposta:</strong> ${escapar(cartao.verso)}${cartao.dica ? `<br><em>Dica: ${escapar(cartao.dica)}</em>` : ""}</div>
+               <div class="flash-acoes">
+                 <button class="nota-btn" data-flash-nota="errei">Errei</button>
+                 <button class="nota-btn" data-flash-nota="dificil">Difícil</button>
+                 <button class="nota-btn" data-flash-nota="facil">Fácil</button>
+               </div>`
+            : '<button class="botao" data-flash-revelar>Mostrar resposta</button>'}
+        </div>`
+      : `<div class="revisao-vazio" id="secao-flash">Nenhum flashcard vencido agora. ${resumoFlash.total} cartões no baralho; ${resumoFlash.estudados} já estudados.</div>`;
+
+    view.innerHTML = `
+      <div class="revisao-topo">
+        <div>
+          <h2>Revisão</h2>
+          <p>Erros voltam em 2, 7 e 30 dias. Os flashcards usam 1, 3, 7, 15 e 30 dias. Revise pouco, mas todos os dias.</p>
+        </div>
+      </div>
+      <div class="revisao-resumo">
+        <div class="revisao-numero"><strong>${vencidos.length}</strong><span>erros para hoje</span></div>
+        <div class="revisao-numero"><strong>${futuros.length}</strong><span>erros agendados</span></div>
+        <div class="revisao-numero"><strong>${resumoFlash.pendentes}</strong><span>flashcards para hoje</span></div>
+        <div class="revisao-numero"><strong>${erros.filter((e) => e.resolvido).length}</strong><span>erros concluídos</span></div>
+      </div>
+      ${feedback}
+      <section class="revisao-secao">
+        <h3>Caderno de erros</h3>
+        <p>Reveja a questão e escolha a alternativa. Acertos avançam a etapa; erros voltam para o começo.</p>
+        ${cards || '<div class="revisao-vazio">Nenhum erro no caderno. Faça questões para alimentar o caderno.</div>'}
+      </section>
+      <section class="revisao-secao">
+        <h3>Flashcards</h3>
+        <p>Responda de memória antes de virar o cartão. A nota define quando ele volta.</p>
+        ${flashHtml}
+      </section>`;
+  }
+
+  function responderErro(id, letra) {
+    const questao = estado.questoes.find((q) => Number(q.id) === Number(id));
+    if (!questao) return;
+    const correta = letra === questao.gabarito;
+    const erro = Estudos.revisarErro(questao.id, correta, letra);
+    Estudos.registrarTentativa({
+      questaoId: questao.id,
+      codigo: questao.codigo,
+      letra,
+      correta,
+      materia: questao.materia,
+      topico: questao.topico,
+      origem: "revisao"
+    });
+    estado.erroResultado = {
+      questao,
+      correta,
+      proxima: erro && erro.proxima,
+      resolvido: erro && erro.resolvido
+    };
+    toast(correta
+      ? (erro && erro.resolvido ? "Erro concluído. Ele saiu do caderno." : `Acertou. Próxima revisão em ${formatarDiaCurto(erro.proxima)}`)
+      : "Errou de novo. O cartão volta em 2 dias.");
+    renderRevisao();
+  }
+
+  function anotarFlash(nota) {
+    const cartao = estado.flashFila[estado.flashIndice];
+    if (!cartao) return;
+    const registro = Estudos.registrarFlash(cartao.codigo, nota);
+    estado.flashIndice += 1;
+    estado.flashRevelado = false;
+    if (estado.flashIndice >= estado.flashFila.length) {
+      estado.flashFila = [];
+      estado.flashIndice = 0;
+      toast("Revisão de flashcards concluída. Os cartões voltam nas datas certas.");
+    } else {
+      toast(nota === "errei" ? "Cartão volta amanhã." : `Próxima revisão em ${formatarDiaCurto(registro.proxima)}`);
+    }
+    renderRevisao();
   }
 
   // -------------------------------------------------------------- redação
@@ -959,7 +1528,8 @@
     const conteudo = {
       competencias: competenciasHtml,
       repertorios: repertoriosHtml,
-      temas: temasHtml
+      temas: temasHtml,
+      editor: editorHtml
     }[estado.abaRedacao] || competenciasHtml;
 
     $("#view-redacao").innerHTML = `
@@ -973,16 +1543,18 @@
         <button class="redacao-aba ${estado.abaRedacao === "competencias" ? "ativa" : ""}" data-redacao-aba="competencias">Competências</button>
         <button class="redacao-aba ${estado.abaRedacao === "repertorios" ? "ativa" : ""}" data-redacao-aba="repertorios">Repertórios</button>
         <button class="redacao-aba ${estado.abaRedacao === "temas" ? "ativa" : ""}" data-redacao-aba="temas">Temas</button>
+        <button class="redacao-aba ${estado.abaRedacao === "editor" ? "ativa" : ""}" data-redacao-aba="editor">Editor</button>
       </div>
 
       <div id="conteudo-redacao">${conteudo()}</div>
 
       <div class="aviso-fase">
         <span aria-hidden="true">✦</span>
-        <span><strong>Fase 6 do projeto:</strong> editor com contador de linhas, checklist de autoavaliação e salvamento de rascunhos.
-        Use os temas abaixo para treinar em papel ou no editor de sua preferência.</span>
+        <span><strong>No editor:</strong> escreva, confira as linhas estimadas e marque o checklist das 5 competências.
+        Os rascunhos ficam salvos neste navegador.</span>
       </div>
     `;
+    if (estado.abaRedacao === "editor") atualizarContadoresRedacao();
   }
 
   function competenciasHtml() {
@@ -1046,6 +1618,172 @@
           .join("")}
       </div>
     `;
+  }
+
+  // ------------------------------------------------------ editor de redação
+
+  function rascunhoVazio() {
+    return { id: null, titulo: "", tema: "", texto: "", checklist: [], criadoEm: null, atualizadoEm: null };
+  }
+
+  function novoTituloSugerido(tema) {
+    return tema ? `Redação: ${tema}` : "Redação sem título";
+  }
+
+  function novaLinhaEstimada(texto) {
+    const paragrafos = String(texto || "").split("\n");
+    return paragrafos.reduce((total, linha) => total + Math.max(1, Math.ceil(linha.length / 62)), 0);
+  }
+
+  function novaRedacaoAtual(renderizar = true) {
+    estado.redacaoAtual = rascunhoVazio();
+    if (renderizar) renderRedacao();
+  }
+
+  function editorHtml() {
+    if (!estado.redacaoAtual) estado.redacaoAtual = rascunhoVazio();
+    const r = estado.redacaoAtual;
+    const temas = new Set((estado.temas || []).map((t) => t.titulo));
+    if (r.tema) temas.add(r.tema);
+    const opcoesTema = [...temas].map((titulo) =>
+      `<option value="${escapar(titulo)}" ${r.tema === titulo ? "selected" : ""}>${escapar(titulo)}</option>`
+    ).join("");
+    const checks = (estado.competencias || []).map((c) => `
+      <label>
+        <input type="checkbox" data-competencia-check="${c.numero}" ${(r.checklist || []).includes(Number(c.numero)) ? "checked" : ""}>
+        <span><strong>C${c.numero}.</strong> ${escapar(c.titulo)}</span>
+      </label>`).join("");
+    const rascunhos = rascunhosHtml();
+    const linhas = novaLinhaEstimada(r.texto);
+    const palavras = String(r.texto || "").trim() ? String(r.texto).trim().split(/\s+/).length : 0;
+
+    return `
+      <div class="editor-redacao">
+        <div class="editor-campo">
+          <label class="campo">
+            <span>Título do rascunho</span>
+            <input id="redacao-titulo" type="text" maxlength="120" value="${escapar(r.titulo)}" placeholder="${escapar(novoTituloSugerido(r.tema))}">
+          </label>
+          <label class="campo" style="display:block;margin-top:.7rem">
+            <span>Tema</span>
+            <select id="redacao-tema">
+              <option value="">Tema livre</option>
+              ${opcoesTema}
+            </select>
+          </label>
+          <textarea id="redacao-texto" maxlength="12000" aria-label="Texto da redação" placeholder="Escreva sua redação aqui. Estrutura sugerida: introdução com tese, dois parágrafos de desenvolvimento e conclusão com proposta de intervenção.">${escapar(r.texto)}</textarea>
+          <div class="editor-contadores">
+            <span id="redacao-linhas" class="${linhas > 30 ? "limite" : ""}">${linhas} linha(s) estimada(s)</span>
+            <span id="redacao-caracteres">${String(r.texto || "").length} caracteres</span>
+            <span id="redacao-palavras">${palavras} palavra(s)</span>
+          </div>
+          <div class="editor-acoes">
+            <button class="botao" data-salvar-redacao>Salvar rascunho</button>
+            <button class="botao-fantasma" data-nova-redacao>Novo</button>
+            ${r.id ? '<button class="botao-fantasma" data-excluir-redacao>Excluir este</button>' : ""}
+          </div>
+          <p class="observacao-plano" id="redacao-status">${r.id ? "Rascunho salvo." : "Ainda não salvo."}</p>
+        </div>
+        <aside class="editor-lateral">
+          <h3>Checklist das 5 competências</h3>
+          <p>Marque o que você já revisou. Use antes de entregar.</p>
+          <div class="checklist">${checks || '<p class="revisao-vazio">Competências ainda não carregaram.</p>'}</div>
+          <p class="observacao-plano">${linhas > 30 ? "Acima de 30 linhas: corte repetição e conectivos longos." : "Meta do ENEM: 25 a 30 linhas."}</p>
+        </aside>
+      </div>
+      <div class="rascunhos" id="lista-rascunhos">
+        <h3>Rascunhos salvos</h3>
+        ${rascunhos || '<p class="revisao-vazio">Nenhum rascunho salvo ainda.</p>'}
+      </div>`;
+  }
+
+  function rascunhosHtml() {
+    const lista = Estudos.listarRedacoes();
+    if (!lista.length) return "";
+    return lista.map((item) => {
+      const linhas = novaLinhaEstimada(item.texto);
+      const data = item.atualizadoEm
+        ? new Date(item.atualizadoEm).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })
+        : "sem data";
+      return `<div class="rascunho">
+        <div><strong>${escapar(item.titulo)}</strong><span>${data} · ${linhas} linha(s) · ${String(item.texto || "").length} caracteres</span></div>
+        <div class="editor-acoes">
+          <button class="link-secao" data-abrir-redacao="${escapar(item.id)}">Abrir</button>
+          <button class="link-secao" data-apagar-redacao="${escapar(item.id)}">Apagar</button>
+        </div>
+      </div>`;
+    }).join("");
+  }
+
+  function atualizarContadoresRedacao() {
+    const campo = $("#redacao-texto");
+    if (!campo) return;
+    const texto = campo.value || "";
+    const linhas = novaLinhaEstimada(texto);
+    const palavras = texto.trim() ? texto.trim().split(/\s+/).length : 0;
+    const alvoLinhas = $("#redacao-linhas");
+    if (alvoLinhas) {
+      alvoLinhas.textContent = `${linhas} linha(s) estimada(s)`;
+      alvoLinhas.classList.toggle("limite", linhas > 30);
+    }
+    const alvoCaracteres = $("#redacao-caracteres");
+    if (alvoCaracteres) alvoCaracteres.textContent = `${texto.length} caracteres`;
+    const alvoPalavras = $("#redacao-palavras");
+    if (alvoPalavras) alvoPalavras.textContent = `${palavras} palavra(s)`;
+  }
+
+  function salvarRedacaoAtual(mostrarAviso) {
+    const r = estado.redacaoAtual;
+    if (!r) return;
+    const campo = $("#redacao-texto");
+    const titulo = $("#redacao-titulo");
+    const tema = $("#redacao-tema");
+    if (campo) r.texto = campo.value;
+    if (titulo) r.titulo = titulo.value;
+    if (tema) r.tema = tema.value;
+    if (!String(r.texto || "").trim() && !r.id) {
+      if (mostrarAviso) toast("Escreva algo antes de salvar.");
+      return;
+    }
+    if (!String(r.titulo || "").trim()) r.titulo = novoTituloSugerido(r.tema);
+    const salvo = Estudos.salvarRedacao(r);
+    estado.redacaoAtual = { ...r, ...salvo };
+    const status = $("#redacao-status");
+    if (status) status.textContent = "Salvo neste navegador.";
+    const lista = $("#lista-rascunhos");
+    if (lista) {
+      const html = rascunhosHtml();
+      lista.innerHTML = `<h3>Rascunhos salvos</h3>${html || '<p class="revisao-vazio">Nenhum rascunho salvo ainda.</p>'}`;
+    }
+    if (mostrarAviso) toast("Rascunho salvo.");
+  }
+
+  function abrirRascunho(id) {
+    const rascunho = Estudos.listarRedacoes().find((item) => item.id === id);
+    if (!rascunho) {
+      toast("Rascunho não encontrado.");
+      return;
+    }
+    estado.redacaoAtual = { ...rascunho, checklist: Array.isArray(rascunho.checklist) ? rascunho.checklist : [] };
+    estado.abaRedacao = "editor";
+    renderRedacao();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function apagarRascunho(id) {
+    if (!window.confirm("Apagar este rascunho? Não dá para desfazer.")) return;
+    Estudos.excluirRedacao(id);
+    if (estado.redacaoAtual && estado.redacaoAtual.id === id) estado.redacaoAtual = rascunhoVazio();
+    renderRedacao();
+    toast("Rascunho apagado.");
+  }
+
+  function excluirRascunhoAtual() {
+    if (!estado.redacaoAtual || !estado.redacaoAtual.id) {
+      novaRedacaoAtual();
+      return;
+    }
+    apagarRascunho(estado.redacaoAtual.id);
   }
 
   // ------------------------------------------------------------ calendário
@@ -1306,6 +2044,17 @@
   const totaisEstado = BackupCore.totaisEstado;
   const mesclarEstados = BackupCore.mesclarEstados;
 
+  function totaisEstudos(dados) {
+    const e = Estudos.normalizar(dados);
+    return {
+      tentativas: e.tentativas.length,
+      erros: Object.values(e.erros).filter((erro) => !erro.resolvido).length,
+      flashcards: Object.keys(e.flashcards).length,
+      redacoes: e.redacoes.length,
+      simulados: e.simulados.length
+    };
+  }
+
   function mostrarPreviaBackup(resultado, arquivo) {
     const atual = lerEstadoSalvo() || { concluidas: [], sessoes: [], config: resultado.estado.config };
     const totalBackup = totaisEstado(resultado.estado);
@@ -1316,19 +2065,25 @@
     const dataBackup = resultado.exportadoEm ||
       (arquivo && arquivo.lastModified ? new Date(arquivo.lastModified).toISOString() : null);
 
-    backupPendente = { resultado, mesclado };
+    backupPendente = { resultado, mesclado, estudos: resultado.estudos || null };
 
     const arquivoAlvo = $("#backup-previa-arquivo");
     if (arquivoAlvo) {
       arquivoAlvo.textContent = `${nome} · ${dataBackup ? "exportado em " + formatarDataHoraBackup(dataBackup) : "data de exportação não informada"}`;
     }
 
+    const totalEstudos = totaisEstudos(resultado.estudos);
     const totais = $("#backup-totais");
     if (totais) {
       totais.innerHTML = `
         <div><dt>Aulas concluídas</dt><dd>${totalBackup.aulas}</dd></div>
         <div><dt>Sessões</dt><dd>${totalBackup.sessoes}</dd></div>
-        <div><dt>Tempo estudado</dt><dd>${formatarMinutos(totalBackup.minutos)}</dd></div>`;
+        <div><dt>Tempo estudado</dt><dd>${formatarMinutos(totalBackup.minutos)}</dd></div>
+        <div><dt>Questões respondidas</dt><dd>${totalEstudos.tentativas}</dd></div>
+        <div><dt>Erros pendentes</dt><dd>${totalEstudos.erros}</dd></div>
+        <div><dt>Flashcards estudados</dt><dd>${totalEstudos.flashcards}</dd></div>
+        <div><dt>Redações</dt><dd>${totalEstudos.redacoes}</dd></div>
+        <div><dt>Simulados</dt><dd>${totalEstudos.simulados}</dd></div>`;
     }
 
     const comparacao = $("#backup-comparacao");
@@ -1336,7 +2091,7 @@
       const atualTexto = totalAtual.aulas || totalAtual.sessoes
         ? `Atual: ${totalAtual.aulas} aula(s), ${totalAtual.sessoes} sessão(ões), ${formatarMinutos(totalAtual.minutos)}.`
         : "Não há progresso atual.";
-      comparacao.textContent = `${atualTexto} Depois de mesclar: ${totalMesclado.aulas} aula(s), ${totalMesclado.sessoes} sessão(ões), ${formatarMinutos(totalMesclado.minutos)} (+${totalMesclado.aulas - totalAtual.aulas} aulas, +${totalMesclado.sessoes - totalAtual.sessoes} sessões, +${totalMesclado.minutos - totalAtual.minutos} min). Ao mesclar, as configurações atuais serão mantidas.`;
+      comparacao.textContent = `${atualTexto} Depois de mesclar: ${totalMesclado.aulas} aula(s), ${totalMesclado.sessoes} sessão(ões), ${formatarMinutos(totalMesclado.minutos)} (+${totalMesclado.aulas - totalAtual.aulas} aulas, +${totalMesclado.sessoes - totalAtual.sessoes} sessões, +${totalMesclado.minutos - totalAtual.minutos} min). Também entram ${totalEstudos.tentativas} tentativa(s), ${totalEstudos.erros} erro(s), ${totalEstudos.flashcards} flashcard(s), ${totalEstudos.redacoes} redação(ões) e ${totalEstudos.simulados} simulado(s) do arquivo. Ao mesclar, as configurações atuais serão mantidas.`;
     }
 
     const previa = $("#backup-previa");
@@ -1354,6 +2109,12 @@
 
     const estadoNovo = modo === "mesclar" ? backupPendente.mesclado : backupPendente.resultado.estado;
     try {
+      if (backupPendente.estudos) {
+        const estudosNovos = modo === "mesclar"
+          ? Estudos.mesclar(Estudos.ler(), backupPendente.estudos)
+          : Estudos.normalizar(backupPendente.estudos);
+        Estudos.salvar(estudosNovos);
+      }
       localStorage.setItem(CHAVE_ESTADO, JSON.stringify(estadoNovo));
       const meta = lerMetaBackup();
       meta.ultimoBackup = new Date().toISOString();
@@ -1391,7 +2152,7 @@
         <div class="cartao backup-lembrete">
           <div>
             <strong>Proteja seu progresso</strong>
-            <p>Ele fica somente neste navegador. ${detalhe} Baixe um arquivo JSON para restaurar aulas, minutos e configurações se limpar os dados ou trocar de aparelho.</p>
+            <p>Ele fica somente neste navegador. ${detalhe} Baixe um arquivo JSON para restaurar aulas, minutos, questões, erros, flashcards, redações e simulados se limpar os dados ou trocar de aparelho.</p>
           </div>
           <div class="backup-lembrete-acoes">
             <button class="botao" data-baixar-backup>Baixar backup</button>
@@ -1462,7 +2223,8 @@
             metaDiariaMinutos: minutosMeta,
             metaQuestoesDia: questoesMeta
           }
-        }
+        },
+        estudos: Estudos.ler()
       };
 
       const blob = new Blob([JSON.stringify(backup, null, 2)], { type: "application/json;charset=utf-8" });
@@ -1490,7 +2252,7 @@
 
   function importarBackupArquivo(arquivo) {
     if (!arquivo || !window.ENEM_ESTATICO) return;
-    if (arquivo.size > 2 * 1024 * 1024) {
+    if (arquivo.size > 6 * 1024 * 1024) {
       mostrarStatusBackup("O arquivo é grande demais. Use um backup gerado por este site.", true);
       return;
     }
@@ -1504,6 +2266,9 @@
       try {
         const bruto = JSON.parse(String(leitor.result || ""));
         const resultado = validarBackup(bruto);
+        resultado.estudos = bruto.estudos && typeof bruto.estudos === "object" && !Array.isArray(bruto.estudos)
+          ? Estudos.normalizar(bruto.estudos)
+          : null;
         mostrarPreviaBackup(resultado, arquivo);
       } catch (erro) {
         mostrarStatusBackup("Backup inválido: " + erro.message, true);
@@ -1653,10 +2418,18 @@
     }
 
     try {
+      estado.flashcards = await api("/api/flashcards");
+    } catch (_) {
+      estado.flashcards = [];
+    }
+
+    try {
       await carregarRedacao();
     } catch (erro) {
       $("#view-redacao").innerHTML = erroHtml(erro.message);
     }
+
+    if (estado.view === "revisao") renderRevisao();
   }
 
   document.addEventListener("DOMContentLoaded", iniciar);

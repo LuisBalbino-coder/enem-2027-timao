@@ -1,10 +1,11 @@
-const CACHE = "enem-2027-timao-v8";
+const CACHE = "enem-2027-timao-v13";
 
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
   "./backup-core.js",
+  "./estudos.js",
   "./app.js",
   "./offline.js",
   "./manifest.webmanifest",
@@ -36,6 +37,22 @@ self.addEventListener("fetch", (evento) => {
 
   const url = new URL(evento.request.url);
   if (url.origin !== self.location.origin) return;
+
+  // Os dados mudam a cada exportação: busca na rede primeiro e usa o cache só offline.
+  if (url.pathname.endsWith("/data/snapshot.json")) {
+    evento.respondWith(
+      fetch(evento.request)
+        .then((resposta) => {
+          if (resposta.ok) {
+            const copia = resposta.clone();
+            caches.open(CACHE).then((cache) => cache.put(evento.request, copia));
+          }
+          return resposta;
+        })
+        .catch(() => caches.match(evento.request))
+    );
+    return;
+  }
 
   evento.respondWith(
     caches.match(evento.request).then((cacheado) => {

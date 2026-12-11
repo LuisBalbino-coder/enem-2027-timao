@@ -99,6 +99,40 @@
                 "D": "8.000",
                 "E": "16.000"
               }
+            },
+            {
+              "codigo": "q-mat-fun-09",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "dificil",
+              "enunciado": "Uma empresa estima que o lucro diário, em reais, ao vender x unidades de um produto, é dado por L(x) = −x² + 40x − 300, com 0 ≤ x ≤ 40. O lucro máximo diário que essa empresa pode obter é",
+              "gabarito": "B",
+              "comentario": "A função é uma parábola com a < 0, então o máximo está no vértice: x_v = −b/(2a) = −40/(−2) = 20. Substituindo: L(20) = −400 + 800 − 300 = 100. Portanto, o lucro máximo é R$ 100,00. As demais alternativas vêm de erros de conta ou de usar x = 0 ou x = 40, pontos em que o lucro é negativo.",
+              "alternativas": {
+                "A": "R$ 80,00",
+                "B": "R$ 100,00",
+                "C": "R$ 120,00",
+                "D": "R$ 300,00",
+                "E": "R$ 500,00"
+              }
+            },
+            {
+              "codigo": "q-mat-fun-10",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Uma máquina foi comprada por R$ 60.000,00 e se desvaloriza 20% ao ano. Seu valor após t anos é V(t) = 60.000 · (0,8)^t. Após dois anos, o valor da máquina será",
+              "gabarito": "B",
+              "comentario": "A desvalorização é percentual e acumulativa: (0,8)² = 0,64. Então V(2) = 60.000 × 0,64 = R$ 38.400,00. A alternativa A (R$ 36.000,00) aplica uma perda linear de 40%; a C (R$ 42.000,00) subtrai 20% de 60.000 e depois 20% de 60.000 de novo, sem compor; a D mantém só uma desvalorização de 20%.",
+              "alternativas": {
+                "A": "R$ 36.000,00",
+                "B": "R$ 38.400,00",
+                "C": "R$ 42.000,00",
+                "D": "R$ 48.000,00",
+                "E": "R$ 30.000,00"
+              }
             }
           ]
         },
@@ -191,6 +225,23 @@
                 "C": "35,0%",
                 "D": "47,6%",
                 "E": "60,0%"
+              }
+            },
+            {
+              "codigo": "q-mat-prob-07",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Em uma urna há fichas numeradas de 1 a 10. Retira-se uma ficha ao acaso. A probabilidade de o número sorteado ser par ou maior que 7 é",
+              "gabarito": "B",
+              "comentario": "Pares: 2, 4, 6, 8, 10 (5 casos). Maiores que 7: 8, 9, 10 (3 casos). A interseção é {8, 10} (2 casos), que não pode ser contada duas vezes. Pela união: 5 + 3 − 2 = 6 casos favoráveis em 10, ou 3/5. Quem soma 5 + 3 = 8 chega a 4/5 e erra por contar 8 e 10 duas vezes.",
+              "alternativas": {
+                "A": "1/2",
+                "B": "3/5",
+                "C": "7/10",
+                "D": "2/5",
+                "E": "4/5"
               }
             }
           ]
@@ -482,6 +533,23 @@
                 "D": "a pontuação das orações.",
                 "E": "a variedade linguística empregada."
               }
+            },
+            {
+              "codigo": "q-lin-coes-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Assinale a alternativa que completa corretamente o período: “O candidato estudou muito; ___, não alcançou a nota necessária.”",
+              "gabarito": "B",
+              "comentario": "A relação entre estudar muito e não alcançar a nota é de oposição, e o conectivo adequado é “contudo”. “Portanto”, “assim” e “pois” indicariam consequência ou explicação, o que quebraria a coerência. “Porque” é causal e também não cabe entre orações independentes nesse contexto.",
+              "alternativas": {
+                "A": "portanto",
+                "B": "contudo",
+                "C": "porque",
+                "D": "assim",
+                "E": "pois"
+              }
             }
           ]
         },
@@ -679,6 +747,23 @@
                 "D": "2 Ω",
                 "E": "0,5 Ω"
               }
+            },
+            {
+              "codigo": "q-cn-elet-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um chuveiro de 2.000 W é usado, em média, 30 minutos por dia. Em um mês de 30 dias, o consumo de energia elétrica desse chuveiro será de",
+              "gabarito": "B",
+              "comentario": "Potência em kW: 2.000 W = 2 kW. Tempo diário em horas: 30 min = 0,5 h. Consumo diário: 2 × 0,5 = 1 kWh. Em 30 dias: 1 × 30 = 30 kWh. A alternativa A usa 15 min por dia; C usa 1 h por dia; D usa 3 h por dia.",
+              "alternativas": {
+                "A": "15 kWh",
+                "B": "30 kWh",
+                "C": "60 kWh",
+                "D": "90 kWh",
+                "E": "120 kWh"
+              }
             }
           ]
         },
@@ -771,6 +856,23 @@
                 "C": "a doença esteja ligada ao cromossomo Y.",
                 "D": "a menina tenha adquirido o alelo apenas do pai, por ser dominante.",
                 "E": "a herança seja exclusivamente mitocondrial."
+              }
+            },
+            {
+              "codigo": "q-cn-gen-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "No cruzamento entre dois indivíduos heterozigotos (Aa × Aa), a probabilidade de nascer um indivíduo com fenótipo recessivo é",
+              "gabarito": "B",
+              "comentario": "O quadro de Punnett de Aa × Aa gera AA, Aa, Aa e aa, em quatro combinações igualmente prováveis. Só aa expressa o fenótipo recessivo: 1 caso em 4, ou 25%. Os 50% correspondem aos heterozigotos e os 75%, ao fenótipo dominante (AA + Aa).",
+              "alternativas": {
+                "A": "0%",
+                "B": "25%",
+                "C": "50%",
+                "D": "75%",
+                "E": "100%"
               }
             }
           ]
