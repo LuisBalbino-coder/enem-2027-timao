@@ -45,6 +45,12 @@
               "frente": "Cite três formas de resistência à escravidão no Brasil.",
               "verso": "Fugas e quilombos (Palmares), revoltas e irmandades religiosas, preservação cultural (capoeira, candomblé, línguas) e resistência cotidiana ao trabalho.",
               "dica": "Resistência não foi só fuga armada."
+            },
+            {
+              "codigo": "fc-hst-col-04",
+              "frente": "O que foi o pacto colonial?",
+              "verso": "Relação de exclusividade comercial entre colônia e metrópole: a colônia fornecia matérias-primas e comprava manufaturas. O comércio com outras nações era proibido ou taxado.",
+              "dica": "Metrópole manda no comércio."
             }
           ],
           "questoes": [
@@ -292,6 +298,12 @@
               "frente": "O que foi o DIP no Estado Novo?",
               "verso": "Departamento de Imprensa e Propaganda: censurava opositores e construía a imagem de Vargas como pai dos pobres, usando rádio, cinema e cartazes.",
               "dica": "Propaganda + censura."
+            },
+            {
+              "codigo": "fc-hst-vargas-04",
+              "frente": "O que era o DIP no Estado Novo?",
+              "verso": "O Departamento de Imprensa e Propaganda censurava jornais, rádios e artes e produzia a propaganda oficial do governo Vargas.",
+              "dica": "Censura + propaganda."
             }
           ],
           "questoes": [
@@ -695,6 +707,12 @@
               "frente": "O que caracteriza o domínio da caatinga?",
               "verso": "Clima semiárido, chuvas irregulares, vegetação xerófila e rios intermitentes. É um bioma exclusivamente brasileiro.",
               "dica": "Semiárido não é deserto."
+            },
+            {
+              "codigo": "fc-geo-clima-04",
+              "frente": "Por que o Cerrado tem inverno seco?",
+              "verso": "No inverno, uma massa de ar tropical seca domina a região e impede a chuva. No verão, a umidade vinda da Amazônia e do Atlântico provoca chuvas concentradas.",
+              "dica": "Inverno seco, verão chuvoso."
             }
           ],
           "questoes": [
@@ -793,6 +811,12 @@
               "frente": "Cite três blocos econômicos.",
               "verso": "União Europeia (UE), Mercosul e USMCA (antigo Nafta). Há também BRICS, que não é bloco econômico formal, mas coalizão política.",
               "dica": "UE, Mercosul, USMCA."
+            },
+            {
+              "codigo": "fc-geo-glob-04",
+              "frente": "O que é a nova divisão internacional do trabalho?",
+              "verso": "É a fragmentação da produção pelas transnacionais: etapas intensivas em mão de obra vão para países periféricos, enquanto os centros controlam tecnologia, patentes e finanças.",
+              "dica": "Fábrica na periferia, comando no centro."
             }
           ],
           "questoes": [

@@ -1,4 +1,4 @@
-const CACHE = "enem-2027-timao-v17";
+const CACHE = "enem-2027-timao-v18";
 
 const ASSETS = [
   "./",

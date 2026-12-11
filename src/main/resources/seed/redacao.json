@@ -34,6 +34,12 @@
               "frente": "Quanto vale cada competência?",
               "verso": "Cada uma vale até 200 pontos, totalizando 1000. A nota final é a soma das cinco.",
               "dica": "5 × 200 = 1000."
+            },
+            {
+              "codigo": "fc-red-comp-04",
+              "frente": "O que avalia a Competência 3 da redação?",
+              "verso": "A seleção, o relacionamento e a organização de informações e argumentos em defesa de um ponto de vista. Exige projeto de texto claro e repertório pertinente.",
+              "dica": "Argumento organizado, não só opinião."
             }
           ],
           "questoes": [
