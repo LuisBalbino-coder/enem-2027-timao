@@ -168,6 +168,23 @@
                 "D": "20% maior.",
                 "E": "40% menor."
               }
+            },
+            {
+              "codigo": "q-mat-por-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um capital de R$ 2.000,00 é aplicado a juros compostos de 10% ao mês. Após dois meses, o montante será de",
+              "gabarito": "B",
+              "comentario": "Juros compostos: M = C · (1 + i)^t = 2.000 · (1,10)² = 2.000 · 1,21 = R$ 2.420,00. A alternativa C (R$ 2.400,00) aplica juros simples, somando 10% de 2.000 duas vezes. A A mostra apenas um mês de juros.",
+              "alternativas": {
+                "A": "R$ 2.200,00",
+                "B": "R$ 2.420,00",
+                "C": "R$ 2.400,00",
+                "D": "R$ 2.500,00",
+                "E": "R$ 2.440,00"
+              }
             }
           ]
         },
@@ -248,6 +265,23 @@
                 "C": "7 e 9.",
                 "D": "5 e 7.",
                 "E": "7 e 3."
+              }
+            },
+            {
+              "codigo": "q-mat-est-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Um aluno tirou as notas 5, 6, 7, 8 e 9 nas primeiras avaliações. Se tirar 10 na próxima, a média das seis notas será",
+              "gabarito": "B",
+              "comentario": "A soma das cinco primeiras notas é 5 + 6 + 7 + 8 + 9 = 35. Com a nota 10, a soma passa a 45 e a média é 45 ÷ 6 = 7,5. Quem calcula 45 ÷ 5 = 9 esquece que agora são seis notas; 7,2 e 7,8 vêm de somas ou divisões erradas.",
+              "alternativas": {
+                "A": "7,2",
+                "B": "7,5",
+                "C": "7,8",
+                "D": "8,0",
+                "E": "8,2"
               }
             }
           ]
@@ -439,6 +473,23 @@
                 "D": "a manutenção do trabalho remoto veio acompanhada de perdas, o que explica a reação ambígua dos empregados.",
                 "E": "a empresa demitiu os funcionários que preferiam o trabalho presencial."
               }
+            },
+            {
+              "codigo": "q-lin-int-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Leia o trecho: “Ler no papel e ler na tela não são a mesma experiência. A tela convida ao salto, o papel convida à pausa. Quem precisa entender um argumento longo ganha quando desacelera.” A ideia central do trecho é que",
+              "gabarito": "B",
+              "comentario": "O trecho contrasta o ritmo da tela (salto) com o do papel (pausa) e conclui que desacelerar ajuda a entender argumentos longos. A ideia central é a relação entre velocidade e compreensão, não uma condenação absoluta da tela nem uma previsão sobre o fim dos livros. As alternativas A e D generalizam o que o texto apresenta como tendência.",
+              "alternativas": {
+                "A": "a leitura no papel é sempre superior à leitura na tela",
+                "B": "a velocidade da leitura afeta a compreensão de textos longos",
+                "C": "os livros impressos vão desaparecer",
+                "D": "toda leitura na tela é superficial",
+                "E": "a pausa impede a compreensão"
+              }
             }
           ]
         },
@@ -618,6 +669,23 @@
                 "D": "um texto de linguagem exclusivamente denotativa, sem apelo visual.",
                 "E": "um exemplo de variação linguística regional."
               }
+            },
+            {
+              "codigo": "q-lin-var-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "A variação linguística regional manifesta-se, por exemplo, em",
+              "gabarito": "B",
+              "comentario": "A variação regional reúne diferenças de léxico, pronúncia e construções conforme o lugar, como “mandioca” e “aipim”. Todas as variedades são sistemáticas e cumprem a função de comunicar; a norma-padrão é uma entre várias, exigida em certos contextos formais. Não se trata de erro nem de superioridade de um modo de falar.",
+              "alternativas": {
+                "A": "diferenças de vocabulário e pronúncia ligadas ao território, sem que uma variedade seja superior",
+                "B": "erros que devem ser corrigidos antes de qualquer uso",
+                "C": "uso exclusivo da norma-padrão em todas as situações",
+                "D": "desaparecimento dos sotaques no Brasil",
+                "E": "proibição de gírias na fala cotidiana"
+              }
             }
           ]
         }
@@ -710,6 +778,23 @@
                 "D": "aumento da camada de ozônio na estratosfera.",
                 "E": "eliminação do ciclo do nitrogênio na biosfera."
               }
+            },
+            {
+              "codigo": "q-cn-eco-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O desmatamento da Amazônia pode reduzir as chuvas em outras regiões do Brasil porque",
+              "gabarito": "B",
+              "comentario": "As árvores liberam vapor de água pela evapotranspiração. Esse vapor forma os “rios voadores”, que transportam umidade da Amazônia para o Centro-Oeste, o Sudeste e o Sul. Com menos floresta, há menos vapor e menos chuva nessas regiões. O desmatamento não aumenta a evapotranspiração nem impede a entrada de umidade oceânica.",
+              "alternativas": {
+                "A": "aumenta a evapotranspiração das árvores restantes",
+                "B": "diminui a evapotranspiração e os “rios voadores” que levam umidade para o interior",
+                "C": "aumenta a formação de nuvens sobre o oceano Atlântico",
+                "D": "reduz a temperatura do ar em todo o planeta",
+                "E": "impede a entrada de umidade do oceano"
+              }
             }
           ]
         },
@@ -790,6 +875,23 @@
                 "C": "100 m.",
                 "D": "200 m.",
                 "E": "400 m."
+              }
+            },
+            {
+              "codigo": "q-cn-cin-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Um carro a 20 m/s freia com aceleração constante de 5 m/s² até parar. A distância percorrida durante a frenagem é de",
+              "gabarito": "B",
+              "comentario": "Use Torricelli: v² = v₀² + 2aΔs. Com v = 0, v₀ = 20 m/s e a = −5 m/s²: 0 = 400 − 10Δs, logo Δs = 40 m. A alternativa D dobra a distância ao esquecer o fator 2; a C usa o tempo de 4 s como se fosse distância.",
+              "alternativas": {
+                "A": "20 m",
+                "B": "40 m",
+                "C": "50 m",
+                "D": "80 m",
+                "E": "100 m"
               }
             }
           ]

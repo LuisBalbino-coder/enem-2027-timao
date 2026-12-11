@@ -311,6 +311,23 @@
                 "D": "funcionava como um regime parlamentarista, subordinado ao Congresso.",
                 "E": "abandonou o rádio como meio de comunicação por considerá-lo obsoleto."
               }
+            },
+            {
+              "codigo": "q-hst-vargas-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O Estado Novo (1937–1945) caracterizou-se por",
+              "gabarito": "C",
+              "comentario": "O Estado Novo concentrou poderes no Executivo, fechou o Congresso, censurou a imprensa pelo DIP e ampliou a intervenção econômica com empresas estatais. As leis trabalhistas e o salário mínimo foram mantidos e ampliados. Não houve eleições diretas nem liberdade partidária no período; o alinhamento foi oscilante e acabou favorável aos Aliados.",
+              "alternativas": {
+                "A": "ampliação das eleições diretas e liberdade partidária",
+                "B": "descentralização federativa e fim da intervenção econômica",
+                "C": "centralização do poder, censura e intervenção do Estado na economia",
+                "D": "alinhamento automático com a União Soviética",
+                "E": "fim das leis trabalhistas e do salário mínimo"
+              }
             }
           ]
         },
@@ -391,6 +408,23 @@
                 "C": "o fim da censura prévia aos meios de comunicação.",
                 "D": "o endurecimento da repressão, com cassações, tortura e censura.",
                 "E": "a legalização dos partidos comunistas, antes proibidos."
+              }
+            },
+            {
+              "codigo": "q-hst-gf-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "O Ato Institucional nº 5 (AI-5), de 1968, representou um endurecimento da ditadura militar porque",
+              "gabarito": "B",
+              "comentario": "O AI-5 deu ao presidente poderes para fechar o Congresso, cassar mandatos, suspender o habeas corpus e censurar a imprensa e a cultura. Foi o marco do período mais duro da ditadura, conhecido como anos de chumbo. As demais alternativas descrevem medidas de abertura, o oposto do que o ato fez.",
+              "alternativas": {
+                "A": "restaurou o habeas corpus e reabriu o Congresso",
+                "B": "fechou o Congresso, suspendeu o habeas corpus e ampliou a censura",
+                "C": "convocou eleições diretas para presidente",
+                "D": "extinguiu os órgãos de repressão",
+                "E": "garantiu autonomia plena aos sindicatos"
               }
             }
           ]
@@ -483,6 +517,23 @@
                 "C": "total ausência de planejamento urbano nas áreas centrais, sem relação com renda.",
                 "D": "fenômeno exclusivamente natural, ligado apenas ao relevo e ao clima.",
                 "E": "processo que só ocorre em cidades pequenas do interior."
+              }
+            },
+            {
+              "codigo": "q-geo-urb-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A metropolização brasileira, a partir da segunda metade do século XX, foi marcada por",
+              "gabarito": "B",
+              "comentario": "O crescimento acelerado das metrópoles empurrou a população pobre para as periferias e para áreas de risco, enquanto os centros receberam infraestrutura. A conurbação uniu municípios vizinhos sem garantir serviços equivalentes. O resultado foi segregação socioespacial e déficit de moradia, transporte e saneamento, não equilíbrio.",
+              "alternativas": {
+                "A": "crescimento das periferias e conurbação, com déficit de infraestrutura",
+                "B": "distribuição equilibrada da população entre centro e periferia",
+                "C": "redução das desigualdades de moradia nas grandes cidades",
+                "D": "retorno da população urbana para o campo",
+                "E": "fim da especulação imobiliária"
               }
             }
           ]
@@ -743,6 +794,23 @@
                 "C": "o fim da dependência tecnológica, graças à transferência automática de conhecimento.",
                 "D": "a concentração de toda a produção em um único território nacional.",
                 "E": "a redução do comércio internacional a produtos agrícolas."
+              }
+            },
+            {
+              "codigo": "q-geo-glob-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Na nova divisão internacional do trabalho, é comum que",
+              "gabarito": "C",
+              "comentario": "As empresas transnacionais fragmentam a produção: montagem e tarefas intensivas em mão de obra vão para onde os custos são menores, enquanto pesquisa, patentes, finanças e comando ficam nos países centrais. Isso mantém a hierarquia tecnológica e de renda. Não há produção de ponta em todos os países nem fim do comércio internacional.",
+              "alternativas": {
+                "A": "todos os países produzam tecnologia de ponta",
+                "B": "as etapas intensivas em mão de obra fiquem nos países centrais",
+                "C": "etapas intensivas em mão de obra sejam transferidas para países periféricos, enquanto os centros controlam tecnologia e finanças",
+                "D": "o comércio internacional deixe de existir",
+                "E": "as multinacionais abandonem os países periféricos"
               }
             }
           ]
