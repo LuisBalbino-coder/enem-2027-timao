@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0D0D0D">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D0D0D'/%3E%3Cpath d='M12 16h40v8H12zm0 24h40v8H12z' fill='%23D90429'/%3E%3Ctext x='32' y='40' font-family='Arial' font-size='22' font-weight='bold' fill='%23fff' text-anchor='middle'%3EE7%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=12">
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -27,6 +27,7 @@
       <button class="aba" data-view="calendario">Calendário</button>
       <button class="aba" data-view="trilhas">Trilhas</button>
       <button class="aba" data-view="questoes">Questões</button>
+      <button class="aba" data-view="revisao">Revisão</button>
       <button class="aba" data-view="redacao">Redação</button>
     </nav>
 
@@ -66,6 +67,11 @@
     <section class="view" id="view-questoes" aria-labelledby="titulo-questoes">
       <h1 class="oculto-visual" id="titulo-questoes">Banco de questões</h1>
       <div class="carregando">Carregando questões…</div>
+    </section>
+
+    <section class="view" id="view-revisao" aria-labelledby="titulo-revisao">
+      <h1 class="oculto-visual" id="titulo-revisao">Revisão de erros e flashcards</h1>
+      <div class="carregando">Carregando revisão…</div>
     </section>
 
     <section class="view" id="view-redacao" aria-labelledby="titulo-redacao">
@@ -138,10 +144,11 @@
     <p class="aviso-noscript">Esta plataforma precisa de JavaScript habilitado para carregar o conteúdo do site.</p>
   </noscript>
 
-  <script src="backup-core.js"></script>
+  <script src="backup-core.js?v=12"></script>
+  <script src="estudos.js?v=12"></script>
   <script>window.ENEM_ESTATICO = true;</script>
   <script src="offline.js"></script>
-  <script src="app.js"></script>
-  <script src="tts.js"></script>
+  <script src="app.js?v=12"></script>
+  <script src="tts.js?v=12"></script>
 </body>
 </html>

@@ -71,28 +71,30 @@ def montar_snapshot() -> dict:
 
 def gerar_index() -> str:
     html = (PUBLICO / "index.html").read_text(encoding="utf-8")
-    html = html.replace('href="/styles.css"', 'href="styles.css"')
-    html = html.replace('  <script src="/tts.js"></script>', '  <script src="tts.js"></script>', 1)
-    html = html.replace('  <script src="/backup-core.js"></script>', '  <script src="backup-core.js"></script>', 1)
+    html = html.replace('href="/styles.css?v=12"', 'href="styles.css?v=12"')
+    html = html.replace('  <script src="/estudos.js?v=12"></script>', '  <script src="estudos.js?v=12"></script>', 1)
+    html = html.replace('  <script src="/tts.js?v=12"></script>', '  <script src="tts.js?v=12"></script>', 1)
+    html = html.replace('  <script src="/backup-core.js?v=12"></script>', '  <script src="backup-core.js?v=12"></script>', 1)
     html = html.replace(
         '  <link rel="icon"',
         '  <link rel="manifest" href="manifest.webmanifest">\n  <link rel="icon"',
         1,
     )
     html = html.replace(
-        '  <script src="/app.js"></script>',
+        '  <script src="/app.js?v=12"></script>',
         '  <script>window.ENEM_ESTATICO = true;</script>\n'
         '  <script src="offline.js"></script>\n'
-        '  <script src="app.js"></script>',
+        '  <script src="app.js?v=12"></script>',
         1,
     )
     html = html.replace("carregar o conteúdo do banco", "carregar o conteúdo do site")
 
-    if ('href="/styles.css"' in html or 'src="/app.js"' in html or
-            'src="/backup-core.js"' in html or 'src="/tts.js"' in html):
+    if ('href="/styles.css' in html or 'src="/app.js' in html or
+            'src="/backup-core.js' in html or 'src="/estudos.js' in html or 'src="/tts.js' in html):
         raise RuntimeError("O index gerado ainda tem caminhos absolutos incompatíveis com o Pages.")
     if ("window.ENEM_ESTATICO" not in html or 'src="offline.js"' not in html or
-            'src="backup-core.js"' not in html or 'src="tts.js"' not in html):
+            'src="backup-core.js?v=12"' not in html or 'src="estudos.js?v=12"' not in html or
+            'src="app.js?v=12"' not in html or 'src="tts.js?v=12"' not in html):
         raise RuntimeError("O index gerado não ativou o modo estático.")
     return html
 
@@ -112,6 +114,7 @@ def main() -> int:
 
     shutil.copy2(PUBLICO / "backup-core.js", DOCS / "backup-core.js")
     shutil.copy2(PUBLICO / "app.js", DOCS / "app.js")
+    shutil.copy2(PUBLICO / "estudos.js", DOCS / "estudos.js")
     shutil.copy2(PUBLICO / "styles.css", DOCS / "styles.css")
     shutil.copy2(PUBLICO / "tts.js", DOCS / "tts.js")
     for nome in ("offline.js", "sw.js", "manifest.webmanifest", "icon.svg"):

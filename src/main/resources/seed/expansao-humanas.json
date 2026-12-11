@@ -99,6 +99,23 @@
                 "D": "teve como causa exclusiva a disputa entre monarquistas e republicanos.",
                 "E": "foi idêntica à Revolta da Chibata, que também exigia vacinação."
               }
+            },
+            {
+              "codigo": "q-hst-rep-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A “política dos governadores”, articulada no governo de Campos Sales, baseava-se em",
+              "gabarito": "B",
+              "comentario": "O acordo trocava apoio do governo federal às oligarquias estaduais por apoio dessas oligarquias no Congresso. Os coronéis controlavam as eleições locais e o voto aberto, o que garantia a vitória dos candidatos combinados. Não havia autonomia municipal plena nem fiscalização eficaz do voto; a reforma agrária e a proibição do voto de cabresto só vieram muito depois.",
+              "alternativas": {
+                "A": "eleições diretas e secretas com fiscalização federal",
+                "B": "troca de apoio entre o governo federal e as oligarquias estaduais, que controlavam as eleições locais",
+                "C": "autonomia plena dos municípios para legislar sobre impostos",
+                "D": "proibição do voto de cabresto e criação da Justiça Eleitoral",
+                "E": "distribuição de terras aos pequenos proprietários"
+              }
             }
           ]
         },
@@ -285,6 +302,23 @@
                 "D": "preferência dos fazendeiros por trabalhadores africanos assalariados.",
                 "E": "política de cotas raciais aprovada na Constituição de 1891."
               }
+            },
+            {
+              "codigo": "q-hst-abol-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A Lei de Terras, de 1850, teve efeito duradouro sobre a desigualdade no campo porque",
+              "gabarito": "C",
+              "comentario": "A lei determinou que as terras devolutas só poderiam ser adquiridas por compra e registro, encarecendo o acesso à terra. Isso dificultou a formação de propriedade por pobres livres, imigrantes e, depois de 1888, pelos libertos, enquanto favoreceu quem já tinha capital. Não houve distribuição de terras nem usucapião imediato; a lei também não proibiu estrangeiros de comprar terras.",
+              "alternativas": {
+                "A": "distribuiu terras aos ex-escravizados recém-libertos",
+                "B": "proibiu a compra de terras por estrangeiros",
+                "C": "exigiu compra e registro das terras devolutas, dificultando o acesso de pobres e libertos",
+                "D": "extinguiu os latifúndios e criou pequenas propriedades",
+                "E": "garantiu usucapião imediato a quem ocupasse terras por um ano"
+              }
             }
           ]
         }
@@ -388,6 +422,23 @@
                 "C": "desindustrialização relativa e perda de competitividade da indústria.",
                 "D": "política de substituição de importações retomada nos anos 2000.",
                 "E": "crescimento da indústria de base durante a Era Vargas."
+              }
+            },
+            {
+              "codigo": "q-geo-ind-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "A desconcentração industrial brasileira, intensificada a partir dos anos 1970, caracterizou-se por",
+              "gabarito": "B",
+              "comentario": "Novos polos industriais cresceram no interior de São Paulo e em outras regiões, atraídos por incentivos fiscais, terra mais barata e mão de obra disponível. A metrópole paulista perdeu peso relativo, mas continuou sendo o principal centro industrial e de serviços do país. Não houve fim da indústria nem retorno ao campo: o que mudou foi a distribuição espacial da produção.",
+              "alternativas": {
+                "A": "concentração ainda maior da indústria na capital paulista",
+                "B": "crescimento industrial no interior de São Paulo e em outras regiões, com perda de peso relativo da metrópole paulista",
+                "C": "fim da indústria de transformação no Brasil",
+                "D": "desindustrialização total do Sudeste",
+                "E": "transferência da indústria para o campo, perto das lavouras"
               }
             }
           ]

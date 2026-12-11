@@ -330,6 +330,23 @@
                 "D": "3.000 L.",
                 "E": "30.000 L."
               }
+            },
+            {
+              "codigo": "q-mat-geo-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "medio",
+              "enunciado": "Uma piscina circular tem raio de 3 m. Será construída uma borda de 1 m de largura ao redor de toda a piscina. A área da borda, em metros quadrados, é",
+              "gabarito": "C",
+              "comentario": "O raio externo passa a ser 3 + 1 = 4 m. A área da coroa circular é π(R² − r²) = π(4² − 3²) = π(16 − 9) = 7π m². A alternativa D calcula a área do círculo maior (16π) e a E, a do menor (9π); nenhuma desconta a piscina.",
+              "alternativas": {
+                "A": "4π",
+                "B": "6π",
+                "C": "7π",
+                "D": "9π",
+                "E": "16π"
+              }
             }
           ]
         }
@@ -502,6 +519,23 @@
                 "C": "fática.",
                 "D": "metalinguística.",
                 "E": "poética."
+              }
+            },
+            {
+              "codigo": "q-lin-fig-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "Na frase “A cidade acordou com o coração apertado”, a figura de linguagem predominante é",
+              "gabarito": "B",
+              "comentario": "A personificação (prosopopeia) atribui ações e sentimentos humanos a seres inanimados: a cidade “acordou” e tem “coração apertado”. Há também metáfora em “coração apertado”, mas o traço que organiza a frase é a personificação. Hipérbole seria um exagero; eufemismo, uma suavização; pleonasmo, uma repetição redundante.",
+              "alternativas": {
+                "A": "metáfora",
+                "B": "personificação (prosopopeia)",
+                "C": "hipérbole",
+                "D": "eufemismo",
+                "E": "pleonasmo"
               }
             }
           ]

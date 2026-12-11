@@ -646,6 +646,23 @@
                 "D": "queda generalizada da temperatura em todo o território nacional.",
                 "E": "elevação imediata do nível do mar em todo o litoral brasileiro."
               }
+            },
+            {
+              "codigo": "q-geo-clima-05",
+              "banca": "ENEM",
+              "fonte": "Autoral — padrão ENEM (desafio)",
+              "autoral": true,
+              "dificuldade": "facil",
+              "enunciado": "O domínio morfoclimático do Cerrado apresenta, tipicamente,",
+              "gabarito": "B",
+              "comentario": "O Cerrado tem duas estações bem marcadas: inverno seco e verão chuvoso. A vegetação é formada por árvores tortuosas, arbustos e gramíneas, com raízes profundas que ajudam a suportar a seca. Chuvas o ano todo e clima equatorial superúmido caracterizam a Amazônia; musgos e líquens são típicos da tundra; temperaturas sempre abaixo de 10 °C não ocorrem no Cerrado.",
+              "alternativas": {
+                "A": "chuvas bem distribuídas ao longo de todo o ano",
+                "B": "inverno seco e verão chuvoso, com vegetação de árvores tortuosas e raízes profundas",
+                "C": "clima equatorial superúmido e floresta densa",
+                "D": "vegetação rasteira de musgos e líquens",
+                "E": "temperaturas sempre abaixo de 10 °C"
+              }
             }
           ]
         },
