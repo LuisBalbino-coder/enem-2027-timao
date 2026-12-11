@@ -1,4 +1,4 @@
-const CACHE = "enem-2027-timao-v6";
+const CACHE = "enem-2027-timao-v8";
 
 const ASSETS = [
   "./",
@@ -9,6 +9,7 @@ const ASSETS = [
   "./offline.js",
   "./manifest.webmanifest",
   "./icon.svg",
+  "./tts.js",
   "./data/snapshot.json"
 ];
 
